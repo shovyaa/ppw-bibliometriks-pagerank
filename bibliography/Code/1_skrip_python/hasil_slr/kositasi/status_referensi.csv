@@ -1,0 +1,87 @@
+﻿paper_id,judul,tahun,doi,openalex,sumber_referensi,jumlah_referensi
+P001,LETS: A Label-Efficient Training Scheme for Aspect-Based Sentiment Analysis by Using a Pre-Trained Language Model,2021,10.1109/access.2021.3101867,W3190460602,OpenAlex,42
+P002,Well-being in plastic surgery: Deep learning reveals patients' evaluations,2021,10.5220/0010576002750284,W3183519653,Semantic Scholar,45
+P003,Human Language Comprehension in Aspect Phrase Extraction with Importance Weighting,2021,10.1007/978-3-030-80599-9_21,W3173609255,OpenAlex,21
+P004,Aspect extraction and classification for sentiment analysis in drug reviews,2022,10.1007/s10844-022-00712-w,W4282830341,OpenAlex,38
+P005,The Case of Aspect in Sentiment Analysis: Seeking Attention or Co-Dependency?,2022,10.3390/make4020021,W4280623296,OpenAlex,50
+P006,Aspect-based Sentiment Analysis of Radiology Patient Experience Surveys: A Cohort Study,2022,10.1109/ichi54592.2022.00025,W4294974995,OpenAlex,16
+P007,A New Approach for Vietnamese Aspect-Based Sentiment Analysis,2022,10.1109/kse56063.2022.9953759,W4309675763,OpenAlex,12
+P008,Aspect-based sentiment analysis on student reviews using the Indo-Bert base model,2023,10.1051/e3sconf/202344802004,W4388767667,OpenAlex,25
+P009,ASPECT-BASED SENTIMENT ANALYSIS ON CHATGPT IN TWITTER USING BIDIRECTIONAL ENCODER REPRESENTATIONS FROM TRANSFORMERS (BERT),2023,,,tidak tersedia,0
+P010,Deep learning-based application for multilevel sentiment analysis of Indonesian hotel reviews,2023,10.1016/j.heliyon.2023.e17147,W4380203201,OpenAlex,44
+P011,Indo LEGO-ABSA: A Multitask Generative Aspect Based Sentiment Analysis for Indonesian Language,2023,10.1109/iceei59426.2023.10346852,W4389881052,OpenAlex,28
+P012,Deep Learning Approach for Aspect-Based Sentiment Analysis on Indonesian Hospitals Reviews,2023,10.1109/icic60109.2023.10381908,W4390745492,OpenAlex,19
+P013,Multilabel Sentiment Analysis Of Hate Speech Using The Combination Of Indo Bert Lite And Bidirectional Lstm-Cnn Methods With Grid Search Hyperparameter Optimization,2023,10.1109/citsm60085.2023.10455196,W4392544149,OpenAlex,17
+P014,Towards Comparable Ratings: Quantifying Evaluative Phrases in Physician Reviews,2023,10.1007/978-3-031-37890-4_3,W4385059921,OpenAlex,47
+P015,Aspect-based sentiment-analysis using topic modelling and machine-learning,2024,10.11591/ijece.v14i6.pp6689-6698,W4403111411,OpenAlex,28
+P016,Listening to Patients: Advanced Arabic Aspect-Based Sentiment Analysis Using Transformer Models Towards Better Healthcare,2024,10.3390/bdcc8110156,W4404387438,OpenAlex,49
+P017,ABSA of Indonesian customer reviews using IndoBERT: single-sentence and sentence-pair classification approaches,2024,10.11591/eei.v13i5.8032,W4400812597,OpenAlex,33
+P018,Aspect-based sentiment analysis of drug reviews using multi-task learning based dual BiLSTM model,2024,10.1007/s11042-023-16360-3,W4385633418,OpenAlex,44
+P019,Utilizing Sentiment Insights for Software Evalution with Aspect-Based Sentiment Analysis in App Reviews Using IndoBERT-Lite,2024,10.1109/isriti64779.2024.10963515,W4409494333,OpenAlex,21
+P020,Multi-Label Aspect-Sentiment Classification on Indonesian Cosmetic Product Reviews with IndoBERT Model,2024,10.14569/ijacsa.2024.0151168,W4405087796,OpenAlex,30
+P021,Aspect Based Sentiment Analysis Using Modified Latent Dirichlet Allocation and Optimized BERT with LSTM Classification,2024,10.22266/ijies2024.1031.62,W4401702799,OpenAlex,19
+P022,Aspect-Based Sentiment Analysis on Social Media X for Electric Vehicles (EV) in Indonesia Using IndoBERT and Machine Learning,2024,10.1109/icic64337.2024.10956679,W4409475441,OpenAlex,9
+P023,Aspect-Based Sentiment Analysis on PLN Mobile Application Using Word Embedding Bert and GRU Classification Algorithm: a Case Study of Play Store Comments in 2023,2024,10.1109/isriti64779.2024.10963459,W4409494737,OpenAlex,12
+P024,Investigation of challenges in aspect-based sentiment analysis enhanced using softmax function on twitter during the 2024 Indonesian presidential election,2024,10.1016/j.procs.2024.10.327,W4404449709,OpenAlex,15
+P025,Sentiment Analysis of Halodoc Application Reviews Based on Service Quality Aspects Using Bert,2024,10.1007/978-3-031-67195-1_30,W4401984222,OpenAlex,8
+P026,Analyzing Influence of Epidemic Policy Adjustment on Public Concerns and Emotional Feedback Using the ABSA Approach,2024,10.1007/978-3-031-60260-3_1,W4398217963,OpenAlex,14
+P027,Understanding Fine-Grained Sentiments of Super-Priority Destination Visitors using Multi-task Learning for Extraction of Aspect Terms and Polarity Classification on Reviews,2024,10.1016/j.procs.2024.03.045,W4396220550,OpenAlex,19
+P028,A Comparative Study of X Data About the NHS Using Sentiment Analysis,2025,10.3390/bdcc9100244,W4414452320,OpenAlex,19
+P029,Enhancing Aspect-Based Sentiment Analysis in Tourism Reviews Through Hybrid Data Augmentation,2025,10.47738/jads.v6i3.842,W7128253097,OpenAlex,21
+P030,Domain-Specific Fine-Tuning of IndoBERT for Aspect-Based Sentiment Analysis in Indonesian Travel User-Generated Content,2025,10.20473/jisebi.11.1.30-40,W4409258338,OpenAlex,29
+P031,Aspect-Based Sentiment Analysis of blu Application Reviews Using IndoBERT,2025,10.1109/icdsg67714.2025.11381388,W7154229921,OpenAlex,25
+P032,ASTE-RL: A Reinforcement Learning-Based Aspect Sentiment Triplet Extraction in Bahasa Indonesia,2025,10.1109/icodse68111.2025.11351796,W7125955136,OpenAlex,8
+P033,OptiASAR: Optimized Aspect-Based Sentiment Analysis of Reviews With BiLSTM-GRU and NER-BERT in Healthcare Decision-Making,2025,10.1109/access.2025.3549303,W4408181547,OpenAlex,31
+P034,Optimizing Aspect-Based Sentiment Analysis Using BERT for Comprehensive Analysis of Indonesian Student Feedback,2025,10.3390/app15010172,W4405945128,OpenAlex,35
+P035,A Hybrid Lexicon-LLM Framework for Aspect- Based Sentiment Analysis in Indonesian Text,2025,10.1109/bts-i2c67944.2025.11399479,W7131426593,OpenAlex,10
+P036,Aspect-Based Sentiment Analysis of Indonesian YouTube Comments on Electric and Hybrid Vehicles Using IndoBERT and IndoRoBERTa,2025,10.1109/icdsg67714.2025.11381348,W7154300906,OpenAlex,16
+P037,A Comparative Study of Transformer-Based Models for Aspect-Based Sentiment Analysis on Indonesian Hotel Reviews,2025,10.1109/isriti68345.2025.11393430,W7130688406,OpenAlex,27
+P038,Mitigating Technostress in Indonesian Maternity Application: An Evaluation Using the PyABSA Framework for Aspect-Based Sentiment Analysis,2025,10.1109/icodsa67155.2025.11157354,W4414197769,OpenAlex,39
+P039,A Systematic Literature Review on the Application of BERT-Based Topic Modeling and Aspect-Based Sentiment Analysis in Tourism Review Texts,2025,10.1109/icdsg67714.2025.11381306,W7154211004,OpenAlex,40
+P040,Aspect-Based Sentiment Analysis of Beauty Product Reviews in Indonesian,2025,10.1109/icetisi67983.2025.11405934,W7131818644,OpenAlex,22
+P041,Performance Comparison Analysis of Aspect-Based Sentiment Analysis (ABSA) in Deep Learning and Machine Learning on Indonesia's Tourism Destinations on Google Maps,2025,10.1109/isemantic67418.2025.11292266,W4417471010,OpenAlex,18
+P042,Aspect-Based Sentiment Analysis in Indonesian Hotel Reviews: Machine Learning versus Large Language Models,2025,10.1109/isemantic67418.2025.11292470,W4417470905,OpenAlex,24
+P043,"A Hybrid RoBERTa—Rule-based Aspect-based Sentiment Analysis Model for Hospital Patient Reviews: Development, Validation and Case Application in India",2025,10.56808/2586-940x.1170,W7117250517,OpenAlex,21
+P044,Instruction-Tuned Large Language Models for Aspect-Based Sentiment Analysis: A Case Study on Turkish Banking Data,2025,10.1109/ubmk67458.2025.11207055,W4415524060,OpenAlex,4
+P045,Integration of Knowledge Graph and BERT for Sentiment Analysis of Indonesian Product Reviews,2025,10.1109/icimtech67074.2025.11265009,W4417003451,OpenAlex,27
+P046,Assessing m-Government Service Quality: A Transformer-Based Sentiment and Topic Modeling Analysis of Indonesia's Police Super App,2025,10.1109/citsm67730.2025.11291473,W7116771082,OpenAlex,30
+P047,Unveiling Sentiment Nuances: Comparative Study on Aspect Based Sentiment Analysis Approaches,2025,10.1109/aisummit66170.2025.11410711,W7133545390,OpenAlex,26
+P048,Analysis of Tourist Perceptions of Islamic Religious Tourism in Java Island Based on TOURQUAL Dimensions Using IndoBERT and ABSA Model,2025,10.1109/comnetsat68601.2025.11324798,W7123798624,OpenAlex,14
+P049,Revealing Patient Dissatisfaction With Health Care Resource Allocation in Multiple Dimensions Using Large Language Models and the International Classification of Diseases 11th Revision: Aspect-Based Sentiment Analysis,2025,10.2196/66344,W4407139145,OpenAlex,58
+P050,Enhancing Aspect-Based Sentiment Analysis in Student Reviews Using Bidirectional Autoencoder and Index Generator Algorithm,2025,10.18421/tem144-48,W4416793485,OpenAlex,39
+P051,Aspect-Based Sentiment Analysis (ABSA): A Review of Techniques and Applications,2025,10.1109/upwiecon67212.2025.11390535,W7131073991,OpenAlex,17
+P052,Multi Aspect Sentiment Analysis of User Reviews on the Gojek Application on the Google Play Store using the BERT-BiLSTM Method,2025,10.1109/iccai65301.2025.11279581,W7118698677,OpenAlex,16
+P053,Understanding Evolving Sentiment Dynamics in Indonesian Disaster-Related Tweets using IndoBERT and Temporal Analysis,2025,10.1109/icaicta67604.2025.11335108,W7123910787,OpenAlex,20
+P054,ESG-IDX: A Framework to Utilize ESG-Related News Sentiment for Indonesia Stock Price Prediction,2025,10.1109/icaicta67604.2025.11335140,W7123664627,OpenAlex,16
+P055,Detecting Ethnic Conflict in Social Media with Transformers and Augmented Data,2025,10.1016/j.procs.2025.04.501,W4410252959,OpenAlex,46
+P056,Analyzing Sleep Behavior Using BERT-BiLSTM and Fine-Tuned GPT-2 Sentiment Classification: Comparison Study,2025,10.2196/70753,W4414656995,OpenAlex,27
+P057,Automatic Medicine Suggestion Generation Using Generative Artificial Intelligence Based on Customer Reviews,2025,10.1109/icercs65898.2025.11580968,W7166893072,OpenAlex,25
+P058,A Sentiment-Aware and Explainable Hybrid Recommender System Based on Ratings and Transformer Embeddings,2026,10.1007/s44196-026-01305-z,W7155717040,OpenAlex,35
+P059,"Reframing sentiment analysis in the LLM Era: a comprehensive review of methods, evaluation, and sustainability",2026,10.1007/s10462-026-11684-6,W7204487133,OpenAlex,156
+P060,ELSA-ABSA: Ensemble LLM Supervision with Adapter-based Fine-tuning for Educational ABSA,2026,10.22266/ijies2026.0930.64,W7204633989,OpenAlex,29
+P061,Semantic-enhanced aspect-based sentiment analysis (SEM-EABSA) for drug reviews,2026,10.1016/j.ibmed.2026.100369,W7151932240,OpenAlex,13
+P062,Trust Isn’t Binary: Analysis of User Sentiment for Assistive Human–Robot Interaction,2026,10.3390/machines14050488,W7160091306,OpenAlex,36
+P063,Fine-Grained Aspect-Based Sentiment Analysis on Indonesian E-Commerce Reviews Using Multi-Task Learning with Pretrained Transformer Models,2026,10.1109/siml69834.2026.11621828,W7171943176,OpenAlex,19
+P064,Hybrid IndoBERT-LLaMA for Aspect-based Sentiment Analysis of Indonesian Mobile Banking Reviews,2026,10.1109/iccmc69250.2026.11624719,W7171696510,OpenAlex,14
+P065,Benchmarking Aspect-Based Sentiment Analysis on Indonesian Mobile JKN Reviews using Transformer Models,2026,10.1109/ies71033.2026.11702744,W7214915177,OpenAlex,18
+P066,Aspect-Based Sentiment Analysis of Indonesian Internet Service Provider Reviews Using Fine-Tuned IndoBERT and Clause Segmentation,2026,10.1109/ies71033.2026.11702659,W7214938940,OpenAlex,19
+P067,Aspect-Based Sentiment Analysis of Public Opinion on the Free Nutritious Meal Program on Platform X Using Indobert and Twitter-XLM-ROBERTa,2026,10.1109/icodsa71861.2026.11754828,W7225183472,OpenAlex,20
+P068,EHSAN: Leveraging ChatGPT in a Hybrid Framework for Arabic Aspect-Based Sentiment Analysis in Healthcare,2026,10.1007/978-3-032-06744-9_2,W4415720702,OpenAlex,18
+P069,ABSA-MiniIndoBERT: Distilled Version of IndoBERT-lite using MiniALBERT Knowledge Distillation for Efficient Indonesian ABSA,2026,10.1109/iciss71466.2026.11715363,W7216331781,OpenAlex,22
+P070,Aspect-Based Sentiment Analysis of Hospitality App Reviews Using LDA Alpha-Eta Tuning and IndoBERT,2026,10.1109/icimtech202671078.2026.11699044,W7214619540,OpenAlex,21
+P071,Multi-Task Transformer-Based Aspect Sentiment Analysis for Indonesian Energy and Mining Discourse,2026,10.1109/iccraids67816.2026.11519740,W7162076457,OpenAlex,33
+P072,Integrating IndoBERT and CNN-LSTM with DeepSHAP for Explainable ESG Aspect-Based Sentiment Analysis in the Hotel Industry,2026,10.1109/iciss71466.2026.11715085,W7216206936,OpenAlex,28
+P073,Deep Learning Approaches for Aspect-Based Sentiment Analysis on Indonesian E-Commerce Product Reviews,2026,10.1109/icimtech202671078.2026.11699003,W7214661052,OpenAlex,21
+P074,"Aspect-Based Sentiment Analysis of Global, National, and Local Coffee Consumer Perceptions on Google Reviews Using a Python Model",2026,10.1109/siml69834.2026.11621279,W7172024458,OpenAlex,19
+P075,From Pain to Praise: Aspect-Based Sentiment Analysis for Norwegian Patient Feedback,2026,10.18653/v1/2026.healing-1.16,W7140093108,OpenAlex,20
+P076,An Explainable Hybrid CRF–Weighted-Average Ensemble–LIME Framework for Aspect-Based Sentiment Analysis of Multilingual Hospital Reviews,2026,10.1155/int/4928353,W7203894846,OpenAlex,31
+P077,A Comparison of Potentials and Limitations of Transformer Models for Aspect-Based Medical Sentiment Analysis,2026,10.1007/978-3-032-00652-3_25,W4413342331,OpenAlex,21
+P078,Transformer-Based ABSA for Sentiment Prediction on Indonesia's Economic Policy Discourse Using Youtube Data,2026,10.1109/isiber68248.2026.11470009,W7154599104,OpenAlex,17
+P079,Comparative Study of LLMs and BERT for Informal Indonesian TikTok Sentiment Analysis,2026,10.1109/icetsis68266.2026.11549346,W7164565920,OpenAlex,18
+P080,Transformer-Based Aspect Sentiment Analysis for Drug Review Mining: A Comparative Evaluation,2026,10.1007/978-3-032-15346-3_18,W7130508318,OpenAlex,27
+P081,Aspect and Effect Polarity Classification in German Clinical Text with a Two-Stage Transformer Pipeline,2026,10.1109/cbms69103.2026.00044,W7221189892,OpenAlex,19
+P082,AR Aspects-Based User Sentiment Analysis on Google Translate,2026,10.1109/icadaai64945.2026.11679181,W7213134567,OpenAlex,19
+P083,What Single-Topic Summaries Miss in Hospital Reviews—Aspect-Level Evaluative Structure Using Generative Pretrained Transformer–Based Sentiment Analysis: Content Analysis,2026,10.2196/92325,W7203648758,OpenAlex,31
+P084,SEAGULL: Sentiment-Enhanced Adaptive Graph Understanding with Lexicon-Linked Learning for Multiple Scenarios,2026,10.1109/idciot67589.2026.11455840,W7147585579,OpenAlex,17
+P085,Sentiment analysis model development with knowledge enrichment based on dictionary using Dictabsa method and KBBI on Indonesian texts,2026,10.1016/j.procs.2026.07.144,W7169554998,OpenAlex,20
+P086,Sentiment Analysis on Tourism Villages with Sustainable Tourism Concept Based on Reviews on Google Maps using EMC-GCN and CNN-LSTM,2026,10.1109/icosdia70683.2026.11689901,W7213532008,OpenAlex,17

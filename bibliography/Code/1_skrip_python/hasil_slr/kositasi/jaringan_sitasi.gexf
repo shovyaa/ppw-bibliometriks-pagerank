@@ -1,0 +1,1738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-03">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="jenis" type="string" />
+      <attribute id="1" title="judul" type="string" />
+      <attribute id="2" title="dikutip" type="long" />
+    </attributes>
+    <nodes>
+      <node id="P001" label="P001 LETS: A Label-Efficient Training Scheme for Aspect-Based Sentiment Analysis by U">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P002" label="P002 Well-being in plastic surgery: Deep learning reveals patients' evaluations">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P003" label="P003 Human Language Comprehension in Aspect Phrase Extraction with Importance Weighti">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P004" label="P004 Aspect extraction and classification for sentiment analysis in drug reviews">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P005" label="P005 The Case of Aspect in Sentiment Analysis: Seeking Attention or Co-Dependency?">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P006" label="P006 Aspect-based Sentiment Analysis of Radiology Patient Experience Surveys: A Cohor">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P007" label="P007 A New Approach for Vietnamese Aspect-Based Sentiment Analysis">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P008" label="P008 Aspect-based sentiment analysis on student reviews using the Indo-Bert base mode">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P009" label="P009 ASPECT-BASED SENTIMENT ANALYSIS ON CHATGPT IN TWITTER USING BIDIRECTIONAL ENCODE">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P010" label="P010 Deep learning-based application for multilevel sentiment analysis of Indonesian ">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P011" label="P011 Indo LEGO-ABSA: A Multitask Generative Aspect Based Sentiment Analysis for Indon">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P012" label="P012 Deep Learning Approach for Aspect-Based Sentiment Analysis on Indonesian Hospita">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P013" label="P013 Multilabel Sentiment Analysis Of Hate Speech Using The Combination Of Indo Bert ">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P014" label="P014 Towards Comparable Ratings: Quantifying Evaluative Phrases in Physician Reviews">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P015" label="P015 Aspect-based sentiment-analysis using topic modelling and machine-learning">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P016" label="P016 Listening to Patients: Advanced Arabic Aspect-Based Sentiment Analysis Using Tra">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P017" label="P017 ABSA of Indonesian customer reviews using IndoBERT: single-sentence and sentence">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P018" label="P018 Aspect-based sentiment analysis of drug reviews using multi-task learning based ">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P019" label="P019 Utilizing Sentiment Insights for Software Evalution with Aspect-Based Sentiment ">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P020" label="P020 Multi-Label Aspect-Sentiment Classification on Indonesian Cosmetic Product Revie">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P021" label="P021 Aspect Based Sentiment Analysis Using Modified Latent Dirichlet Allocation and O">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P022" label="P022 Aspect-Based Sentiment Analysis on Social Media X for Electric Vehicles (EV) in ">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P023" label="P023 Aspect-Based Sentiment Analysis on PLN Mobile Application Using Word Embedding B">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P024" label="P024 Investigation of challenges in aspect-based sentiment analysis enhanced using so">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P025" label="P025 Sentiment Analysis of Halodoc Application Reviews Based on Service Quality Aspec">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P026" label="P026 Analyzing Influence of Epidemic Policy Adjustment on Public Concerns and Emotion">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P027" label="P027 Understanding Fine-Grained Sentiments of Super-Priority Destination Visitors usi">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P028" label="P028 A Comparative Study of X Data About the NHS Using Sentiment Analysis">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P029" label="P029 Enhancing Aspect-Based Sentiment Analysis in Tourism Reviews Through Hybrid Data">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P030" label="P030 Domain-Specific Fine-Tuning of IndoBERT for Aspect-Based Sentiment Analysis in I">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P031" label="P031 Aspect-Based Sentiment Analysis of blu Application Reviews Using IndoBERT">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P032" label="P032 ASTE-RL: A Reinforcement Learning-Based Aspect Sentiment Triplet Extraction in B">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P033" label="P033 OptiASAR: Optimized Aspect-Based Sentiment Analysis of Reviews With BiLSTM-GRU a">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P034" label="P034 Optimizing Aspect-Based Sentiment Analysis Using BERT for Comprehensive Analysis">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P035" label="P035 A Hybrid Lexicon-LLM Framework for Aspect- Based Sentiment Analysis in Indonesia">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P036" label="P036 Aspect-Based Sentiment Analysis of Indonesian YouTube Comments on Electric and H">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P037" label="P037 A Comparative Study of Transformer-Based Models for Aspect-Based Sentiment Analy">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P038" label="P038 Mitigating Technostress in Indonesian Maternity Application: An Evaluation Using">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P039" label="P039 A Systematic Literature Review on the Application of BERT-Based Topic Modeling a">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P040" label="P040 Aspect-Based Sentiment Analysis of Beauty Product Reviews in Indonesian">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P041" label="P041 Performance Comparison Analysis of Aspect-Based Sentiment Analysis (ABSA) in Dee">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P042" label="P042 Aspect-Based Sentiment Analysis in Indonesian Hotel Reviews: Machine Learning ve">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P043" label="P043 A Hybrid RoBERTa—Rule-based Aspect-based Sentiment Analysis Model for Hospital P">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P044" label="P044 Instruction-Tuned Large Language Models for Aspect-Based Sentiment Analysis: A C">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P045" label="P045 Integration of Knowledge Graph and BERT for Sentiment Analysis of Indonesian Pro">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P046" label="P046 Assessing m-Government Service Quality: A Transformer-Based Sentiment and Topic ">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P047" label="P047 Unveiling Sentiment Nuances: Comparative Study on Aspect Based Sentiment Analysi">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P048" label="P048 Analysis of Tourist Perceptions of Islamic Religious Tourism in Java Island Base">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P049" label="P049 Revealing Patient Dissatisfaction With Health Care Resource Allocation in Multip">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P050" label="P050 Enhancing Aspect-Based Sentiment Analysis in Student Reviews Using Bidirectional">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P051" label="P051 Aspect-Based Sentiment Analysis (ABSA): A Review of Techniques and Applications">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P052" label="P052 Multi Aspect Sentiment Analysis of User Reviews on the Gojek Application on the ">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P053" label="P053 Understanding Evolving Sentiment Dynamics in Indonesian Disaster-Related Tweets ">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P054" label="P054 ESG-IDX: A Framework to Utilize ESG-Related News Sentiment for Indonesia Stock P">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P055" label="P055 Detecting Ethnic Conflict in Social Media with Transformers and Augmented Data">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P056" label="P056 Analyzing Sleep Behavior Using BERT-BiLSTM and Fine-Tuned GPT-2 Sentiment Classi">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P057" label="P057 Automatic Medicine Suggestion Generation Using Generative Artificial Intelligenc">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P058" label="P058 A Sentiment-Aware and Explainable Hybrid Recommender System Based on Ratings and">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P059" label="P059 Reframing sentiment analysis in the LLM Era: a comprehensive review of methods, ">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P060" label="P060 ELSA-ABSA: Ensemble LLM Supervision with Adapter-based Fine-tuning for Education">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P061" label="P061 Semantic-enhanced aspect-based sentiment analysis (SEM-EABSA) for drug reviews">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P062" label="P062 Trust Isn’t Binary: Analysis of User Sentiment for Assistive Human–Robot Interac">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P063" label="P063 Fine-Grained Aspect-Based Sentiment Analysis on Indonesian E-Commerce Reviews Us">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P064" label="P064 Hybrid IndoBERT-LLaMA for Aspect-based Sentiment Analysis of Indonesian Mobile B">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P065" label="P065 Benchmarking Aspect-Based Sentiment Analysis on Indonesian Mobile JKN Reviews us">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P066" label="P066 Aspect-Based Sentiment Analysis of Indonesian Internet Service Provider Reviews ">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P067" label="P067 Aspect-Based Sentiment Analysis of Public Opinion on the Free Nutritious Meal Pr">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P068" label="P068 EHSAN: Leveraging ChatGPT in a Hybrid Framework for Arabic Aspect-Based Sentimen">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P069" label="P069 ABSA-MiniIndoBERT: Distilled Version of IndoBERT-lite using MiniALBERT Knowledge">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P070" label="P070 Aspect-Based Sentiment Analysis of Hospitality App Reviews Using LDA Alpha-Eta T">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P071" label="P071 Multi-Task Transformer-Based Aspect Sentiment Analysis for Indonesian Energy and">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P072" label="P072 Integrating IndoBERT and CNN-LSTM with DeepSHAP for Explainable ESG Aspect-Based">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P073" label="P073 Deep Learning Approaches for Aspect-Based Sentiment Analysis on Indonesian E-Com">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P074" label="P074 Aspect-Based Sentiment Analysis of Global, National, and Local Coffee Consumer P">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P075" label="P075 From Pain to Praise: Aspect-Based Sentiment Analysis for Norwegian Patient Feedb">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P076" label="P076 An Explainable Hybrid CRF–Weighted-Average Ensemble–LIME Framework for Aspect-Ba">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P077" label="P077 A Comparison of Potentials and Limitations of Transformer Models for Aspect-Base">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P078" label="P078 Transformer-Based ABSA for Sentiment Prediction on Indonesia's Economic Policy D">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P079" label="P079 Comparative Study of LLMs and BERT for Informal Indonesian TikTok Sentiment Anal">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P080" label="P080 Transformer-Based Aspect Sentiment Analysis for Drug Review Mining: A Comparativ">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P081" label="P081 Aspect and Effect Polarity Classification in German Clinical Text with a Two-Sta">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P082" label="P082 AR Aspects-Based User Sentiment Analysis on Google Translate">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P083" label="P083 What Single-Topic Summaries Miss in Hospital Reviews—Aspect-Level Evaluative Str">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P084" label="P084 SEAGULL: Sentiment-Enhanced Adaptive Graph Understanding with Lexicon-Linked Lea">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P085" label="P085 Sentiment analysis model development with knowledge enrichment based on dictiona">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="P086" label="P086 Sentiment Analysis on Tourism Villages with Sustainable Tourism Concept Based on">
+        <attvalues>
+          <attvalue for="0" value="korpus" />
+        </attvalues>
+      </node>
+      <node id="W2081580037" label="Miller (1995)">
+        <attvalues>
+          <attvalue for="1" value="WordNet: a lexical database for English" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2095705004" label="Srivastava (2014)">
+        <attvalues>
+          <attvalue for="1" value="Dropout: a simple way to prevent neural networks from overfitting" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2251648804" label="Pontiki (2014)">
+        <attvalues>
+          <attvalue for="1" value="SemEval-2014 Task 4: Aspect Based Sentiment Analysis" />
+          <attvalue for="2" value="14" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2518806256" label="Ruder (2016)">
+        <attvalues>
+          <attvalue for="1" value="A Hierarchical Model of Reviews for Aspect-based Sentiment Analysis" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2561529111" label="Speer (2017)">
+        <attvalues>
+          <attvalue for="1" value="ConceptNet 5.5: An Open Multilingual Graph of General Knowledge" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2562607067" label="Wang (2016)">
+        <attvalues>
+          <attvalue for="1" value="Attention-based LSTM for Aspect-level Sentiment Classification" />
+          <attvalue for="2" value="6" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2895547478" label="Ha (2018)">
+        <attvalues>
+          <attvalue for="1" value="Deep Learning for Aspect-Based Sentiment Analysis: A Comparative Review" />
+          <attvalue for="2" value="8" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2900401454" label="Brun (2018)">
+        <attvalues>
+          <attvalue for="1" value="Aspect Based Sentiment Analysis into the Wild" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2952357537" label="Xu (2019)">
+        <attvalues>
+          <attvalue for="1" value="BERT Post-Training for Review Reading Comprehension and Aspect-based Sentiment Analysis" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2954278700" label="Sun (2019)">
+        <attvalues>
+          <attvalue for="1" value="Utilizing BERT for Aspect-Based Sentiment Analysis via Constructing Auxiliary Sentence" />
+          <attvalue for="2" value="7" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2963341956" label="Devlin (2019)">
+        <attvalues>
+          <attvalue for="1" value="BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding" />
+          <attvalue for="2" value="20" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2971296908" label="Wei (2019)">
+        <attvalues>
+          <attvalue for="1" value="EDA: Easy Data Augmentation Techniques for Boosting Performance on Text Classification Tasks" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3003963580" label="Nazir (2020)">
+        <attvalues>
+          <attvalue for="1" value="Issues and Challenges of Aspect-based Sentiment Analysis: A Comprehensive Survey" />
+          <attvalue for="2" value="10" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2985056549" label="Li (2019)">
+        <attvalues>
+          <attvalue for="1" value="Exploiting BERT for End-to-End Aspect-based Sentiment Analysis" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2947851192" label="Zhou (2019)">
+        <attvalues>
+          <attvalue for="1" value="Deep Learning for Aspect-Level Sentiment Classification: Survey, Vision, and Challenges" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2964236337" label="Zhang (2018)">
+        <attvalues>
+          <attvalue for="1" value="Deep learning for sentiment analysis: A survey" />
+          <attvalue for="2" value="5" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2757057870" label="Clercq (2017)">
+        <attvalues>
+          <attvalue for="1" value="Towards an integrated pipeline for aspect-based sentiment analysis in various domains" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2626778328" label="Vaswani (2017)">
+        <attvalues>
+          <attvalue for="1" value="Attention Is All You Need" />
+          <attvalue for="2" value="8" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2493916176" label="Bojanowski (2017)">
+        <attvalues>
+          <attvalue for="1" value="Enriching Word Vectors with Subword Information" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2465978385" label="Pontiki (2016)">
+        <attvalues>
+          <attvalue for="1" value="SemEval-2016 Task 5: Aspect Based Sentiment Analysis" />
+          <attvalue for="2" value="9" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2251792193" label="Nguyen (2015)">
+        <attvalues>
+          <attvalue for="1" value="PhraseRNN: Phrase Recursive Neural Network for Aspect-based Sentiment Analysis" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2251294039" label="Pontiki (2015)">
+        <attvalues>
+          <attvalue for="1" value="SemEval-2015 Task 12: Aspect Based Sentiment Analysis" />
+          <attvalue for="2" value="6" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2039518965" label="Chinsha (2015)">
+        <attvalues>
+          <attvalue for="1" value="A syntactic approach for aspect based opinion mining" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3122952517" label="Mayzlin (2014)">
+        <attvalues>
+          <attvalue for="1" value="Promotional Reviews: An Empirical Investigation of Online Review Manipulation" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2068833688" label="Emmert (2013)">
+        <attvalues>
+          <attvalue for="1" value="Eight Questions About Physician-Rating Websites: A Systematic Review" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2131774270" label="Schuster (1997)">
+        <attvalues>
+          <attvalue for="1" value="Bidirectional recurrent neural networks" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2113952909" label="Rodgers (1988)">
+        <attvalues>
+          <attvalue for="1" value="Thirteen Ways to Look at the Correlation Coefficient" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4232475737" label="Acock (1979)">
+        <attvalues>
+          <attvalue for="1" value="A Measure of Association for Nonparametric Statistics" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2164777277" label="Landis (1977)">
+        <attvalues>
+          <attvalue for="1" value="The Measurement of Observer Agreement for Categorical Data" />
+          <attvalue for="2" value="5" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2053154970" label="Cohen (1960)">
+        <attvalues>
+          <attvalue for="1" value="A Coefficient of Agreement for Nominal Scales" />
+          <attvalue for="2" value="7" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3048936263" label="Kersting (2021)">
+        <attvalues>
+          <attvalue for="1" value="Towards Aspect Extraction and Classification for Opinion Mining with Deep Sequence Networks" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3012509427" label="Kersting (2020)">
+        <attvalues>
+          <attvalue for="1" value="Aspect Phrase Extraction in Sentiment Analysis with Deep Learning" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2019438374" label="López (2012)">
+        <attvalues>
+          <attvalue for="1" value="What Patients Say About Their Doctors Online: A Qualitative Content Analysis" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2550799801" label="Liu (2016)">
+        <attvalues>
+          <attvalue for="1" value="Ranking products through online reviews: A method based on sentiment analysis technique and intuitionistic fuzzy set theory" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2983040767" label="Conneau (2020)">
+        <attvalues>
+          <attvalue for="1" value="Unsupervised Cross-lingual Representation Learning at Scale" />
+          <attvalue for="2" value="8" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W6925167662" label="? (n.d.)">
+        <attvalues>
+          <attvalue for="1" value="" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2159583324" label="Bodenreider (2003)">
+        <attvalues>
+          <attvalue for="1" value="The Unified Medical Language System (UMLS): integrating biomedical terminology" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2798859316" label="Gräßer (2018)">
+        <attvalues>
+          <attvalue for="1" value="Aspect-Based Sentiment Analysis of Drug Reviews Applying Cross-Domain and Cross-Data Learning" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2896457183" label="Devlin (2018)">
+        <attvalues>
+          <attvalue for="1" value="BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding" />
+          <attvalue for="2" value="6" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3005328069" label="Han (2020)">
+        <attvalues>
+          <attvalue for="1" value="Aspect-Level Drug Reviews Sentiment Analysis Based on Double BiGRU and Knowledge Transfer" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4211186029" label="Liu (2012)">
+        <attvalues>
+          <attvalue for="1" value="Sentiment Analysis and Opinion Mining" />
+          <attvalue for="2" value="5" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W1522301498" label="Kingma (2014)">
+        <attvalues>
+          <attvalue for="1" value="Adam: A Method for Stochastic Optimization" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2253519362" label="Schouten (2015)">
+        <attvalues>
+          <attvalue for="1" value="Survey on Aspect-Level Sentiment Analysis" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2612769033" label="Liu (2012)">
+        <attvalues>
+          <attvalue for="1" value="Sentiment Analysis and Opinion Mining" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2786411768" label="Cambria (2017)">
+        <attvalues>
+          <attvalue for="1" value="Sentiment Analysis Is a Big Suitcase" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2911489562" label="Lee (2019)">
+        <attvalues>
+          <attvalue for="1" value="BioBERT: a pre-trained biomedical language representation model for biomedical text mining" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2963716420" label="Alsentzer (2019)">
+        <attvalues>
+          <attvalue for="1" value="Publicly Available Clinical" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2970971581" label="Paszke (2019)">
+        <attvalues>
+          <attvalue for="1" value="PyTorch: An Imperative Style, High-Performance Deep Learning Library" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2978017171" label="Sanh (2019)">
+        <attvalues>
+          <attvalue for="1" value="DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2979826702" label="Wolf (2020)">
+        <attvalues>
+          <attvalue for="1" value="Transformers: State-of-the-Art Natural Language Processing" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3009874600" label="Li (2020)">
+        <attvalues>
+          <attvalue for="1" value="Enhancing BERT Representation With Context-Aware Embedding for Aspect-Based Sentiment Analysis" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3215875089" label="Wu (2021)">
+        <attvalues>
+          <attvalue for="1" value="Phrase dependency relational graph attention network for Aspect-based Sentiment Analysis" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2102117374" label="Denecke (2015)">
+        <attvalues>
+          <attvalue for="1" value="Sentiment analysis in medical settings: New opportunities and challenges" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3216751171" label="Bansal (2021)">
+        <attvalues>
+          <attvalue for="1" value="Aspect-Based Sentiment Analysis Using Attribute Extraction of Hospital Reviews" />
+          <attvalue for="2" value="6" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2981852735" label="Raffel (2019)">
+        <attvalues>
+          <attvalue for="1" value="Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer" />
+          <attvalue for="2" value="5" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3176038554" label="Yan (2021)">
+        <attvalues>
+          <attvalue for="1" value="A Unified Generative Framework for Aspect-based Sentiment Analysis" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3005967578" label="Azhar (2019)">
+        <attvalues>
+          <attvalue for="1" value="Multi-label Aspect Categorization with Convolutional Neural Networks and Extreme Gradient Boosting" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3094833908" label="Af’idah (2020)">
+        <attvalues>
+          <attvalue for="1" value="Long Short Term Memory Convolutional Neural Network for Indonesian Sentiment Analysis towards Touristic Destination Reviews" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3132746979" label="Muhammad (2021)">
+        <attvalues>
+          <attvalue for="1" value="Sentiment Analysis Using Word2vec And Long Short-Term Memory (LSTM) For Indonesian Hotel Reviews" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3160178538" label="Yadav (2021)">
+        <attvalues>
+          <attvalue for="1" value="Positionless aspect based sentiment analysis using attention mechanism" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4320031130" label="Jayanto (2022)">
+        <attvalues>
+          <attvalue for="1" value="Aspect-based sentiment analysis for hotel reviews using an improved model of long short-term memory" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4312908198" label="Zhang (2022)">
+        <attvalues>
+          <attvalue for="1" value="A Survey on Aspect-Based Sentiment Analysis: Tasks, Methods, and Challenges" />
+          <attvalue for="2" value="10" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2766846959" label="Ekawati (2017)">
+        <attvalues>
+          <attvalue for="1" value="Aspect-based sentiment analysis for Indonesian restaurant reviews" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2794259165" label="AL-Smadi (2018)">
+        <attvalues>
+          <attvalue for="1" value="Using long short-term memory deep neural networks for aspect-based sentiment analysis of Arabic reviews" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2971292190" label="Rietzler (2019)">
+        <attvalues>
+          <attvalue for="1" value="Adapt or Get Left Behind: Domain Adaptation through BERT Language Model Finetuning for Aspect-Target Sentiment Classification" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3116407756" label="Wilie (2020)">
+        <attvalues>
+          <attvalue for="1" value="IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding" />
+          <attvalue for="2" value="18" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3191135439" label="Amalia (2021)">
+        <attvalues>
+          <attvalue for="1" value="Aspect-Based Sentiment Analysis on Indonesian Restaurant Review Using a Combination of Convolutional Neural Network and Contextualized Word Embedding" />
+          <attvalue for="2" value="6" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3198028918" label="Cahyaningtyas (2021)">
+        <attvalues>
+          <attvalue for="1" value="Deep Learning for Aspect-Based Sentiment Analysis on Indonesian Hotels Reviews" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2064675550" label="Hochreiter (1997)">
+        <attvalues>
+          <attvalue for="1" value="Long Short-Term Memory" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2147880316" label="Lafferty (2001)">
+        <attvalues>
+          <attvalue for="1" value="Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2782303220" label="Syed (2017)">
+        <attvalues>
+          <attvalue for="1" value="Full-Text or Abstract? Examining Topic Coherence Scores Using Latent Dirichlet Allocation" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4387404459" label="Kontonatsios (2023)">
+        <attvalues>
+          <attvalue for="1" value="FABSA: An aspect-based sentiment analysis dataset of user reviews" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4402601975" label="Hua (2024)">
+        <attvalues>
+          <attvalue for="1" value="A systematic review of aspect-based sentiment analysis: domains, methods, and trends" />
+          <attvalue for="2" value="7" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3176169354" label="Abdul-Mageed (2021)">
+        <attvalues>
+          <attvalue for="1" value="ARBERT &amp; MARBERT: Deep Bidirectional Transformers for Arabic" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3116295307" label="Koto (2020)">
+        <attvalues>
+          <attvalue for="1" value="IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP" />
+          <attvalue for="2" value="11" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3135415245" label="Azhar (2020)">
+        <attvalues>
+          <attvalue for="1" value="Fine-tuning Pretrained Multilingual BERT Model for Indonesian Aspect-based Sentiment Analysis" />
+          <attvalue for="2" value="6" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4306852626" label="Said (2022)">
+        <attvalues>
+          <attvalue for="1" value="Aspect-Based Sentiment Analysis on Indonesian Presidential Election Using Deep Learning" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4362544644" label="Tiwari (2023)">
+        <attvalues>
+          <attvalue for="1" value="Comparative Analysis on Aspect-based Sentiment using BERT" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4381737009" label="Nissa (2023)">
+        <attvalues>
+          <attvalue for="1" value="Multi-label text classification of Indonesian customer reviews using bidirectional encoder representations from transformers language model" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3080910531" label="Setiawan (2020)">
+        <attvalues>
+          <attvalue for="1" value="Bidirectional GRU for Targeted Aspect-Based Sentiment Analysis Based on Character-Enhanced Token-Embedding and Multi-Level Attention" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3121883613" label="Abdelgwad (2021)">
+        <attvalues>
+          <attvalue for="1" value="Arabic aspect based sentiment analysis using bidirectional GRU based models" />
+          <attvalue for="2" value="6" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4205184193" label="Pang (2008)">
+        <attvalues>
+          <attvalue for="1" value="Opinion Mining and Sentiment Analysis" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2160660844" label="Hu (2004)">
+        <attvalues>
+          <attvalue for="1" value="Mining and summarizing customer reviews" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2975059944" label="Lan (2020)">
+        <attvalues>
+          <attvalue for="1" value="ALBERT: A Lite BERT for Self-supervised Learning of Language Representations" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4353094144" label="Denecke (2023)">
+        <attvalues>
+          <attvalue for="1" value="Sentiment analysis of clinical narratives: A scoping review" />
+          <attvalue for="2" value="5" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2792017515" label="Koto (2017)">
+        <attvalues>
+          <attvalue for="1" value="Inset lexicon: Evaluation of a word list for Indonesian sentiment analysis in microblogs" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4388702902" label="Chifu (2023)">
+        <attvalues>
+          <attvalue for="1" value="Sentiment Difficulty in Aspect-Based Sentiment Analysis" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4379260878" label="Imron (2023)">
+        <attvalues>
+          <attvalue for="1" value="Aspect Based Sentiment Analysis Marketplace Product Reviews Using BERT, LSTM, and CNN" />
+          <attvalue for="2" value="5" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3163841364" label="Birjali (2021)">
+        <attvalues>
+          <attvalue for="1" value="A comprehensive survey on sentiment analysis: Approaches, challenges and trends" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4210827551" label="Wankhade (2022)">
+        <attvalues>
+          <attvalue for="1" value="A survey on sentiment analysis methods, applications, and challenges" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4200182268" label="Brauwers (2022)">
+        <attvalues>
+          <attvalue for="1" value="A Survey on Aspect-Based Sentiment Classification" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2908510526" label="Loshchilov (2017)">
+        <attvalues>
+          <attvalue for="1" value="Decoupled Weight Decay Regularization" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2965373594" label="Liu (2019)">
+        <attvalues>
+          <attvalue for="1" value="RoBERTa: A Robustly Optimized BERT Pretraining Approach" />
+          <attvalue for="2" value="7" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4400002812" label="Aziz (2024)">
+        <attvalues>
+          <attvalue for="1" value="Unifying aspect-based sentiment analysis BERT and multi-layered graph convolutional networks for comprehensive sentiment dissection" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4401416267" label="Maroof (2024)">
+        <attvalues>
+          <attvalue for="1" value="Aspect-Based Sentiment Analysis for Service Industry" />
+          <attvalue for="2" value="5" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2250539671" label="Pennington (2014)">
+        <attvalues>
+          <attvalue for="1" value="Glove: Global Vectors for Word Representation" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4391070402" label="Marutho (2024)">
+        <attvalues>
+          <attvalue for="1" value="Optimizing aspect-based sentiment analysis using sentence embedding transformer, bayesian search clustering, and sparse attention mechanism" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4408941361" label="Ahmad (2025)">
+        <attvalues>
+          <attvalue for="1" value="Aspect-Based Sentiment Analysis: A Comprehensive Review and Open Research Challenges" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4387065779" label="Imron (2023)">
+        <attvalues>
+          <attvalue for="1" value="Deteksi Aspek Review E-Commerce Menggunakan IndoBERT Embedding dan CNN" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2054290230" label="Greaves (2013)">
+        <attvalues>
+          <attvalue for="1" value="Use of Sentiment Analysis for Capturing Patient Experience From Free-Text Comments Posted Online" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4403734512" label="Perikos (2024)">
+        <attvalues>
+          <attvalue for="1" value="Explainable Aspect-Based Sentiment Analysis Using Transformer Models" />
+          <attvalue for="2" value="4" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4408568363" label="Li (2025)">
+        <attvalues>
+          <attvalue for="1" value="Identifying healthcare needs with patient experience reviews using ChatGPT" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W1689771227" label="Parasuraman (1988)">
+        <attvalues>
+          <attvalue for="1" value="SERVQUAL: A multiple-Item Scale for measuring consumer perceptions of service quality" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4406335875" label="Nadeem (2025)">
+        <attvalues>
+          <attvalue for="1" value="Resolving ambiguity in natural language for enhancement of aspect-based sentiment analysis of hotel reviews" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W1832693441" label="Kim (2014)">
+        <attvalues>
+          <attvalue for="1" value="Convolutional Neural Networks for Sentence Classification" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3157745594" label="Yu (2021)">
+        <attvalues>
+          <attvalue for="1" value="PBCNN: Packet Bytes-based Convolutional Neural Network for Network Intrusion Detection" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W1572786359" label="Fang (2015)">
+        <attvalues>
+          <attvalue for="1" value="Sentiment analysis using product review data" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3030163527" label="B. (2020)">
+        <attvalues>
+          <attvalue for="1" value="Language Models are Few-Shot Learners" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W3168867926" label="Hu (2022)">
+        <attvalues>
+          <attvalue for="1" value="LoRA: Low-Rank Adaptation of Large Language Models" />
+          <attvalue for="2" value="3" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W1614298861" label="Mikolov (2013)">
+        <attvalues>
+          <attvalue for="1" value="Efficient Estimation of Word Representations in Vector Space" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W2151373442" label="Blei (2002)">
+        <attvalues>
+          <attvalue for="1" value="Latent Dirichlet Allocation" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+      <node id="W4233906183" label="Liu (2015)">
+        <attvalues>
+          <attvalue for="1" value="Sentiment Analysis: Mining Opinions, Sentiments, and Emotions" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="P001" target="W2081580037" id="0" weight="1" />
+      <edge source="P001" target="W2095705004" id="1" weight="1" />
+      <edge source="P001" target="W2251648804" id="2" weight="1" />
+      <edge source="P001" target="W2518806256" id="3" weight="1" />
+      <edge source="P001" target="W2561529111" id="4" weight="1" />
+      <edge source="P001" target="W2562607067" id="5" weight="1" />
+      <edge source="P001" target="W2895547478" id="6" weight="1" />
+      <edge source="P001" target="W2900401454" id="7" weight="1" />
+      <edge source="P001" target="W2952357537" id="8" weight="1" />
+      <edge source="P001" target="W2954278700" id="9" weight="1" />
+      <edge source="P001" target="W2963341956" id="10" weight="1" />
+      <edge source="P001" target="W2971296908" id="11" weight="1" />
+      <edge source="P002" target="W3003963580" id="12" weight="1" />
+      <edge source="P002" target="W2985056549" id="13" weight="1" />
+      <edge source="P002" target="W2947851192" id="14" weight="1" />
+      <edge source="P002" target="W2895547478" id="15" weight="1" />
+      <edge source="P002" target="W2964236337" id="16" weight="1" />
+      <edge source="P002" target="W2757057870" id="17" weight="1" />
+      <edge source="P002" target="W2626778328" id="18" weight="1" />
+      <edge source="P002" target="W2493916176" id="19" weight="1" />
+      <edge source="P002" target="W2465978385" id="20" weight="1" />
+      <edge source="P002" target="W2251792193" id="21" weight="1" />
+      <edge source="P002" target="W2251294039" id="22" weight="1" />
+      <edge source="P002" target="W2039518965" id="23" weight="1" />
+      <edge source="P002" target="W2251648804" id="24" weight="1" />
+      <edge source="P002" target="W3122952517" id="25" weight="1" />
+      <edge source="P002" target="W2068833688" id="26" weight="1" />
+      <edge source="P002" target="W2131774270" id="27" weight="1" />
+      <edge source="P002" target="W2113952909" id="28" weight="1" />
+      <edge source="P002" target="W4232475737" id="29" weight="1" />
+      <edge source="P002" target="W2164777277" id="30" weight="1" />
+      <edge source="P002" target="W2053154970" id="31" weight="1" />
+      <edge source="P002" target="W3048936263" id="32" weight="1" />
+      <edge source="P002" target="P003" id="33" weight="1" />
+      <edge source="P002" target="W3012509427" id="34" weight="1" />
+      <edge source="P002" target="W2963341956" id="35" weight="1" />
+      <edge source="P003" target="W2019438374" id="36" weight="1" />
+      <edge source="P003" target="W2039518965" id="37" weight="1" />
+      <edge source="P003" target="W2053154970" id="38" weight="1" />
+      <edge source="P003" target="W2164777277" id="39" weight="1" />
+      <edge source="P003" target="W2251294039" id="40" weight="1" />
+      <edge source="P003" target="W2251648804" id="41" weight="1" />
+      <edge source="P003" target="W2251792193" id="42" weight="1" />
+      <edge source="P003" target="W2465978385" id="43" weight="1" />
+      <edge source="P003" target="W2493916176" id="44" weight="1" />
+      <edge source="P003" target="W2550799801" id="45" weight="1" />
+      <edge source="P003" target="W2757057870" id="46" weight="1" />
+      <edge source="P003" target="W2947851192" id="47" weight="1" />
+      <edge source="P003" target="W2963341956" id="48" weight="1" />
+      <edge source="P003" target="W2964236337" id="49" weight="1" />
+      <edge source="P003" target="W2983040767" id="50" weight="1" />
+      <edge source="P003" target="W3003963580" id="51" weight="1" />
+      <edge source="P003" target="W3012509427" id="52" weight="1" />
+      <edge source="P003" target="W3048936263" id="53" weight="1" />
+      <edge source="P003" target="W6925167662" id="54" weight="1" />
+      <edge source="P004" target="W2081580037" id="55" weight="1" />
+      <edge source="P004" target="W2159583324" id="56" weight="1" />
+      <edge source="P004" target="W2798859316" id="57" weight="1" />
+      <edge source="P004" target="W2895547478" id="58" weight="1" />
+      <edge source="P004" target="W2896457183" id="59" weight="1" />
+      <edge source="P004" target="W2952357537" id="60" weight="1" />
+      <edge source="P004" target="W3005328069" id="61" weight="1" />
+      <edge source="P004" target="W4211186029" id="62" weight="1" />
+      <edge source="P005" target="W1522301498" id="63" weight="1" />
+      <edge source="P005" target="W2159583324" id="64" weight="1" />
+      <edge source="P005" target="W2253519362" id="65" weight="1" />
+      <edge source="P005" target="W2518806256" id="66" weight="1" />
+      <edge source="P005" target="W2562607067" id="67" weight="1" />
+      <edge source="P005" target="W2612769033" id="68" weight="1" />
+      <edge source="P005" target="W2626778328" id="69" weight="1" />
+      <edge source="P005" target="W2786411768" id="70" weight="1" />
+      <edge source="P005" target="W2798859316" id="71" weight="1" />
+      <edge source="P005" target="W2896457183" id="72" weight="1" />
+      <edge source="P005" target="W2911489562" id="73" weight="1" />
+      <edge source="P005" target="W2952357537" id="74" weight="1" />
+      <edge source="P005" target="W2954278700" id="75" weight="1" />
+      <edge source="P005" target="W2963716420" id="76" weight="1" />
+      <edge source="P005" target="W2970971581" id="77" weight="1" />
+      <edge source="P005" target="W2978017171" id="78" weight="1" />
+      <edge source="P005" target="W2979826702" id="79" weight="1" />
+      <edge source="P005" target="W3005328069" id="80" weight="1" />
+      <edge source="P005" target="W3009874600" id="81" weight="1" />
+      <edge source="P005" target="W3215875089" id="82" weight="1" />
+      <edge source="P006" target="W2102117374" id="83" weight="1" />
+      <edge source="P006" target="W2798859316" id="84" weight="1" />
+      <edge source="P006" target="W3216751171" id="85" weight="1" />
+      <edge source="P007" target="W2963341956" id="86" weight="1" />
+      <edge source="P007" target="W2983040767" id="87" weight="1" />
+      <edge source="P008" target="W2981852735" id="88" weight="1" />
+      <edge source="P008" target="W3176038554" id="89" weight="1" />
+      <edge source="P010" target="W2465978385" id="90" weight="1" />
+      <edge source="P010" target="W3005967578" id="91" weight="1" />
+      <edge source="P010" target="W3094833908" id="92" weight="1" />
+      <edge source="P010" target="W3132746979" id="93" weight="1" />
+      <edge source="P010" target="W3160178538" id="94" weight="1" />
+      <edge source="P010" target="W4211186029" id="95" weight="1" />
+      <edge source="P010" target="W4320031130" id="96" weight="1" />
+      <edge source="P011" target="W2251648804" id="97" weight="1" />
+      <edge source="P011" target="W2612769033" id="98" weight="1" />
+      <edge source="P011" target="W2900401454" id="99" weight="1" />
+      <edge source="P011" target="W2981852735" id="100" weight="1" />
+      <edge source="P011" target="W3176038554" id="101" weight="1" />
+      <edge source="P011" target="W4211186029" id="102" weight="1" />
+      <edge source="P011" target="W4312908198" id="103" weight="1" />
+      <edge source="P012" target="W2766846959" id="104" weight="1" />
+      <edge source="P012" target="W2794259165" id="105" weight="1" />
+      <edge source="P012" target="W2963341956" id="106" weight="1" />
+      <edge source="P012" target="W2971292190" id="107" weight="1" />
+      <edge source="P012" target="W3116407756" id="108" weight="1" />
+      <edge source="P012" target="W3191135439" id="109" weight="1" />
+      <edge source="P012" target="W3198028918" id="110" weight="1" />
+      <edge source="P014" target="W2019438374" id="111" weight="1" />
+      <edge source="P014" target="W2039518965" id="112" weight="1" />
+      <edge source="P014" target="W2053154970" id="113" weight="1" />
+      <edge source="P014" target="W2064675550" id="114" weight="1" />
+      <edge source="P014" target="W2068833688" id="115" weight="1" />
+      <edge source="P014" target="W2113952909" id="116" weight="1" />
+      <edge source="P014" target="W2131774270" id="117" weight="1" />
+      <edge source="P014" target="W2147880316" id="118" weight="1" />
+      <edge source="P014" target="W2164777277" id="119" weight="1" />
+      <edge source="P014" target="W2251294039" id="120" weight="1" />
+      <edge source="P014" target="W2251648804" id="121" weight="1" />
+      <edge source="P014" target="W2251792193" id="122" weight="1" />
+      <edge source="P014" target="W2465978385" id="123" weight="1" />
+      <edge source="P014" target="W2493916176" id="124" weight="1" />
+      <edge source="P014" target="W2550799801" id="125" weight="1" />
+      <edge source="P014" target="W2626778328" id="126" weight="1" />
+      <edge source="P014" target="W2757057870" id="127" weight="1" />
+      <edge source="P014" target="W2895547478" id="128" weight="1" />
+      <edge source="P014" target="W2947851192" id="129" weight="1" />
+      <edge source="P014" target="W2963341956" id="130" weight="1" />
+      <edge source="P014" target="W2983040767" id="131" weight="1" />
+      <edge source="P014" target="W3003963580" id="132" weight="1" />
+      <edge source="P014" target="W3012509427" id="133" weight="1" />
+      <edge source="P014" target="W3048936263" id="134" weight="1" />
+      <edge source="P014" target="W3122952517" id="135" weight="1" />
+      <edge source="P014" target="P003" id="136" weight="1" />
+      <edge source="P014" target="P002" id="137" weight="1" />
+      <edge source="P014" target="W4232475737" id="138" weight="1" />
+      <edge source="P014" target="W6925167662" id="139" weight="1" />
+      <edge source="P015" target="W2251648804" id="140" weight="1" />
+      <edge source="P015" target="W2782303220" id="141" weight="1" />
+      <edge source="P015" target="W2895547478" id="142" weight="1" />
+      <edge source="P015" target="W3160178538" id="143" weight="1" />
+      <edge source="P015" target="W3215875089" id="144" weight="1" />
+      <edge source="P015" target="W4387404459" id="145" weight="1" />
+      <edge source="P015" target="W4402601975" id="146" weight="1" />
+      <edge source="P016" target="W1522301498" id="147" weight="1" />
+      <edge source="P016" target="W2064675550" id="148" weight="1" />
+      <edge source="P016" target="W2147880316" id="149" weight="1" />
+      <edge source="P016" target="W2251648804" id="150" weight="1" />
+      <edge source="P016" target="W2493916176" id="151" weight="1" />
+      <edge source="P016" target="W2794259165" id="152" weight="1" />
+      <edge source="P016" target="W2896457183" id="153" weight="1" />
+      <edge source="P016" target="W2954278700" id="154" weight="1" />
+      <edge source="P016" target="W2981852735" id="155" weight="1" />
+      <edge source="P016" target="W2985056549" id="156" weight="1" />
+      <edge source="P016" target="W3005328069" id="157" weight="1" />
+      <edge source="P016" target="W3009874600" id="158" weight="1" />
+      <edge source="P016" target="W3176169354" id="159" weight="1" />
+      <edge source="P016" target="P001" id="160" weight="1" />
+      <edge source="P016" target="P018" id="161" weight="1" />
+      <edge source="P017" target="W2251648804" id="162" weight="1" />
+      <edge source="P017" target="W2954278700" id="163" weight="1" />
+      <edge source="P017" target="W2963341956" id="164" weight="1" />
+      <edge source="P017" target="W3005967578" id="165" weight="1" />
+      <edge source="P017" target="W3009874600" id="166" weight="1" />
+      <edge source="P017" target="W3116295307" id="167" weight="1" />
+      <edge source="P017" target="W3116407756" id="168" weight="1" />
+      <edge source="P017" target="W3135415245" id="169" weight="1" />
+      <edge source="P017" target="W3191135439" id="170" weight="1" />
+      <edge source="P017" target="W4306852626" id="171" weight="1" />
+      <edge source="P017" target="W4362544644" id="172" weight="1" />
+      <edge source="P017" target="W4381737009" id="173" weight="1" />
+      <edge source="P018" target="W2562607067" id="174" weight="1" />
+      <edge source="P018" target="W2798859316" id="175" weight="1" />
+      <edge source="P018" target="W2952357537" id="176" weight="1" />
+      <edge source="P018" target="W2954278700" id="177" weight="1" />
+      <edge source="P018" target="W2985056549" id="178" weight="1" />
+      <edge source="P018" target="W3005328069" id="179" weight="1" />
+      <edge source="P018" target="W3080910531" id="180" weight="1" />
+      <edge source="P018" target="W3121883613" id="181" weight="1" />
+      <edge source="P018" target="W4205184193" id="182" weight="1" />
+      <edge source="P018" target="P005" id="183" weight="1" />
+      <edge source="P018" target="W4320031130" id="184" weight="1" />
+      <edge source="P019" target="W2160660844" id="185" weight="1" />
+      <edge source="P019" target="W2251294039" id="186" weight="1" />
+      <edge source="P019" target="W2895547478" id="187" weight="1" />
+      <edge source="P019" target="W2964236337" id="188" weight="1" />
+      <edge source="P019" target="W2975059944" id="189" weight="1" />
+      <edge source="P019" target="W3080910531" id="190" weight="1" />
+      <edge source="P019" target="W3116295307" id="191" weight="1" />
+      <edge source="P019" target="W3116407756" id="192" weight="1" />
+      <edge source="P020" target="W3116407756" id="193" weight="1" />
+      <edge source="P020" target="W3191135439" id="194" weight="1" />
+      <edge source="P020" target="W4381737009" id="195" weight="1" />
+      <edge source="P020" target="P008" id="196" weight="1" />
+      <edge source="P021" target="W2251648804" id="197" weight="1" />
+      <edge source="P021" target="W2782303220" id="198" weight="1" />
+      <edge source="P021" target="W2896457183" id="199" weight="1" />
+      <edge source="P021" target="W3216751171" id="200" weight="1" />
+      <edge source="P021" target="W4353094144" id="201" weight="1" />
+      <edge source="P021" target="W4387404459" id="202" weight="1" />
+      <edge source="P022" target="W2792017515" id="203" weight="1" />
+      <edge source="P022" target="W4388702902" id="204" weight="1" />
+      <edge source="P023" target="W3121883613" id="205" weight="1" />
+      <edge source="P023" target="W3191135439" id="206" weight="1" />
+      <edge source="P023" target="W4379260878" id="207" weight="1" />
+      <edge source="P024" target="W2963341956" id="208" weight="1" />
+      <edge source="P024" target="W3163841364" id="209" weight="1" />
+      <edge source="P024" target="W4210827551" id="210" weight="1" />
+      <edge source="P024" target="W4312908198" id="211" weight="1" />
+      <edge source="P024" target="W4388702902" id="212" weight="1" />
+      <edge source="P025" target="W2979826702" id="213" weight="1" />
+      <edge source="P026" target="W4200182268" id="214" weight="1" />
+      <edge source="P027" target="W2626778328" id="215" weight="1" />
+      <edge source="P027" target="W2963341956" id="216" weight="1" />
+      <edge source="P027" target="W2971292190" id="217" weight="1" />
+      <edge source="P027" target="W3132746979" id="218" weight="1" />
+      <edge source="P029" target="W2562607067" id="219" weight="1" />
+      <edge source="P029" target="W2963341956" id="220" weight="1" />
+      <edge source="P029" target="W2964236337" id="221" weight="1" />
+      <edge source="P029" target="W2971296908" id="222" weight="1" />
+      <edge source="P029" target="W4211186029" id="223" weight="1" />
+      <edge source="P030" target="W2095705004" id="224" weight="1" />
+      <edge source="P030" target="W2626778328" id="225" weight="1" />
+      <edge source="P030" target="W2896457183" id="226" weight="1" />
+      <edge source="P030" target="W2908510526" id="227" weight="1" />
+      <edge source="P030" target="W2963341956" id="228" weight="1" />
+      <edge source="P030" target="W2965373594" id="229" weight="1" />
+      <edge source="P030" target="W3003963580" id="230" weight="1" />
+      <edge source="P030" target="W3116295307" id="231" weight="1" />
+      <edge source="P030" target="W3116407756" id="232" weight="1" />
+      <edge source="P030" target="W3135415245" id="233" weight="1" />
+      <edge source="P030" target="W4306852626" id="234" weight="1" />
+      <edge source="P030" target="W4312908198" id="235" weight="1" />
+      <edge source="P030" target="W4362544644" id="236" weight="1" />
+      <edge source="P030" target="W4381737009" id="237" weight="1" />
+      <edge source="P031" target="W2612769033" id="238" weight="1" />
+      <edge source="P031" target="W2963341956" id="239" weight="1" />
+      <edge source="P031" target="W3116295307" id="240" weight="1" />
+      <edge source="P031" target="W4388702902" id="241" weight="1" />
+      <edge source="P031" target="W4400002812" id="242" weight="1" />
+      <edge source="P031" target="W4401416267" id="243" weight="1" />
+      <edge source="P031" target="P034" id="244" weight="1" />
+      <edge source="P032" target="P011" id="245" weight="1" />
+      <edge source="P033" target="W2250539671" id="246" weight="1" />
+      <edge source="P033" target="W2251294039" id="247" weight="1" />
+      <edge source="P033" target="W2465978385" id="248" weight="1" />
+      <edge source="P033" target="W2963341956" id="249" weight="1" />
+      <edge source="P033" target="W2979826702" id="250" weight="1" />
+      <edge source="P033" target="W3003963580" id="251" weight="1" />
+      <edge source="P033" target="W3216751171" id="252" weight="1" />
+      <edge source="P033" target="W4205184193" id="253" weight="1" />
+      <edge source="P034" target="W3121883613" id="254" weight="1" />
+      <edge source="P034" target="P008" id="255" weight="1" />
+      <edge source="P034" target="W4391070402" id="256" weight="1" />
+      <edge source="P035" target="W3116407756" id="257" weight="1" />
+      <edge source="P035" target="W4408941361" id="258" weight="1" />
+      <edge source="P036" target="W2954278700" id="259" weight="1" />
+      <edge source="P036" target="W2963341956" id="260" weight="1" />
+      <edge source="P036" target="W2965373594" id="261" weight="1" />
+      <edge source="P036" target="W3116295307" id="262" weight="1" />
+      <edge source="P036" target="W3116407756" id="263" weight="1" />
+      <edge source="P036" target="W4400002812" id="264" weight="1" />
+      <edge source="P036" target="P034" id="265" weight="1" />
+      <edge source="P037" target="W3116407756" id="266" weight="1" />
+      <edge source="P037" target="W3135415245" id="267" weight="1" />
+      <edge source="P037" target="W3198028918" id="268" weight="1" />
+      <edge source="P037" target="W4362544644" id="269" weight="1" />
+      <edge source="P037" target="W4387404459" id="270" weight="1" />
+      <edge source="P037" target="P008" id="271" weight="1" />
+      <edge source="P037" target="P020" id="272" weight="1" />
+      <edge source="P038" target="W4312908198" id="273" weight="1" />
+      <edge source="P038" target="P033" id="274" weight="1" />
+      <edge source="P039" target="P010" id="275" weight="1" />
+      <edge source="P039" target="W4391070402" id="276" weight="1" />
+      <edge source="P039" target="P030" id="277" weight="1" />
+      <edge source="P040" target="W3160178538" id="278" weight="1" />
+      <edge source="P040" target="W3163841364" id="279" weight="1" />
+      <edge source="P040" target="W3198028918" id="280" weight="1" />
+      <edge source="P040" target="W4320031130" id="281" weight="1" />
+      <edge source="P040" target="W4379260878" id="282" weight="1" />
+      <edge source="P040" target="W4387065779" id="283" weight="1" />
+      <edge source="P040" target="P020" id="284" weight="1" />
+      <edge source="P041" target="W2251648804" id="285" weight="1" />
+      <edge source="P041" target="W2465978385" id="286" weight="1" />
+      <edge source="P041" target="W3121883613" id="287" weight="1" />
+      <edge source="P041" target="P001" id="288" weight="1" />
+      <edge source="P041" target="P034" id="289" weight="1" />
+      <edge source="P042" target="W3135415245" id="290" weight="1" />
+      <edge source="P042" target="P010" id="291" weight="1" />
+      <edge source="P042" target="W4402601975" id="292" weight="1" />
+      <edge source="P043" target="W2054290230" id="293" weight="1" />
+      <edge source="P043" target="W2253519362" id="294" weight="1" />
+      <edge source="P043" target="W4403734512" id="295" weight="1" />
+      <edge source="P043" target="P049" id="296" weight="1" />
+      <edge source="P043" target="W4408568363" id="297" weight="1" />
+      <edge source="P044" target="W2562607067" id="298" weight="1" />
+      <edge source="P044" target="W2954278700" id="299" weight="1" />
+      <edge source="P045" target="W3216751171" id="300" weight="1" />
+      <edge source="P046" target="W1689771227" id="301" weight="1" />
+      <edge source="P046" target="W2908510526" id="302" weight="1" />
+      <edge source="P046" target="W3116295307" id="303" weight="1" />
+      <edge source="P046" target="W3116407756" id="304" weight="1" />
+      <edge source="P046" target="W4400002812" id="305" weight="1" />
+      <edge source="P046" target="W4402601975" id="306" weight="1" />
+      <edge source="P047" target="W4210827551" id="307" weight="1" />
+      <edge source="P047" target="W4312908198" id="308" weight="1" />
+      <edge source="P047" target="W4401416267" id="309" weight="1" />
+      <edge source="P047" target="W4406335875" id="310" weight="1" />
+      <edge source="P048" target="P017" id="311" weight="1" />
+      <edge source="P049" target="W2895547478" id="312" weight="1" />
+      <edge source="P049" target="W3003963580" id="313" weight="1" />
+      <edge source="P049" target="W3163841364" id="314" weight="1" />
+      <edge source="P049" target="W4312908198" id="315" weight="1" />
+      <edge source="P050" target="W2981852735" id="316" weight="1" />
+      <edge source="P050" target="W3121883613" id="317" weight="1" />
+      <edge source="P050" target="W3176038554" id="318" weight="1" />
+      <edge source="P050" target="P008" id="319" weight="1" />
+      <edge source="P050" target="W4391070402" id="320" weight="1" />
+      <edge source="P051" target="W4401416267" id="321" weight="1" />
+      <edge source="P051" target="W4402601975" id="322" weight="1" />
+      <edge source="P051" target="W4408941361" id="323" weight="1" />
+      <edge source="P052" target="W3003963580" id="324" weight="1" />
+      <edge source="P052" target="W4379260878" id="325" weight="1" />
+      <edge source="P053" target="W2970971581" id="326" weight="1" />
+      <edge source="P053" target="W3116295307" id="327" weight="1" />
+      <edge source="P054" target="W2983040767" id="328" weight="1" />
+      <edge source="P054" target="W3116407756" id="329" weight="1" />
+      <edge source="P055" target="W2626778328" id="330" weight="1" />
+      <edge source="P055" target="W2965373594" id="331" weight="1" />
+      <edge source="P055" target="W2970971581" id="332" weight="1" />
+      <edge source="P055" target="W2971296908" id="333" weight="1" />
+      <edge source="P055" target="W2975059944" id="334" weight="1" />
+      <edge source="P055" target="W2981852735" id="335" weight="1" />
+      <edge source="P056" target="W1832693441" id="336" weight="1" />
+      <edge source="P056" target="W2102117374" id="337" weight="1" />
+      <edge source="P056" target="W2963341956" id="338" weight="1" />
+      <edge source="P056" target="W3157745594" id="339" weight="1" />
+      <edge source="P056" target="W4353094144" id="340" weight="1" />
+      <edge source="P057" target="W4401416267" id="341" weight="1" />
+      <edge source="P059" target="W1572786359" id="342" weight="1" />
+      <edge source="P059" target="W2465978385" id="343" weight="1" />
+      <edge source="P059" target="W2561529111" id="344" weight="1" />
+      <edge source="P059" target="W2562607067" id="345" weight="1" />
+      <edge source="P059" target="W2626778328" id="346" weight="1" />
+      <edge source="P059" target="W2786411768" id="347" weight="1" />
+      <edge source="P059" target="W2911489562" id="348" weight="1" />
+      <edge source="P059" target="W2963341956" id="349" weight="1" />
+      <edge source="P059" target="W2963716420" id="350" weight="1" />
+      <edge source="P059" target="W2964236337" id="351" weight="1" />
+      <edge source="P059" target="W2965373594" id="352" weight="1" />
+      <edge source="P059" target="W3030163527" id="353" weight="1" />
+      <edge source="P059" target="W3163841364" id="354" weight="1" />
+      <edge source="P059" target="W3168867926" id="355" weight="1" />
+      <edge source="P059" target="W3176169354" id="356" weight="1" />
+      <edge source="P059" target="W3215875089" id="357" weight="1" />
+      <edge source="P059" target="W4210827551" id="358" weight="1" />
+      <edge source="P059" target="W4211186029" id="359" weight="1" />
+      <edge source="P059" target="W4353094144" id="360" weight="1" />
+      <edge source="P059" target="W4403734512" id="361" weight="1" />
+      <edge source="P060" target="W2160660844" id="362" weight="1" />
+      <edge source="P060" target="W3080910531" id="363" weight="1" />
+      <edge source="P060" target="W3168867926" id="364" weight="1" />
+      <edge source="P060" target="W4200182268" id="365" weight="1" />
+      <edge source="P060" target="W4312908198" id="366" weight="1" />
+      <edge source="P060" target="W4379260878" id="367" weight="1" />
+      <edge source="P060" target="W4387065779" id="368" weight="1" />
+      <edge source="P060" target="P034" id="369" weight="1" />
+      <edge source="P060" target="W4408941361" id="370" weight="1" />
+      <edge source="P061" target="W3160178538" id="371" weight="1" />
+      <edge source="P062" target="W2253519362" id="372" weight="1" />
+      <edge source="P062" target="W2465978385" id="373" weight="1" />
+      <edge source="P062" target="W4402601975" id="374" weight="1" />
+      <edge source="P063" target="W2983040767" id="375" weight="1" />
+      <edge source="P063" target="W3116407756" id="376" weight="1" />
+      <edge source="P063" target="W3135415245" id="377" weight="1" />
+      <edge source="P063" target="P011" id="378" weight="1" />
+      <edge source="P063" target="P017" id="379" weight="1" />
+      <edge source="P064" target="W4408941361" id="380" weight="1" />
+      <edge source="P064" target="P031" id="381" weight="1" />
+      <edge source="P065" target="W1614298861" id="382" weight="1" />
+      <edge source="P065" target="W2963341956" id="383" weight="1" />
+      <edge source="P065" target="W3116407756" id="384" weight="1" />
+      <edge source="P065" target="W4403734512" id="385" weight="1" />
+      <edge source="P066" target="W3116295307" id="386" weight="1" />
+      <edge source="P066" target="W4312908198" id="387" weight="1" />
+      <edge source="P066" target="W4400002812" id="388" weight="1" />
+      <edge source="P066" target="W4401416267" id="389" weight="1" />
+      <edge source="P066" target="W4402601975" id="390" weight="1" />
+      <edge source="P067" target="W2053154970" id="391" weight="1" />
+      <edge source="P067" target="W2164777277" id="392" weight="1" />
+      <edge source="P067" target="W2251648804" id="393" weight="1" />
+      <edge source="P067" target="W2626778328" id="394" weight="1" />
+      <edge source="P067" target="W2963341956" id="395" weight="1" />
+      <edge source="P067" target="W3116407756" id="396" weight="1" />
+      <edge source="P067" target="P011" id="397" weight="1" />
+      <edge source="P068" target="W2053154970" id="398" weight="1" />
+      <edge source="P068" target="W2054290230" id="399" weight="1" />
+      <edge source="P068" target="W2978017171" id="400" weight="1" />
+      <edge source="P068" target="W3216751171" id="401" weight="1" />
+      <edge source="P068" target="P016" id="402" weight="1" />
+      <edge source="P068" target="W4408568363" id="403" weight="1" />
+      <edge source="P069" target="W1614298861" id="404" weight="1" />
+      <edge source="P069" target="W2064675550" id="405" weight="1" />
+      <edge source="P069" target="W2250539671" id="406" weight="1" />
+      <edge source="P069" target="W2766846959" id="407" weight="1" />
+      <edge source="P069" target="W2963341956" id="408" weight="1" />
+      <edge source="P069" target="W2970971581" id="409" weight="1" />
+      <edge source="P069" target="W2975059944" id="410" weight="1" />
+      <edge source="P069" target="W2978017171" id="411" weight="1" />
+      <edge source="P069" target="W3005967578" id="412" weight="1" />
+      <edge source="P069" target="W3116295307" id="413" weight="1" />
+      <edge source="P069" target="W3116407756" id="414" weight="1" />
+      <edge source="P069" target="W3191135439" id="415" weight="1" />
+      <edge source="P069" target="P017" id="416" weight="1" />
+      <edge source="P069" target="P034" id="417" weight="1" />
+      <edge source="P070" target="W2151373442" id="418" weight="1" />
+      <edge source="P070" target="W3003963580" id="419" weight="1" />
+      <edge source="P070" target="W3132746979" id="420" weight="1" />
+      <edge source="P070" target="P030" id="421" weight="1" />
+      <edge source="P071" target="W2792017515" id="422" weight="1" />
+      <edge source="P071" target="W3116295307" id="423" weight="1" />
+      <edge source="P071" target="W3176038554" id="424" weight="1" />
+      <edge source="P071" target="W4312908198" id="425" weight="1" />
+      <edge source="P071" target="W4402601975" id="426" weight="1" />
+      <edge source="P071" target="P030" id="427" weight="1" />
+      <edge source="P072" target="W2053154970" id="428" weight="1" />
+      <edge source="P072" target="W2164777277" id="429" weight="1" />
+      <edge source="P072" target="W4320031130" id="430" weight="1" />
+      <edge source="P072" target="P010" id="431" weight="1" />
+      <edge source="P072" target="W4403734512" id="432" weight="1" />
+      <edge source="P072" target="W4406335875" id="433" weight="1" />
+      <edge source="P073" target="W3094833908" id="434" weight="1" />
+      <edge source="P073" target="W3135415245" id="435" weight="1" />
+      <edge source="P073" target="W3191135439" id="436" weight="1" />
+      <edge source="P073" target="W4379260878" id="437" weight="1" />
+      <edge source="P073" target="W4387065779" id="438" weight="1" />
+      <edge source="P073" target="P020" id="439" weight="1" />
+      <edge source="P073" target="P030" id="440" weight="1" />
+      <edge source="P074" target="W2253519362" id="441" weight="1" />
+      <edge source="P074" target="W4233906183" id="442" weight="1" />
+      <edge source="P074" target="W4306852626" id="443" weight="1" />
+      <edge source="P075" target="W2053154970" id="444" weight="1" />
+      <edge source="P075" target="W2251294039" id="445" weight="1" />
+      <edge source="P075" target="W2251648804" id="446" weight="1" />
+      <edge source="P075" target="W2465978385" id="447" weight="1" />
+      <edge source="P075" target="W3003963580" id="448" weight="1" />
+      <edge source="P075" target="W3030163527" id="449" weight="1" />
+      <edge source="P075" target="W3176169354" id="450" weight="1" />
+      <edge source="P075" target="W4233906183" id="451" weight="1" />
+      <edge source="P075" target="W4312908198" id="452" weight="1" />
+      <edge source="P075" target="P016" id="453" weight="1" />
+      <edge source="P076" target="W2794259165" id="454" weight="1" />
+      <edge source="P076" target="W2895547478" id="455" weight="1" />
+      <edge source="P076" target="W3121883613" id="456" weight="1" />
+      <edge source="P076" target="W3216751171" id="457" weight="1" />
+      <edge source="P076" target="P016" id="458" weight="1" />
+      <edge source="P076" target="W4406335875" id="459" weight="1" />
+      <edge source="P076" target="P033" id="460" weight="1" />
+      <edge source="P076" target="P068" id="461" weight="1" />
+      <edge source="P077" target="W1832693441" id="462" weight="1" />
+      <edge source="P077" target="W2102117374" id="463" weight="1" />
+      <edge source="P077" target="W2896457183" id="464" weight="1" />
+      <edge source="P077" target="W2911489562" id="465" weight="1" />
+      <edge source="P077" target="W2963716420" id="466" weight="1" />
+      <edge source="P077" target="W2965373594" id="467" weight="1" />
+      <edge source="P077" target="W2971292190" id="468" weight="1" />
+      <edge source="P077" target="W2983040767" id="469" weight="1" />
+      <edge source="P077" target="W3157745594" id="470" weight="1" />
+      <edge source="P077" target="W4353094144" id="471" weight="1" />
+      <edge source="P078" target="W2251648804" id="472" weight="1" />
+      <edge source="P078" target="W2612769033" id="473" weight="1" />
+      <edge source="P078" target="W2965373594" id="474" weight="1" />
+      <edge source="P078" target="W2983040767" id="475" weight="1" />
+      <edge source="P078" target="W3116407756" id="476" weight="1" />
+      <edge source="P078" target="W4205184193" id="477" weight="1" />
+      <edge source="P079" target="W2251648804" id="478" weight="1" />
+      <edge source="P079" target="W3003963580" id="479" weight="1" />
+      <edge source="P079" target="W3030163527" id="480" weight="1" />
+      <edge source="P079" target="W3116407756" id="481" weight="1" />
+      <edge source="P079" target="W3168867926" id="482" weight="1" />
+      <edge source="P080" target="W4362544644" id="483" weight="1" />
+      <edge source="P080" target="W4391070402" id="484" weight="1" />
+      <edge source="P081" target="W1832693441" id="485" weight="1" />
+      <edge source="P081" target="W2911489562" id="486" weight="1" />
+      <edge source="P081" target="W2963716420" id="487" weight="1" />
+      <edge source="P081" target="W2965373594" id="488" weight="1" />
+      <edge source="P081" target="W2983040767" id="489" weight="1" />
+      <edge source="P081" target="W3157745594" id="490" weight="1" />
+      <edge source="P081" target="W4353094144" id="491" weight="1" />
+      <edge source="P081" target="P077" id="492" weight="1" />
+      <edge source="P081" target="P043" id="493" weight="1" />
+      <edge source="P082" target="P017" id="494" weight="1" />
+      <edge source="P083" target="W1689771227" id="495" weight="1" />
+      <edge source="P083" target="W2068833688" id="496" weight="1" />
+      <edge source="P083" target="W2151373442" id="497" weight="1" />
+      <edge source="P083" target="W4200182268" id="498" weight="1" />
+      <edge source="P083" target="W4408568363" id="499" weight="1" />
+      <edge source="P085" target="W2963341956" id="500" weight="1" />
+      <edge source="P085" target="W3094833908" id="501" weight="1" />
+      <edge source="P085" target="W3116295307" id="502" weight="1" />
+      <edge source="P085" target="W3116407756" id="503" weight="1" />
+      <edge source="P085" target="P010" id="504" weight="1" />
+      <edge source="P086" target="W1572786359" id="505" weight="1" />
+      <edge source="P086" target="W3116407756" id="506" weight="1" />
+    </edges>
+  </graph>
+</gexf>

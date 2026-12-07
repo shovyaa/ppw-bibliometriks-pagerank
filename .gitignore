@@ -1,0 +1,14 @@
+﻿.env
+.env.*
+!.env.example
+
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+bibliography/Code/1_skrip_python/hasil_slr/cache/
+bibliography/Code/1_skrip_python/hasil_slr/kositasi/cache/
+bibliography/Code/1_skrip_python/hasil_slr/pdf_referensi/

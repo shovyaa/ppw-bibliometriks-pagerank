@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analisis Kositasi &amp; Jaringan Sitasi — SLR</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --surface-0: #f6f6f4;
+  --surface-1: #ffffff;
+  --border: #e2e2de;
+  --grid: #ececea;
+  --text-primary: #191919;
+  --text-secondary: #666666;
+  --edge: 120,120,120;
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600;
+  --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647;
+  --other: #a3a3a3;
+  --seq-0: #f3f7fc; --seq-1: #cce3fd; --seq-2: #9dc8f7; --seq-3: #6aabf1;
+  --seq-4: #338ced; --seq-5: #2370cd; --seq-6: #1757ac; --seq-7: #0e3d7e;
+  --accent: #257de0;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --surface-0: #111111; --surface-1: #191919; --border: #2e2e2e; --grid: #262626;
+    --text-primary: #efefef; --text-secondary: #9c9c9c; --edge: 170,170,170;
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05;
+    --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263; --other: #6b6b6b;
+    --seq-0: #1f2329; --seq-1: #0e3d7e; --seq-2: #0f4a96; --seq-3: #1757ac;
+    --seq-4: #2370cd; --seq-5: #338ced; --seq-6: #6aabf1; --seq-7: #b6d5f8;
+    --accent: #338ced;
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --surface-0: #111111; --surface-1: #191919; --border: #2e2e2e; --grid: #262626;
+  --text-primary: #efefef; --text-secondary: #9c9c9c; --edge: 170,170,170;
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05;
+  --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263; --other: #6b6b6b;
+  --seq-0: #1f2329; --seq-1: #0e3d7e; --seq-2: #0f4a96; --seq-3: #1757ac;
+  --seq-4: #2370cd; --seq-5: #338ced; --seq-6: #6aabf1; --seq-7: #b6d5f8;
+  --accent: #338ced;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.viz-root { min-height: 100%; background: var(--surface-0); color: var(--text-primary); }
+header { padding: 18px 24px 0; }
+h1 { font-size: 20px; margin: 0 0 4px; font-weight: 650; }
+.sub { color: var(--text-secondary); margin: 0; font-size: 13px; }
+nav { display: flex; gap: 4px; padding: 14px 24px 0; border-bottom: 1px solid var(--border); flex-wrap: wrap; }
+nav button { font: inherit; background: none; border: 0; padding: 8px 12px; color: var(--text-secondary);
+  border-bottom: 2px solid transparent; cursor: pointer; margin-bottom: -1px; }
+nav button[aria-selected="true"] { color: var(--text-primary); border-color: var(--accent); font-weight: 600; }
+nav .spacer { flex: 1; }
+nav .theme { border: 1px solid var(--border); border-radius: 6px; margin: 0 0 6px; padding: 4px 10px; }
+main { padding: 20px 24px 32px; }
+.panel { display: none; } .panel.on { display: block; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 20px; }
+.tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+.tile .v { font-size: 26px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.tile .k { color: var(--text-secondary); font-size: 12px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 20px; }
+.card h2 { font-size: 15px; margin: 0 0 2px; }
+.card .note { color: var(--text-secondary); font-size: 12px; margin: 0 0 12px; }
+.grid2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
+@media (max-width: 1100px) { .grid2 { grid-template-columns: 1fr; } }
+.bars { display: grid; grid-template-columns: minmax(120px, 230px) 1fr 40px; gap: 6px 10px; align-items: center; font-size: 12.5px; }
+.bars .lab { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bars .track { height: 14px; position: relative; }
+.bars .bar { height: 100%; background: var(--s1); border-radius: 0 4px 4px 0; min-width: 2px; }
+.bars .num { text-align: right; font-variant-numeric: tabular-nums; color: var(--text-secondary); }
+.bars .row-hit { display: contents; }
+.bars .row-hit:hover .lab { color: var(--accent); }
+table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+th { color: var(--text-secondary); font-weight: 600; position: sticky; top: 0; background: var(--surface-1); cursor: pointer; user-select: none; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+.tablewrap { max-height: 560px; overflow: auto; }
+.mini { display: inline-block; height: 8px; background: var(--s1); border-radius: 0 3px 3px 0; vertical-align: middle; margin-right: 6px; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; vertical-align: -1px; margin-right: 5px; }
+a { color: var(--accent); }
+input[type=search] { font: inherit; padding: 6px 10px; border: 1px solid var(--border); border-radius: 6px;
+  background: var(--surface-1); color: var(--text-primary); min-width: 220px; }
+.netwrap { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; }
+@media (max-width: 1000px) { .netwrap { grid-template-columns: 1fr; } }
+.controls { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; font-size: 13px; }
+.controls label { display: flex; gap: 8px; align-items: center; color: var(--text-secondary); }
+.controls output { color: var(--text-primary); font-variant-numeric: tabular-nums; min-width: 2ch; }
+.canvasbox { position: relative; background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; height: 640px; overflow: hidden; }
+.canvasbox canvas { width: 100%; height: 100%; display: block; cursor: grab; }
+.canvasbox canvas.drag { cursor: grabbing; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--text-secondary); margin-top: 10px; }
+.hint { position: absolute; left: 10px; bottom: 8px; font-size: 11px; color: var(--text-secondary); pointer-events: none; }
+.tip { position: fixed; pointer-events: none; background: var(--surface-1); border: 1px solid var(--border);
+  border-radius: 8px; padding: 8px 10px; font-size: 12px; max-width: 340px; box-shadow: 0 4px 14px rgba(0,0,0,.14); display: none; z-index: 10; }
+.tip b { display: block; margin-bottom: 2px; }
+.tip .m { color: var(--text-secondary); }
+.side { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px; height: 640px; overflow: auto; font-size: 13px; }
+.side h3 { font-size: 14px; margin: 0 0 6px; }
+.side .m { color: var(--text-secondary); font-size: 12px; }
+.side ol { padding-left: 18px; margin: 6px 0; }
+.side li { margin-bottom: 4px; cursor: pointer; }
+.side li:hover { color: var(--accent); }
+.heat { overflow: auto; }
+.heat table { width: auto; border-collapse: separate; border-spacing: 2px; }
+.heat td { width: 28px; height: 26px; padding: 0; border: 0; border-radius: 3px; text-align: center; font-size: 10.5px; font-variant-numeric: tabular-nums; }
+.heat th { position: static; background: none; font-weight: 500; font-size: 11.5px; padding: 0 6px; border: 0; cursor: default; white-space: nowrap; }
+.heat th.col { writing-mode: vertical-rl; transform: rotate(180deg); height: 120px; text-align: left; padding: 4px 0; }
+.scale { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--text-secondary); margin-top: 8px; }
+.scale span.sw { width: 18px; height: 10px; border-radius: 2px; display: inline-block; }
+.empty { color: var(--text-secondary); padding: 30px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="viz-root">
+<header>
+  <h1>Analisis Referensi, Jaringan Sitasi &amp; Kositasi</h1>
+  <p class="sub" id="subtitle"></p>
+</header>
+<nav role="tablist">
+  <button role="tab" data-tab="ringkasan" aria-selected="true">Ringkasan kositasi</button>
+  <button role="tab" data-tab="kositasi">Peta kositasi</button>
+  <button role="tab" data-tab="sitasi">Jaringan sitasi</button>
+  <button role="tab" data-tab="kopling">Kopling bibliografis</button>
+  <button role="tab" data-tab="tabel">Tabel</button>
+  <span class="spacer"></span>
+  <button class="theme" id="themeBtn" title="Ganti tema terang/gelap">Tema</button>
+</nav>
+<main>
+  <!-- RINGKASAN -->
+  <section class="panel on" id="p-ringkasan">
+    <div class="tiles" id="tiles"></div>
+    <div class="grid2">
+      <div class="card">
+        <h2>Referensi paling sering dikutip oleh korpus</h2>
+        <p class="note">Jumlah paper hasil kueri yang mengutip referensi tersebut (20 teratas)</p>
+        <div class="bars" id="topRefs"></div>
+      </div>
+      <div class="card">
+        <h2>Pasangan referensi yang paling sering dikutip bersama</h2>
+        <p class="note">Kositasi = jumlah paper korpus yang mengutip kedua referensi sekaligus</p>
+        <div class="bars" id="topPairs"></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Matriks kositasi — 15 referensi teratas</h2>
+      <p class="note">Sel = jumlah paper yang mengutip baris dan kolom bersama-sama. Diagonal = total dikutip.</p>
+      <div class="heat" id="heat"></div>
+      <div class="scale" id="heatScale"></div>
+    </div>
+    <div class="card">
+      <h2>Klaster kositasi (Louvain)</h2>
+      <p class="note">Kelompok referensi yang cenderung dikutip bersama — biasanya mewakili satu aliran penelitian</p>
+      <div id="clusters"></div>
+    </div>
+  </section>
+
+  <!-- PETA KOSITASI -->
+  <section class="panel" id="p-kositasi">
+    <div class="controls">
+      <label>Kositasi minimum <input type="range" id="c-min" min="1" max="10" value="2"><output id="c-min-v">2</output></label>
+      <label><input type="checkbox" id="c-labels" checked> Label</label>
+      <input type="search" id="c-search" placeholder="Cari penulis / judul referensi…">
+    </div>
+    <div class="netwrap">
+      <div>
+        <div class="canvasbox"><canvas id="c-canvas"></canvas><div class="hint">Gulir = zoom · seret = geser · klik = detail · klik ganda = pas layar</div></div>
+        <div class="legend" id="c-legend"></div>
+      </div>
+      <aside class="side" id="c-side"></aside>
+    </div>
+  </section>
+
+  <!-- JARINGAN SITASI -->
+  <section class="panel" id="p-sitasi">
+    <div class="controls">
+      <label><input type="checkbox" id="s-labels"> Label</label>
+      <label><input type="checkbox" id="s-direct"> Hanya sitasi antar paper korpus</label>
+      <input type="search" id="s-search" placeholder="Cari judul / penulis…">
+    </div>
+    <div class="netwrap">
+      <div>
+        <div class="canvasbox"><canvas id="s-canvas"></canvas><div class="hint">Panah: paper pengutip → referensi yang dikutip</div></div>
+        <div class="legend" id="s-legend"></div>
+      </div>
+      <aside class="side" id="s-side"></aside>
+    </div>
+  </section>
+
+  <!-- KOPLING -->
+  <section class="panel" id="p-kopling">
+    <div class="controls">
+      <label>Referensi bersama minimum <input type="range" id="b-min" min="1" max="15" value="2"><output id="b-min-v">2</output></label>
+      <label><input type="checkbox" id="b-labels"> Label</label>
+      <input type="search" id="b-search" placeholder="Cari judul / penulis…">
+    </div>
+    <div class="netwrap">
+      <div>
+        <div class="canvasbox"><canvas id="b-canvas"></canvas><div class="hint">Garis = dua paper korpus berbagi referensi</div></div>
+        <div class="legend" id="b-legend"></div>
+      </div>
+      <aside class="side" id="b-side"></aside>
+    </div>
+  </section>
+
+  <!-- TABEL -->
+  <section class="panel" id="p-tabel">
+    <div class="card">
+      <h2>Pasangan kositasi</h2>
+      <p class="note">500 pasangan teratas. Cosine = kositasi / √(sitasi A × sitasi B). Klik judul kolom untuk mengurutkan.</p>
+      <div class="controls"><input type="search" id="t-pairs-q" placeholder="Saring…"></div>
+      <div class="tablewrap"><table id="t-pairs"></table></div>
+    </div>
+    <div class="card">
+      <h2>Paper korpus (hasil kueri)</h2>
+      <p class="note">Sumber daftar referensi tiap paper</p>
+      <div class="controls"><input type="search" id="t-papers-q" placeholder="Saring…"></div>
+      <div class="tablewrap"><table id="t-papers"></table></div>
+    </div>
+  </section>
+</main>
+<div class="tip" id="tip"></div>
+</div>
+
+<script>
+/* Navigasi tab dipasang di skrip terpisah agar tetap berfungsi walaupun skrip utama error. */
+window.nets = {};
+document.querySelectorAll('nav [data-tab]').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('nav [data-tab]').forEach(x => x.setAttribute('aria-selected', x === b));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('on', p.id === 'p-' + b.dataset.tab));
+  const n = window.nets[b.dataset.tab];
+  if (n) { n.resize(); if (!n.fitted) { n.fit(); n.fitted = true; } n.draw(); }
+}));
+</script>
+<script>
+const DATA = /*__DATA__*/null;
+if (!DATA) {
+  document.querySelector('main').innerHTML =
+    '<div class="card"><h2>Ini file template, belum berisi data</h2>' +
+    '<p class="note">Jalankan <code>python referensi_kositasi.py</code>, lalu buka ' +
+    '<code>hasil_slr/kositasi/tampilan_kositasi.html</code> di browser.</p></div>';
+  throw new Error('Template tanpa data: buka hasil_slr/kositasi/tampilan_kositasi.html');
+}
+const $ = s => document.querySelector(s);
+const css = n => getComputedStyle($('.viz-root')).getPropertyValue(n).trim();
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const SLOTS = ['--s1','--s2','--s3','--s4','--s5','--s6','--s7','--s8'];
+const clusterColor = g => (g == null || g >= SLOTS.length) ? css('--other') : css(SLOTS[g]);
+const doiLink = d => d ? `<a href="https://doi.org/${esc(d)}" target="_blank" rel="noopener">doi:${esc(d)}</a>` : '';
+const paperById = Object.fromEntries(DATA.papers.map(p => [p.id, p]));
+const tip = $('#tip');
+function showTip(html, ev) { tip.innerHTML = html; tip.style.display = 'block';
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  let x = ev.clientX + 14, y = ev.clientY + 14;
+  if (x + w > innerWidth - 8) x = ev.clientX - w - 14;
+  if (y + h > innerHeight - 8) y = ev.clientY - h - 14;
+  tip.style.left = x + 'px'; tip.style.top = y + 'px'; }
+function hideTip() { tip.style.display = 'none'; }
+
+/* ---------- tema & tab ---------- */
+$('#themeBtn').onclick = () => {
+  const cur = document.documentElement.dataset.theme ||
+    (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = cur === 'dark' ? 'light' : 'dark';
+  rerenderAll();
+};
+const nets = window.nets;
+
+/* ---------- ringkasan ---------- */
+const M = DATA.meta;
+$('#subtitle').textContent = `${M.n_papers} paper hasil kueri · referensi dari OpenAlex (${M.source['OpenAlex']}) & Semantic Scholar (${M.source['Semantic Scholar']}) · dibuat ${M.generated}`;
+const tiles = [
+  [M.n_with_refs + ' / ' + M.n_papers, 'paper dengan daftar referensi'],
+  [M.n_refs_total.toLocaleString('id'), 'total sitasi keluar'],
+  [M.n_refs_unique.toLocaleString('id'), 'referensi unik'],
+  [M.n_eligible.toLocaleString('id'), `referensi dikutip ≥ ${M.min_sitasi}×`],
+  [M.n_pairs.toLocaleString('id'), 'pasangan kositasi'],
+  [M.n_direct, 'sitasi antar paper korpus'],
+];
+$('#tiles').innerHTML = tiles.map(([v, k]) => `<div class="tile"><div class="v">${v}</div><div class="k">${k}</div></div>`).join('');
+
+function refTip(id) {
+  const r = DATA.refs[id] || {};
+  return `<b>${esc(r.label)}</b>${esc(r.title)}<div class="m">Dikutip ${r.cites}× oleh korpus · ${r.global ?? 0} sitasi global</div>`;
+}
+function renderBars() {
+  const refs = Object.entries(DATA.refs).sort((a, b) => b[1].cites - a[1].cites).slice(0, 20);
+  const max = refs.length ? refs[0][1].cites : 1;
+  $('#topRefs').innerHTML = refs.map(([id, r]) =>
+    `<div class="row-hit" data-ref="${esc(id)}"><div class="lab" title="${esc(r.title)}">${esc(r.label)} — ${esc(r.title)}</div>
+     <div class="track"><div class="bar" style="width:${(r.cites / max * 100).toFixed(1)}%"></div></div><div class="num">${r.cites}</div></div>`).join('')
+     || '<div class="empty">Belum ada data</div>';
+  const pairs = DATA.pairs.slice(0, 20);
+  const pmax = pairs.length ? pairs[0].w : 1;
+  $('#topPairs').innerHTML = pairs.map((p, i) =>
+    `<div class="row-hit" data-pair="${i}"><div class="lab">${esc(DATA.refs[p.a]?.label)} + ${esc(DATA.refs[p.b]?.label)}</div>
+     <div class="track"><div class="bar" style="width:${(p.w / pmax * 100).toFixed(1)}%"></div></div><div class="num">${p.w}</div></div>`).join('')
+     || '<div class="empty">Belum ada pasangan kositasi</div>';
+  document.querySelectorAll('#topRefs .row-hit').forEach(el => {
+    el.querySelectorAll('div').forEach(d => { d.onmousemove = ev => showTip(refTip(el.dataset.ref), ev); d.onmouseleave = hideTip; });
+  });
+  document.querySelectorAll('#topPairs .row-hit').forEach(el => {
+    const p = pairs[+el.dataset.pair];
+    const html = `<b>Dikutip bersama oleh ${p.w} paper</b><div>${esc(DATA.refs[p.a]?.label)}: ${esc(DATA.refs[p.a]?.title)}</div><div>${esc(DATA.refs[p.b]?.label)}: ${esc(DATA.refs[p.b]?.title)}</div><div class="m">Cosine ${p.cos}</div>`;
+    el.querySelectorAll('div').forEach(d => { d.onmousemove = ev => showTip(html, ev); d.onmouseleave = hideTip; });
+  });
+}
+
+function renderHeat() {
+  const top = Object.entries(DATA.refs).sort((a, b) => b[1].cites - a[1].cites).slice(0, 15).map(x => x[0]);
+  if (top.length < 2) { $('#heat').innerHTML = '<div class="empty">Belum cukup data</div>'; return; }
+  const key = (a, b) => a < b ? a + '|' + b : b + '|' + a;
+  const W = {}; DATA.pairs.forEach(p => W[key(p.a, p.b)] = p.w);
+  DATA.cocit.edges.forEach(e => W[key(e.s, e.t)] = e.w);
+  const vals = []; top.forEach((a, i) => top.forEach((b, j) => { if (i !== j) vals.push(W[key(a, b)] || 0); }));
+  const max = Math.max(1, ...vals);
+  const steps = ['--seq-1','--seq-2','--seq-3','--seq-4','--seq-5','--seq-6','--seq-7'];
+  const col = v => v === 0 ? css('--seq-0') : css(steps[Math.min(steps.length - 1, Math.floor((v / max) * steps.length - 1e-9))]);
+  const ink = v => (v / max) > 0.5 ? '#ffffff' : css('--text-primary');
+  let h = '<table><tr><th></th>' + top.map(id => `<th class="col">${esc(DATA.refs[id].label)}</th>`).join('') + '</tr>';
+  top.forEach((a, i) => {
+    h += `<tr><th>${esc(DATA.refs[a].label)}</th>`;
+    top.forEach((b, j) => {
+      if (i === j) h += `<td style="background:var(--grid);color:var(--text-secondary)" data-a="${esc(a)}" data-b="${esc(b)}">${DATA.refs[a].cites}</td>`;
+      else { const v = W[key(a, b)] || 0; h += `<td style="background:${col(v)};color:${ink(v)}" data-a="${esc(a)}" data-b="${esc(b)}" data-v="${v}">${v || ''}</td>`; }
+    });
+    h += '</tr>';
+  });
+  $('#heat').innerHTML = h + '</table>';
+  $('#heat').querySelectorAll('td').forEach(td => {
+    td.onmousemove = ev => {
+      const a = DATA.refs[td.dataset.a], b = DATA.refs[td.dataset.b];
+      showTip(td.dataset.a === td.dataset.b ? refTip(td.dataset.a)
+        : `<b>Kositasi: ${td.dataset.v}</b><div>${esc(a.label)} — ${esc(a.title)}</div><div>${esc(b.label)} — ${esc(b.title)}</div>`, ev);
+    };
+    td.onmouseleave = hideTip;
+  });
+  $('#heatScale').innerHTML = '0 ' + ['--seq-0', ...steps].map(s => `<span class="sw" style="background:${css(s)}"></span>`).join('') + ' ' + max;
+}
+
+function renderClusters() {
+  const groups = {};
+  DATA.cocit.nodes.forEach(n => (groups[n.group] = groups[n.group] || []).push(n));
+  const keys = Object.keys(groups).map(Number).sort((a, b) => a - b);
+  $('#clusters').innerHTML = keys.length ? `<table><tr><th>Klaster</th><th class="n">Referensi</th><th>Referensi paling banyak dikutip</th></tr>` +
+    keys.map(k => {
+      const ns = groups[k].sort((a, b) => b.cites - a.cites);
+      return `<tr><td><span class="dot" style="background:${clusterColor(k)}"></span>Klaster ${k + 1}${k >= SLOTS.length ? ' (lainnya)' : ''}</td><td class="n">${ns.length}</td>
+        <td>${ns.slice(0, 5).map(n => `${esc(n.label)} <span style="color:var(--text-secondary)">${esc(n.title.slice(0, 70))}${n.title.length > 70 ? '…' : ''}</span> (${n.cites}×)`).join('<br>')}</td></tr>`;
+    }).join('') + '</table>' : '<div class="empty">Belum ada klaster</div>';
+}
+
+/* ---------- renderer jaringan (canvas) ---------- */
+function Network(opts) {
+  const cv = $(opts.canvas), ctx = cv.getContext('2d');
+  const nodes = opts.data.nodes.map(n => ({ ...n })), byId = Object.fromEntries(nodes.map(n => [n.id, n]));
+  const edges = opts.data.edges.filter(e => byId[e.s] && byId[e.t]).map(e => ({ ...e, a: byId[e.s], b: byId[e.t] }));
+  const adj = {}; nodes.forEach(n => adj[n.id] = []);
+  edges.forEach(e => { adj[e.s].push(e); adj[e.t].push(e); });
+  const maxSize = Math.max(1, ...nodes.map(n => n.size || 1));
+  nodes.forEach(n => n.r = 3.5 + 11 * Math.sqrt((n.size || 1) / maxSize));
+  const self = { fitted: false, minW: opts.minW || 1, labels: opts.labels, filter: opts.filter || (() => true), search: '', selected: null, hover: null };
+  let W = 0, H = 0, dpr = 1, k = 1, tx = 0, ty = 0;
+  const sx = n => n.x * k + tx, sy = n => n.y * k + ty;
+  self.resize = () => { const r = cv.getBoundingClientRect(); dpr = devicePixelRatio || 1; W = r.width; H = r.height;
+    cv.width = W * dpr; cv.height = H * dpr; };
+  const edgeOn = e => e.w >= self.minW && self.filter(e);
+  const visible = n => adj[n.id].some(edgeOn) || opts.keepIsolated;
+  self.fit = () => {
+    const vs = nodes.filter(visible); if (!vs.length) return;
+    const x0 = Math.min(...vs.map(n => n.x)), x1 = Math.max(...vs.map(n => n.x));
+    const y0 = Math.min(...vs.map(n => n.y)), y1 = Math.max(...vs.map(n => n.y));
+    k = Math.min((W - 120) / Math.max(x1 - x0, 1e-3), (H - 60) / Math.max(y1 - y0, 1e-3));
+    tx = W / 2 - k * (x0 + x1) / 2; ty = H / 2 - k * (y0 + y1) / 2;
+  };
+  self.draw = () => {
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.fillStyle = css('--surface-1'); ctx.fillRect(0, 0, W, H);
+    const focus = self.selected || self.hover;
+    const nb = new Set(); if (focus) { nb.add(focus.id); adj[focus.id].filter(edgeOn).forEach(e => { nb.add(e.s); nb.add(e.t); }); }
+    const q = self.search.toLowerCase();
+    const match = n => q && ((n.label + ' ' + n.title).toLowerCase().includes(q));
+    const ec = css('--edge').split(',').map(Number);
+    const maxW = Math.max(1, ...edges.filter(edgeOn).map(e => e.w));
+    for (const e of edges) {
+      if (!edgeOn(e)) continue;
+      const hot = focus && (e.s === focus.id || e.t === focus.id);
+      const base = opts.edgeColor ? opts.edgeColor(e) : null;
+      const alpha = focus ? (hot ? 0.75 : 0.04) : 0.12 + 0.4 * (e.w / maxW);
+      ctx.strokeStyle = base && (hot || !focus) ? base : `rgba(${ec[0]},${ec[1]},${ec[2]},${alpha})`;
+      ctx.globalAlpha = base ? (focus ? (hot ? 0.9 : 0.06) : 0.55) : 1;
+      ctx.lineWidth = Math.min(6, 0.6 + 2.2 * (e.w / maxW)) * (hot ? 1.4 : 1);
+      ctx.beginPath(); ctx.moveTo(sx(e.a), sy(e.a)); ctx.lineTo(sx(e.b), sy(e.b)); ctx.stroke();
+      if (opts.arrows && (hot || !focus)) {
+        const dx = sx(e.b) - sx(e.a), dy = sy(e.b) - sy(e.a), L = Math.hypot(dx, dy) || 1;
+        const ux = dx / L, uy = dy / L, px = sx(e.b) - ux * (e.b.r + 2), py = sy(e.b) - uy * (e.b.r + 2);
+        ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(px - ux * 6 - uy * 3, py - uy * 6 + ux * 3);
+        ctx.lineTo(px - ux * 6 + uy * 3, py - uy * 6 - ux * 3); ctx.closePath();
+        ctx.fillStyle = ctx.strokeStyle; ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+    }
+    const surf = css('--surface-1');
+    const order = [...nodes].sort((a, b) => a.r - b.r);
+    for (const n of order) {
+      if (!visible(n) && !match(n)) continue;
+      const dim = (focus && !nb.has(n.id)) || (q && !match(n));
+      ctx.globalAlpha = dim ? 0.15 : 1;
+      ctx.beginPath(); ctx.arc(sx(n), sy(n), n.r, 0, Math.PI * 2);
+      ctx.fillStyle = opts.color(n); ctx.fill();
+      ctx.lineWidth = 2; ctx.strokeStyle = surf; ctx.stroke();
+      if (n === self.selected || match(n)) { ctx.lineWidth = 2; ctx.strokeStyle = css('--text-primary'); ctx.beginPath(); ctx.arc(sx(n), sy(n), n.r + 3, 0, Math.PI * 2); ctx.stroke(); }
+      ctx.globalAlpha = 1;
+    }
+    // label: simpul besar (jika label aktif) + simpul fokus/tetangga
+    ctx.font = '11.5px system-ui, sans-serif'; ctx.textBaseline = 'middle';
+    const placed = [];
+    const cand = order.slice().reverse().filter(n => (visible(n) || match(n)) &&
+      ((focus && nb.has(n.id)) || match(n) || (self.labels && !focus && !q)));
+    for (const n of cand) {
+      const t = n.label, w = ctx.measureText(t).width, x = sx(n) + n.r + 4, y = sy(n);
+      const box = [x - 2, y - 8, x + w + 2, y + 8];
+      if (placed.some(b => !(box[2] < b[0] || box[0] > b[2] || box[3] < b[1] || box[1] > b[3]))) continue;
+      placed.push(box);
+      ctx.lineWidth = 3; ctx.strokeStyle = surf; ctx.strokeText(t, x, y);
+      ctx.fillStyle = css('--text-primary'); ctx.fillText(t, x, y);
+    }
+  };
+  const pick = (mx, my) => { let best = null, bd = 1e9;
+    for (const n of nodes) { if (!visible(n)) continue; const d = Math.hypot(sx(n) - mx, sy(n) - my); if (d < Math.max(n.r + 4, 8) && d < bd) { bd = d; best = n; } }
+    return best; };
+  let drag = null;
+  cv.addEventListener('mousedown', ev => { drag = { x: ev.clientX, y: ev.clientY, tx, ty, moved: false }; cv.classList.add('drag'); });
+  addEventListener('mouseup', ev => {
+    if (!drag) return; cv.classList.remove('drag');
+    if (!drag.moved) { const r = cv.getBoundingClientRect(); const n = pick(ev.clientX - r.left, ev.clientY - r.top);
+      if (ev.target === cv) { self.selected = n; opts.onSelect(n, self); self.draw(); } }
+    drag = null; });
+  cv.addEventListener('mousemove', ev => {
+    const r = cv.getBoundingClientRect(), mx = ev.clientX - r.left, my = ev.clientY - r.top;
+    if (drag) { const dx = ev.clientX - drag.x, dy = ev.clientY - drag.y; if (Math.abs(dx) + Math.abs(dy) > 3) drag.moved = true;
+      tx = drag.tx + dx; ty = drag.ty + dy; hideTip(); self.draw(); return; }
+    const n = pick(mx, my);
+    if (n !== self.hover) { self.hover = n; self.draw(); }
+    if (n) showTip(opts.tip(n, adj[n.id].filter(edgeOn)), ev); else hideTip();
+  });
+  cv.addEventListener('dblclick', () => { self.fit(); self.draw(); });
+  cv.addEventListener('mouseleave', () => { self.hover = null; hideTip(); self.draw(); });
+  cv.addEventListener('wheel', ev => { ev.preventDefault(); const r = cv.getBoundingClientRect(), mx = ev.clientX - r.left, my = ev.clientY - r.top;
+    const f = Math.exp(-ev.deltaY * 0.0015); tx = mx - (mx - tx) * f; ty = my - (my - ty) * f; k *= f; self.draw(); }, { passive: false });
+  addEventListener('resize', () => { if (cv.offsetParent) { self.resize(); self.draw(); } });
+  self.neighbors = n => adj[n.id].filter(edgeOn).map(e => ({ node: e.s === n.id ? e.b : e.a, e }));
+  self.select = id => { self.selected = byId[id] || null; opts.onSelect(self.selected, self); self.draw(); };
+  self.nodes = nodes; self.byId = byId;
+  return self;
+}
+
+function sideRef(n, net, empty) {
+  if (!n) return empty;
+  const nbs = net.neighbors(n).sort((a, b) => b.e.w - a.e.w);
+  return `<h3>${esc(n.label)}</h3><div>${esc(n.title)}</div><div class="m">${esc(n.venue || '')} ${doiLink(n.doi)}</div>
+    <p class="m">Dikutip ${n.cites}× oleh korpus · ${n.global} sitasi global · klaster ${n.group + 1}</p>
+    <b>Paling sering dikutip bersama</b><ol>${nbs.slice(0, 25).map(x => `<li data-id="${esc(x.node.id)}">${esc(x.node.label)} — ${x.e.w} paper</li>`).join('')}</ol>
+    <b>Dikutip oleh paper korpus</b><ol>${(n.citing || []).map(pid => `<li>${esc(pid)} · ${esc(paperById[pid]?.title)}</li>`).join('')}</ol>`;
+}
+function sidePaper(n, net, empty, wlabel) {
+  if (!n) return empty;
+  const p = paperById[n.id];
+  if (!p) return sideRef({ ...n, group: n.group ?? 0 }, net, empty).replace(/klaster \d+/, 'referensi');
+  const nbs = net.neighbors(n).sort((a, b) => b.e.w - a.e.w);
+  return `<h3>${esc(p.id)} · ${esc(n.label)}</h3><div>${esc(p.title)}</div><div class="m">${esc(p.authors)}</div>
+    <div class="m">${esc(p.venue)} ${doiLink(p.doi)}</div><p class="m">${p.nref} referensi (sumber: ${esc(p.src)})</p>
+    <b>${wlabel}</b><ol>${nbs.slice(0, 40).map(x => `<li data-id="${esc(x.node.id)}">${esc(x.node.label)}${x.e.w > 1 || wlabel.includes('bersama') ? ' — ' + x.e.w : ''} <span class="m">${esc((x.node.title || '').slice(0, 60))}</span></li>`).join('')}</ol>`;
+}
+function wireSide(sel, net) {
+  $(sel).onclick = ev => { const li = ev.target.closest('li[data-id]'); if (li) net.select(li.dataset.id); };
+}
+
+/* ---------- peta kositasi ---------- */
+const emptyC = '<p class="m">Klik sebuah referensi untuk melihat referensi lain yang paling sering dikutip bersamanya.</p><p class="m">Ukuran simpul = jumlah paper korpus yang mengutip. Ketebalan garis = kekuatan kositasi. Warna = klaster.</p>';
+const maxCw = Math.max(1, ...DATA.cocit.edges.map(e => e.w));
+$('#c-min').max = Math.max(2, maxCw); $('#c-min').value = Math.min(M.min_kositasi, maxCw); $('#c-min-v').value = $('#c-min').value;
+nets.kositasi = Network({
+  canvas: '#c-canvas', data: DATA.cocit, minW: +$('#c-min').value, labels: true,
+  color: n => clusterColor(n.group),
+  tip: (n, es) => `<b>${esc(n.label)}</b>${esc(n.title)}<div class="m">Dikutip ${n.cites}× · ${es.length} tautan kositasi · klaster ${n.group + 1}</div>`,
+  onSelect: (n, net) => $('#c-side').innerHTML = sideRef(n, net, emptyC),
+});
+$('#c-side').innerHTML = emptyC; wireSide('#c-side', nets.kositasi);
+$('#c-min').oninput = e => { $('#c-min-v').value = e.target.value; nets.kositasi.minW = +e.target.value; nets.kositasi.draw(); };
+$('#c-labels').onchange = e => { nets.kositasi.labels = e.target.checked; nets.kositasi.draw(); };
+$('#c-search').oninput = e => { nets.kositasi.search = e.target.value; nets.kositasi.draw(); };
+function renderClusterLegend() {
+  const gs = [...new Set(DATA.cocit.nodes.map(n => Math.min(n.group, SLOTS.length)))].sort((a, b) => a - b);
+  $('#c-legend').innerHTML = gs.map(g => `<span><span class="dot" style="background:${clusterColor(g)}"></span>${g >= SLOTS.length ? 'Klaster lainnya' : 'Klaster ' + (g + 1)}</span>`).join('');
+}
+
+/* ---------- jaringan sitasi ---------- */
+const emptyS = '<p class="m">Simpul biru = paper hasil kueri. Simpul oranye = referensi yang dikutip oleh ≥ ' + M.min_sitasi + ' paper korpus (maks ' + M.top_ref + '). Garis gelap = paper korpus mengutip paper korpus lain.</p><p class="m">Klik sebuah paper untuk melihat apa yang dikutipnya.</p>';
+nets.sitasi = Network({
+  canvas: '#s-canvas', data: DATA.citation, arrows: true, labels: false, keepIsolated: true,
+  color: n => n.kind === 'ref' ? css('--s2') : css('--s1'),
+  edgeColor: e => e.direct ? css('--text-primary') : null,
+  tip: (n, es) => n.kind === 'ref'
+    ? `<b>${esc(n.label)}</b>${esc(n.title)}<div class="m">Referensi · dikutip ${n.cites}× oleh korpus</div>`
+    : `<b>${esc(n.id)} · ${esc(n.label)}</b>${esc(n.title)}<div class="m">Paper korpus · ${n.nref} referensi</div>`,
+  onSelect: (n, net) => $('#s-side').innerHTML = sidePaper(n, net, emptyS, 'Terhubung dengan'),
+});
+$('#s-side').innerHTML = emptyS; wireSide('#s-side', nets.sitasi);
+$('#s-legend').innerHTML = `<span><span class="dot" style="background:var(--s1)"></span>Paper hasil kueri</span><span><span class="dot" style="background:var(--s2)"></span>Referensi yang sering dikutip</span><span>━ sitasi antar paper korpus</span>`;
+$('#s-labels').onchange = e => { nets.sitasi.labels = e.target.checked; nets.sitasi.draw(); };
+$('#s-direct').onchange = e => { nets.sitasi.filter = e.target.checked ? (ed => ed.direct) : (() => true); nets.sitasi.draw(); };
+$('#s-search').oninput = e => { nets.sitasi.search = e.target.value; nets.sitasi.draw(); };
+
+/* ---------- kopling ---------- */
+const emptyB = '<p class="m">Dua paper hasil kueri terhubung jika mengutip referensi yang sama. Ketebalan = jumlah referensi bersama. Warna = klaster (Louvain).</p>';
+const maxBw = Math.max(1, ...DATA.coupling.edges.map(e => e.w));
+$('#b-min').max = Math.max(2, maxBw); $('#b-min').value = Math.min(2, maxBw); $('#b-min-v').value = $('#b-min').value;
+nets.kopling = Network({
+  canvas: '#b-canvas', data: DATA.coupling, minW: +$('#b-min').value, labels: false,
+  color: n => clusterColor(n.group),
+  tip: (n, es) => `<b>${esc(n.id)} · ${esc(n.label)}</b>${esc(n.title)}<div class="m">${n.nref} referensi · ${es.length} paper terkopel</div>`,
+  onSelect: (n, net) => $('#b-side').innerHTML = sidePaper(n, net, emptyB, 'Referensi bersama dengan'),
+});
+$('#b-side').innerHTML = emptyB; wireSide('#b-side', nets.kopling);
+$('#b-min').oninput = e => { $('#b-min-v').value = e.target.value; nets.kopling.minW = +e.target.value; nets.kopling.draw(); };
+$('#b-labels').onchange = e => { nets.kopling.labels = e.target.checked; nets.kopling.draw(); };
+$('#b-search').oninput = e => { nets.kopling.search = e.target.value; nets.kopling.draw(); };
+function renderCouplingLegend() {
+  const gs = [...new Set(DATA.coupling.nodes.map(n => Math.min(n.group, SLOTS.length)))].sort((a, b) => a - b);
+  $('#b-legend').innerHTML = gs.map(g => `<span><span class="dot" style="background:${clusterColor(g)}"></span>${g >= SLOTS.length ? 'Klaster lainnya / terisolasi' : 'Klaster ' + (g + 1)}</span>`).join('');
+}
+
+/* ---------- tabel ---------- */
+function sortableTable(sel, cols, rows, qSel) {
+  const t = $(sel); let key = null, dir = -1;
+  const render = () => {
+    const q = ($(qSel).value || '').toLowerCase();
+    let rs = rows.filter(r => !q || cols.some(c => String(r[c.k] ?? '').toLowerCase().includes(q)));
+    if (key) rs = rs.slice().sort((a, b) => { const x = a[key], y = b[key]; return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y))) * dir; });
+    t.innerHTML = '<thead><tr>' + cols.map(c => `<th class="${c.n ? 'n' : ''}" data-k="${c.k}">${c.h}${key === c.k ? (dir > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('') + '</tr></thead><tbody>' +
+      rs.map(r => '<tr>' + cols.map(c => `<td class="${c.n ? 'n' : ''}">${c.f ? c.f(r) : esc(r[c.k])}</td>`).join('') + '</tr>').join('') + '</tbody>';
+    t.querySelectorAll('th').forEach(th => th.onclick = () => { if (key === th.dataset.k) dir = -dir; else { key = th.dataset.k; dir = -1; } render(); });
+  };
+  $(qSel).oninput = render; render();
+}
+const pmax = Math.max(1, ...DATA.pairs.map(p => p.w));
+sortableTable('#t-pairs', [
+  { k: 'rank', h: '#', n: true },
+  { k: 'la', h: 'Referensi A', f: r => `<b>${esc(r.la)}</b><br><span style="color:var(--text-secondary)">${esc(r.ta)}</span>` },
+  { k: 'lb', h: 'Referensi B', f: r => `<b>${esc(r.lb)}</b><br><span style="color:var(--text-secondary)">${esc(r.tb)}</span>` },
+  { k: 'w', h: 'Kositasi', n: true, f: r => `<span class="mini" style="width:${(r.w / pmax * 60).toFixed(0)}px"></span>${r.w}` },
+  { k: 'cos', h: 'Cosine', n: true },
+], DATA.pairs.map((p, i) => ({ rank: i + 1, la: DATA.refs[p.a]?.label, ta: DATA.refs[p.a]?.title, lb: DATA.refs[p.b]?.label, tb: DATA.refs[p.b]?.title, w: p.w, cos: p.cos })), '#t-pairs-q');
+sortableTable('#t-papers', [
+  { k: 'id', h: 'ID' }, { k: 'title', h: 'Judul', f: r => `${esc(r.title)}<br><span style="color:var(--text-secondary)">${esc(r.authors)}</span>` },
+  { k: 'year', h: 'Tahun', n: true }, { k: 'nref', h: 'Referensi', n: true }, { k: 'src', h: 'Sumber' },
+  { k: 'doi', h: 'DOI', f: r => doiLink(r.doi) },
+], DATA.papers.map(p => ({ ...p, year: +p.year || p.year })), '#t-papers-q');
+
+function rerenderAll() {
+  renderBars(); renderHeat(); renderClusters(); renderClusterLegend(); renderCouplingLegend();
+  Object.values(nets).forEach(n => n.draw());
+}
+rerenderAll();
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', rerenderAll);
+</script>
+</body>
+</html>

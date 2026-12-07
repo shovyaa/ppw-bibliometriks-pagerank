@@ -1,0 +1,3 @@
+﻿database,tanggal,kueri,tahun,jumlah_hasil,per_tahun,catatan
+Scopus,2026-12-03,"TITLE-ABS-KEY((""aspect-based sentiment"" OR ""aspect based sentiment"" OR ""aspect-level sentiment"" OR ""aspect category sentiment"" OR ""multi-label sentiment"" OR ""multilabel sentiment"" OR ""label powerset"") AND (IndoBERT OR BERT OR ""pre-trained language model"" OR ""pretrained language model"" OR transformer OR ""fine-tuning"") AND (hospital OR healthcare OR ""health care"" OR patient OR medical OR Indonesian OR ""Bahasa Indonesia"")) AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)",2021-2026,86,"{""2021"": 3, ""2022"": 4, ""2023"": 7, ""2024"": 13, ""2025"": 30, ""2026"": 29}",
+Gabungan,2026-12-03,,,86,,0 duplikat dihapus; 10 tanpa abstrak

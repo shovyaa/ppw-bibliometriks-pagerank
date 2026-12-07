@@ -1,0 +1,978 @@
+TY  - JOUR
+TI  - LETS: A Label-Efficient Training Scheme for Aspect-Based Sentiment Analysis by Using a Pre-Trained Language Model
+AU  - Shim H.
+PY  - 2021
+T2  - IEEE Access
+AB  - Recently proposed pre-trained language models can be easily fine-tuned to a wide range of downstream tasks. However, a large-scale labelled task-specific dataset is required for fine-tuning creating a bottleneck in the development process of machine learning applications. To foster a fast development by reducing manual labelling efforts, we propose aLabel-EfficientTrainingScheme (LETS). The proposed LETS consists of three elements: (i) task-specific pre-training to exploit unlabelled task-specific corpus data, (ii) label augmentation to maximise the utility of labelled data, and (iii) active learning to label data strategically. In this paper, we apply LETS to a novel aspect-based sentiment analysis (ABSA) use-case for analysing the reviews of the health-related program supporting people to improve their sleep quality. We validate the proposed LETS on a custom health-related program-reviews dataset and another ABSA benchmark dataset. Experimental results show that the LETS can reduce manual labelling efforts 2-3 times compared to labelling with random sampling on both datasets. The LETS also outperforms other state-of-the-art active learning methods. Furthermore, the experimental results show that LETS can contribute to better generalisability with both datasets compared to other methods thanks to the task-specific pre-training and the proposed label augmentation. We expect this work could contribute to the natural language processing (NLP) domain by addressing the issue of the high cost of manually labelling data. Also, our work could contribute to the healthcare domain by introducing a new potential application of NLP techniques.
+DO  - 10.1109/access.2021.3101867
+SN  - 21693536
+DB  - Scopus
+AN  - 2-s2.0-85112610310
+ER  - 
+
+TY  - CONF
+TI  - Well-being in plastic surgery: Deep learning reveals patients' evaluations
+AU  - Kersting J.
+PY  - 2021
+T2  - Proceedings of the 10th International Conference on Data Science Technology and Applications Data 2021
+AB  - This study deals with aspect-based sentiment analysis, the correlation of extracted aspects and their sentiment polarities with metadata. There are millions of review texts on the Internet that cannot be analyzed and thus people cannot benefit from the contained information. While most research so far has focused on explicit aspects from product or service data (e.g., hotels), we extract and classify implicit and explicit aspect phrases from German-language physician review texts. We annotated aspect phrases that indicate ratings about the doctor’s practice, such as waiting time or general perceived well-being conveyed by all staff members of a practice. We also apply a sentiment polarity classifier. While we compare several traditional and transformer networks, we apply the best model, the multilingual XLM-RoBERTa, to a dedicated German-language dataset dealing with plastic surgeons. We choose plastic surgery as sample domain because it is especially sensitive with its relation to a person’s self-image and felt acceptance. In addition to standard evaluation measures such as Precision, Recall, and F1-Score, we correlate our results with metadata from physician review websites, such as a physician’s gender. We figure out several correlations and present methods for analyzing unstructured review texts to enable service improvements in healthcare.
+DO  - 10.5220/0010576002750284
+DB  - Scopus
+AN  - 2-s2.0-85111716663
+ER  - 
+
+TY  - CONF
+TI  - Human Language Comprehension in Aspect Phrase Extraction with Importance Weighting
+AU  - Kersting J.
+PY  - 2021
+T2  - Lecture Notes in Computer Science
+DO  - 10.1007/978-3-030-80599-9_21
+SN  - 03029743
+DB  - Scopus
+AN  - 2-s2.0-85111460985
+ER  - 
+
+TY  - JOUR
+TI  - Aspect extraction and classification for sentiment analysis in drug reviews
+AU  - Imani M.
+PY  - 2022
+T2  - Journal of Intelligent Information Systems
+DO  - 10.1007/s10844-022-00712-w
+SN  - 09259902
+DB  - Scopus
+AN  - 2-s2.0-85131873131
+ER  - 
+
+TY  - JOUR
+TI  - The Case of Aspect in Sentiment Analysis: Seeking Attention or Co-Dependency?
+AU  - Žunić A.
+PY  - 2022
+T2  - Machine Learning and Knowledge Extraction
+AB  - (1) Background: Aspect-based sentiment analysis (SA) is a natural language processing task, the aim of which is to classify the sentiment associated with a specific aspect of a written text. The performance of SA methods applied to texts related to health and well-being lags behind that of other domains. (2) Methods: In this study, we present an approach to aspect-based SA of drug reviews. Specifically, we analysed signs and symptoms, which were extracted automatically using the Unified Medical Language System. This information was then passed onto the BERT language model, which was extended by two layers to fine-tune the model for aspect-based SA. The interpretability of the model was analysed using an axiomatic attribution method. We performed a correlation analysis between the attribution scores and syntactic dependencies. (3) Results: Our fine-tuned model achieved accuracy of approximately 95% on a well-balanced test set. It outperformed our previous approach, which used syntactic information to guide the operation of a neural network and achieved an accuracy of approximately 82%. (4) Conclusions: We demonstrated that a BERT-based model of SA overcomes the negative bias associated with health-related aspects and closes the performance gap against the state-of-the-art in other domains.
+DO  - 10.3390/make4020021
+SN  - 25044990
+DB  - Scopus
+AN  - 2-s2.0-85141350096
+ER  - 
+
+TY  - CONF
+TI  - Aspect-based Sentiment Analysis of Radiology Patient Experience Surveys: A Cohort Study
+AU  - Miller K.
+PY  - 2022
+T2  - Proceedings 2022 IEEE 10th International Conference on Healthcare Informatics Ichi 2022
+AB  - Institute of Healthcare Improvement considers experience of care as one of the Triple Aims. Radiology is among the highest volume departments in a health system. Despite being a cornerstone of quality, experience of care is poorly understood in Radiology. In radiology, Magnetic Resonance Imaging (MRI) is one of the most powerful and important medical imaging technologies for evaluate certain types of diseases. However, MRIs are among the most challenging imaging studies for patients due to long exams, loud noises during the exam, and the need to stay in a fixed position confined a narrow space for an extended time. Giving patients an opportunity to give feedback of their experiences after radiology visit can provide key patient-centered insights to elevate the experience of care for patients. The combination of simple, on-time electronic open-ended patient questionnaires and aspect-based sentiment analysis natural language processing (NLP) methods have enabled more accurate and prompt depictions of the patient experience, empowering operational and financial improvements in healthcare delivery. In this work, we create a labelled corpus of 146 post-MRI patient experience reviews by performing double-rated annotation, while iteratively developing annotation guidelines and resolving annotation inconsistencies. Sentiment-aspect pair segments were tagged by two expert annotators. Annotation guidelines, including the types of aspects and topics collected, were iteratively constructed to include the range and granularity of aspects for which patient had sentiment. Corpus analysis suggests waiting times, staff interactions and MRI discomfort were the primary sources of patient negative comment, but overall and staff-directed sentiment were positive. Subsequent work will extend the annotated corpus to a comprehensive gold standard dataset capable of distant supervision to supplement the corpus. Once sufficiently large, this corpus could be used to pretrain and train an aspect-based sentiment classification transformer model and deploy it as a real-time patient feedback engine to improve decision-making by health care providers and patient-centered care. (Abstract)
+DO  - 10.1109/ichi54592.2022.00025
+DB  - Scopus
+AN  - 2-s2.0-85139002680
+ER  - 
+
+TY  - CONF
+TI  - A New Approach for Vietnamese Aspect-Based Sentiment Analysis
+AU  - Le B.H.
+PY  - 2022
+T2  - Proceedings International Conference on Knowledge and Systems Engineering Kse
+AB  - Intelligent systems, especially smartphones, have become crucial parts of the world. These devices can solve various human tasks, from long-distance communication to healthcare assistants. For this tremendous success, customer feedback on a smartphone plays an integral role during the development process. This paper presents an improved approach for the Vietnamese Smartphone Feedback Dataset (UIT-ViSFD), collected and annotated carefully in 2021 (including 11,122 comments and their labels) by employing the pretrained PhoBERT model with a proper pre-processing method. In the experiments, we compare the approach with other transformer-based models such as XLM-R, DistilBERT, RoBERTa, and BERT. The experimental results show that the proposed method can bypass the state-of-the-art methods related to the UIT-ViSFD corpus. As a result, our model can achieve better macro-F1 scores for the Aspect and Sentiment Detection task, which are 86.03% and 78.76%, respectively. In addition, our approach could improve the results of Aspect-Based Sentiment Analysis datasets in the Vietnamese language.
+DO  - 10.1109/kse56063.2022.9953759
+SN  - 26944804
+DB  - Scopus
+AN  - 2-s2.0-85146201334
+ER  - 
+
+TY  - CONF
+TI  - Aspect-based sentiment analysis on student reviews using the Indo-Bert base model
+AU  - Jazuli A.
+PY  - 2023
+T2  - E3s Web of Conferences
+AB  - This study aims to gain a deeper understanding of online student reviews regarding the learning process at a private university in Indonesia and to compare the effectiveness of several algorithms: Naive Bayes, K-NN, Decision Tree, and Indo-Bert. Traditional Sentiment Analysis methods can only analyze sentences as a whole, prompting this research to develop an Aspect-Based Sentiment Analysis (ABSA) approach, which includes aspect extraction and sentiment classification. However, ABSA has inconsistencies in aspect detection and sentiment classification. To address this, we propose the BERT method using the pre-trained Indo-Bert model, currently the best NLP model for the Indonesian language. This study also fine-tunes hyperparameters to optimize results. The dataset comprises 10,000 student reviews obtained from online questionnaires. Experimental results show that the aspect extraction model has an accuracy of 0.890 and an F1-Score of 0.897, while the sentiment classification model has an accuracy of 0.879 and an F1-Score of 0.882. These results demonstrate the effectiveness of the proposed method in identifying aspects and sentiments in student reviews and provide a comparison between the four algorithms.
+DO  - 10.1051/e3sconf/202344802004
+SN  - 25550403
+DB  - Scopus
+AN  - 2-s2.0-85179600767
+ER  - 
+
+TY  - JOUR
+TI  - ASPECT-BASED SENTIMENT ANALYSIS ON CHATGPT IN TWITTER USING BIDIRECTIONAL ENCODER REPRESENTATIONS FROM TRANSFORMERS (BERT)
+AU  - Handrizal
+PY  - 2023
+T2  - Journal of Theoretical and Applied Information Technology
+SN  - 19928645
+DB  - Scopus
+AN  - 2-s2.0-85173743159
+ER  - 
+
+TY  - JOUR
+TI  - Deep learning-based application for multilevel sentiment analysis of Indonesian hotel reviews
+AU  - Kusumaningrum R.
+PY  - 2023
+T2  - Heliyon
+AB  - Purpose: In this study, we present a web-based application that retrieves hotel review documents in Indonesian languages from an online travel agent (OTA) and analyses their sentiments from the coarse-grained document to the fine-grained aspect level. Design: /Methodology/Approach: There are four main stages in this study: development of sentiment analysis model at the document level based on a convolutional neural network (CNN), development of sentiment analysis model at the aspect level based on an improved long short-term memory (LSTM), model deployment for multilevel sentiment analysis in a web-based application, and its performance evaluation. The developed application uses several sentiment visualizations types at coarse-grained and fine-grained levels, such as pie charts, line charts, and bar charts. Finding: The application's functionality was demonstrated in practice based on three datasets from three OTA websites, which were analyzed and evaluated based on several matrices, namely, the precision, recall, and F1-score. The results revealed that the performance for the F1-score was 0.95 ± 0.03, 0.87 ± 0.02, and 0.92 ± 0.07 for document-level sentiment analysis, aspect-level sentiment analysis, and aspect-polarity detection, respectively. Originality: The developed application (Sentilytics 1.0) can analyze sentiment at document and aspect levels. The two levels of sentiment analysis are based on two models generated by fine-tuning CNN and LSTM models using specific architectures and domain data (Indonesian hotel reviews).
+DO  - 10.1016/j.heliyon.2023.e17147
+SN  - 24058440
+DB  - Scopus
+AN  - 2-s2.0-85161839800
+ER  - 
+
+TY  - CONF
+TI  - Indo LEGO-ABSA: A Multitask Generative Aspect Based Sentiment Analysis for Indonesian Language
+AU  - Suchrady R.Z.
+PY  - 2023
+T2  - Proceedings of the International Conference on Electrical Engineering and Informatics
+AB  - Aspect-based sentiment analysis is a method in natural language processing aimed at identifying and understanding sentiments related to specific aspects of an entity. Aspects are words or phrases that represent an aspect or attribute of a particular entity. Earlier studies have applied generative pretrained language model for aspect-based sentiment analysis. An example of this is the LEGO-ABSA framework, which effectively utilized these models, specifically in English-based aspect-based sentiment analysis. LEGO-ABSA uses a multitask learning and prompting approach to enhance model performance. However, the application of this approach has not been done in the context of Indonesian language. Therefore, this research aims to implement the multitask learning and prompting approach in aspect-based sentiment analysis for Indonesian language using generative pretrained language model. In this study, the Indo LEGO-ABSA model is developed, which is an aspect-based sen-timent analysis model utilizing generative pretrained language model and trained with multitask learning and prompting. Indo LEGO-ABSA is trained with a hotel domain dataset in the Indonesian language. The obtained results include an f1-score of 79.55% for the Aspect Sentiment Triplet Extraction, 86.09% for Unified Aspect-based Sentiment Analysis, 79.85% for Aspect Opinion Pair Extraction, 87.45% for Aspect Term Extraction, and 88.09% for Opinion Term Extraction. Indo LEGO-ABSA adopts the LEGO-ABSA framework that employs the T5 model, specifically mT5, by applying multitask learning to train all tasks within aspect-based sentiment analysis.11All works can be visited in https://github.com/rdyzakya/IndoLEGO-ABSA
+DO  - 10.1109/iceei59426.2023.10346852
+SN  - 21556830
+DB  - Scopus
+AN  - 2-s2.0-85182260006
+ER  - 
+
+TY  - CONF
+TI  - Deep Learning Approach for Aspect-Based Sentiment Analysis on Indonesian Hospitals Reviews
+AU  - Fahmi M.
+PY  - 2023
+T2  - 2023 8th International Conference on Informatics and Computing Icic 2023
+AB  - Hospitals are individual health service facilities that provide inpatient and outpatient care, therefore, quality hospital services, facilities, and resources are a necessity and must be met by every hospital. To assess the quality of hospital services, facilities, and resources, we can see reviews from users through reviews available on Google Maps. Using natural language understanding, we can identify the sentiment associated with each particular aspect. In this research, we developed a deep learning model which can classify three aspects (services, human resources, and facilities) with four sentiments (positive, negative, neutral, and none) using a multiclass-multioutput deep learning model, ensuring both aspect and sentiment classification within a single model. Our research concludes that the BERT-LSTM model demonstrates promising performance with an F1-score of 0.597, but faces challenges in accurately classifying neutral sentiment across all aspects due to the lack of neutral sentiment labels.
+DO  - 10.1109/icic60109.2023.10381908
+DB  - Scopus
+AN  - 2-s2.0-85183468476
+ER  - 
+
+TY  - CONF
+TI  - Multilabel Sentiment Analysis Of Hate Speech Using The Combination Of Indo Bert Lite And Bidirectional Lstm-Cnn Methods With Grid Search Hyperparameter Optimization
+AU  - Hulliyah K.
+PY  - 2023
+T2  - 2023 11th International Conference on Cyber and IT Service Management Citsm 2023
+AB  - According to a survey conducted by the Human Resources Research and Development Agency Kominfo in 2023, there were around 60,4% of social media users in Indonesia. However, there were negative messages or opinions on social media that could be hate speech. To classify the sentiment of netizens, whether it contains hate speech content, it can be seen from the terms posted. The labels used are multilabel based on emotion wordsThis study aims to conduct a multilabel sentiment analysis on hate speech. This study used a combination of pretrained indoBert models, BiLSTM-CNN and Hyperparameter Grid Search. The dataset used to train the model is a collection of 13,169 Indonesian-language tweets with 12 labels. The test results with the combination of the models already mentioned, obtained the highest hamming score in the test set was 72.61% with the best hyperparameter being a batch size of 90, with an epoch of 50, a dropout rate model of 0.2, a neuron model of 30, and the Adamax optimizer.
+DO  - 10.1109/citsm60085.2023.10455196
+DB  - Scopus
+AN  - 2-s2.0-85187783655
+ER  - 
+
+TY  - CONF
+TI  - Towards Comparable Ratings: Quantifying Evaluative Phrases in Physician Reviews
+AU  - Kersting J.
+PY  - 2023
+T2  - Communications in Computer and Information Science
+DO  - 10.1007/978-3-031-37890-4_3
+SN  - 18650929
+DB  - Scopus
+AN  - 2-s2.0-85172684731
+ER  - 
+
+TY  - JOUR
+TI  - Aspect-based sentiment-analysis using topic modelling and machine-learning
+AU  - Dhanal R.J.
+PY  - 2024
+T2  - International Journal of Electrical and Computer Engineering
+AB  - This study addresses the critical need for an accurate aspect-based sentiment-analysis (ABSA) model to understand sentiments effectively. The existing ABSA models often face challenges in accurately extracting aspects and determining sentiment polarity from textual data. Therefore, we propose a novel approach leveraging latent-Dirichlet-allocation (LDA) for aspect extraction and transformer-based bidirectional-encoder-representations from transformers (TF-BERT) for sentiment-polarity evaluation. The experiments were carried out on SemEval 2014 laptop and restaurant datasets. Also, a multi-domain dataset was generated by combining SemEval 2014, Amazon, and hospital reviews. The results demonstrate the superiority of the LDA-TF-BERT model, achieving 82.19% accuracy and 79.52% Macro-F1 score for the laptop task and 86.26% accuracy of 87.26% and 81.27% for Macro-F1 score for the restaurant task. This showcases the model's robustness and effectiveness in accurately analyzing textual data and extracting meaningful insights. The novelty of our work lies in combining LDA and TF-BERT, providing a comprehensive and accurate ABSA solution for various industries, thereby contributing significantly to the advancement of sentiment analysis techniques.
+DO  - 10.11591/ijece.v14i6.pp6689-6698
+SN  - 20888708
+DB  - Scopus
+AN  - 2-s2.0-85205944885
+ER  - 
+
+TY  - JOUR
+TI  - Listening to Patients: Advanced Arabic Aspect-Based Sentiment Analysis Using Transformer Models Towards Better Healthcare
+AU  - AlNasser S.
+PY  - 2024
+T2  - Big Data and Cognitive Computing
+AB  - Patient satisfaction is a key measure of the quality of healthcare, directly impacting the success and competitiveness of healthcare providers in an increasingly demanding market. Traditional feedback collection methods often fall short of capturing the full spectrum of patient experiences, leading to skewed satisfaction reports due to patients’ reluctance to criticize services and the inherent limitations of survey designs. To address these issues, advanced Natural Language Processing (NLP) techniques such as aspect-based sentiment analysis are emerging as essential tools. Aspect-based sentiment analysis breaks down the feedback text into specific aspects and evaluates the sentiment for each aspect, offering a more nuanced and actionable understanding of patient opinions. Despite its potential, aspect-based sentiment analysis is under-explored in the healthcare sector, particularly in the Arabic literature. This study addresses this gap by performing an Arabic aspect-based sentiment analysis on patient experience data, introducing the newly constructed Hospital Experiences Arabic Reviews (HEAR) dataset, and conducting a comparative study using Bidirectional Embedding Representations from Transformers (BERT) combined with machine learning classifiers, as well as fine-tuning BERT models, including MARBERT, ArabicBERT, AraBERT, QARiB, and CAMeLBERT. Additionally, the performance of GPT-4 via OpenAI’s ChatGPT is evaluated in this context, making a significant contribution to the comparative study of BERT with traditional classifiers and the assessment of GPT-4 for aspect-based sentiment analysis in healthcare, ultimately offering valuable insights for enhancing patient experiences through the use of AI-driven approaches. The results show that the joint model leveraging MARBERT and SVM achieves the highest accuracy of 92.14%, surpassing other models, including GPT-4, in both aspect category detection and polarity tasks.
+DO  - 10.3390/bdcc8110156
+SN  - 25042289
+DB  - Scopus
+AN  - 2-s2.0-85210418910
+ER  - 
+
+TY  - JOUR
+TI  - ABSA of Indonesian customer reviews using IndoBERT: single-sentence and sentence-pair classification approaches
+AU  - Yulianti E.
+PY  - 2024
+T2  - Bulletin of Electrical Engineering and Informatics
+AB  - Aspect-based sentiment analysis (ABSA) task is important to identify user satisfaction from customer reviews by recognizing the sentiments of all aspects discussed in the reviews. This work investigates a novel study on the effectiveness and efficiency of three IndoBERT-based models for solving the ABSA task in Indonesian language. IndoBERT is a state-of-the-art transformer-based model, i.e., bidirectional encoder representations from transformers (BERT), that was pre-trained on Indonesian language. Our first model utilizes IndoBERT in a feature-based mode, paired with the convolutional neural network (CNN) and machine learning models, for single-sentence classification. Next, our second model is obtained by fine- tuning the IndoBERT model for a typical single-sentence classification to build an end-to-end model. At last, our third model also adopts a fine-tuning approach to use IndoBERT, but for sentence-pair classification by utilizing auxiliary sentences. Our results demonstrate that the third model, the fine- tuned IndoBERT for sentence-pair classification, gains the highest effectiveness. It demonstrates significant improvement over deep learning baselines (Word2Vec-CNN-XGBoost) by 23.6% and transformer-based baselines (mBERT-aux-NLIB) by 2.2% in terms of F-1 score. When considering both effectiveness and efficiency, the results show that the best- performing model is our second model, the fine-tuned IndoBERT for single- sentence classification.
+DO  - 10.11591/eei.v13i5.8032
+SN  - 20893191
+DB  - Scopus
+AN  - 2-s2.0-85200737833
+ER  - 
+
+TY  - JOUR
+TI  - Aspect-based sentiment analysis of drug reviews using multi-task learning based dual BiLSTM model
+AU  - Rani S.
+PY  - 2024
+T2  - Multimedia Tools and Applications
+DO  - 10.1007/s11042-023-16360-3
+SN  - 13807501
+DB  - Scopus
+AN  - 2-s2.0-85166980625
+ER  - 
+
+TY  - CONF
+TI  - Utilizing Sentiment Insights for Software Evalution with Aspect-Based Sentiment Analysis in App Reviews Using IndoBERT-Lite
+AU  - Putri Masaling N.A.
+PY  - 2024
+T2  - 7th International Seminar on Research of Information Technology and Intelligent Systems Advanced Intelligent Systems in Contemporary Society Isriti 2024 Proceedings
+AB  - With mobile applications increasingly used daily, understanding user feedback is vital for software improvement. Manual analysis of user reviews on platforms is time-consuming and lacks scalability. This study utilizes aspect-based sentiment analysis with the IndoBERT-Lite model to automate the categorization and sentiment detection of feedback. Despite advancements, precise aspect classification and sentiment detection in Indonesian language reviews remain challenging due to limited resources. Using 5,000 Tokopedia reviews, labeled across five aspects, namely functionality, service, performance, usability, and design, the model achieved optimal results with batch size 32, showing 0.85 accuracy and 0.866 F1 score for aspect classification, and 0.998 across all metrics for sentiment classification.
+DO  - 10.1109/isriti64779.2024.10963515
+DB  - Scopus
+AN  - 2-s2.0-105004414263
+ER  - 
+
+TY  - JOUR
+TI  - Multi-Label Aspect-Sentiment Classification on Indonesian Cosmetic Product Reviews with IndoBERT Model
+AU  - Mei N.C.
+PY  - 2024
+T2  - International Journal of Advanced Computer Science and Applications
+AB  - For an existing cosmetic company to expand, it is crucial to understand customers’ opinions regarding cosmetic products through product reviews. Aspect-based sentiment classification (ABSC), which consists of text representation and classification stages, is typically employed to automatically extract the interested insights from review. Existing studies of ABSC primarily used single-label classification, which fails to capture relationships between multiple aspects in a review. Additionally, the use of contextual embeddings like IndoBERT for representing Indonesian-language cosmetic product reviews has been underexplored. This study addresses these issues by developing a multi-label classification model that leverages IndoBERT, including IndoBERT[b], IndoBERT[k], and IndoBERTweet, to better represent context and capture relationships across multiple aspects in a review. The model is trained and evaluated using a dataset of Indonesian-language cosmetic product reviews from Female Daily. The multi-label models can be constructed using IndoBERT directly as end-to-end model or employing IndoBERT solely as word embedding model. The latter model, also known as conventional multi-label model, needs to be coupled with problem transformation approach and classifier for classification. Single label classification model with Word2Vec serves as baseline to assess the improvement of multi-label model’s performance on Female Daily cosmetic product reviews dataset. The empirical results revealed that the multi-label approach was more effective in identifying sentiments for pre-defined aspects in reviews. Among the models, end-to-end IndoBERT[b] achieved the highest accuracy (86.98%), while conventional multi-label models combining IndoBERT[b], Label Powerset (LP), and Support Vector Machine (SVM) performed best with 69.64%. This study is significant as it provides a more generalized understanding of the BERT embedding within the context of multi-labels classification and explores the effect of contextual embedding in the cosmetic domain.
+DO  - 10.14569/ijacsa.2024.0151168
+SN  - 2158107X
+DB  - Scopus
+AN  - 2-s2.0-86000672677
+ER  - 
+
+TY  - JOUR
+TI  - Aspect Based Sentiment Analysis Using Modified Latent Dirichlet Allocation and Optimized BERT with LSTM Classification
+AU  - Taj N.M.B.
+PY  - 2024
+T2  - International Journal of Intelligent Engineering and Systems
+AB  - Aspect-Based Sentiment Analysis (ABSA) is essential in industries such as healthcare, automotive, and finance, where understanding customer feedback is crucial for business strategies and product development. Traditional sentiment analysis methods often fail to account for specific aspects, providing only generalized sentiment scores (polarities). This study aims to develop a robust ABSA architecture to accurately classify aspect-based sentiment polarity. We propose a Modified Latent Dirichlet Allocation (M-LDA) model that integrates Term Frequency-Inverse Document Frequency (TF-IDF) and Latent Dirichlet Allocation (LDA) to extract relevant aspects. Additionally, an Optimized Bidirectional Encoder Representations from Transformers (O-BERT) model is used to determine aspect-based sentiment polarity, categorizing sentiments as positive, negative, or neutral.A Long Short-Term Memory (LSTM) network is then employed to enhance classification accuracy. The M-LDA O-BERTLSTM for ABSA (MOL-ABSA) performance, evaluated using accuracy and macro-F-score metrics on the SemEval 2014 and a generalized dataset, demonstrates its effectiveness, achieving accuracies of 81.19%, 85.26%, and 87.53%, respectively. This integrated approach combines traditional NLP techniques with advanced machine learning models to ensure high accuracy.
+DO  - 10.22266/ijies2024.1031.62
+SN  - 2185310X
+DB  - Scopus
+AN  - 2-s2.0-85201519748
+ER  - 
+
+TY  - CONF
+TI  - Aspect-Based Sentiment Analysis on Social Media X for Electric Vehicles (EV) in Indonesia Using IndoBERT and Machine Learning
+AU  - Audyna A.P.
+PY  - 2024
+T2  - 2024 9th International Conference on Informatics and Computing Icic 2024
+AB  - A countries around the world rallies in pushing more sustainable and more-environmentally-friendly approach in transportation vehicle development, the Ministry of Industry of Indonesia is stepping forward to be one the leader in transition towards environmentally friendly industries through the adoption of Electric Vehicles (EVs), EVs have become a prominent topic of discussion in Indonesia, particularly on social media platform X.Therefore, this study utilizes data from social media X to leverage Natural Language Processing (NLP) technology, focusing on sentiment analysis based on various aspects of EVs using the IndoBERT method. Previous research has found IndoBERT to be more effective compared to other Machine Learning methods. The use of NLP and IndoBERT is expected to provide a deep understanding of Indonesian public sentiment towards EVs, with analysis results compared across several Machine Learning and Deep Learning techniques. Model performance is evaluated using a confusion matrix, which provides metrics such as Accuracy, Precision, Recall, and F1 Score. The implementation of sentiment analysis based on multiple EV aspects is deployed through a website dashboard, facilitating easier access for users to gain insights and visualize sentiment-related data on EVs in Indonesia. Thus, this research not only contributes to enhancing public and industrial understanding of EVs but also opens up further potential for the development of Machine Learning and Deep Learning technologies for aspect-based sentiment analysis. From the research findings, the use of NLP and IndoBERT demonstrated superior performance compared to other methods, achieving a sentiment accuracy of 0,82 and aspect accuracy of 0,85. Negative sentiments predominated over positive ones, with negative sentiments dominating throughout the years 2021-2024, particularly concerning infrastructure aspects, and in 2024 regarding cost aspects.
+DO  - 10.1109/icic64337.2024.10956679
+DB  - Scopus
+AN  - 2-s2.0-105004580799
+ER  - 
+
+TY  - CONF
+TI  - Aspect-Based Sentiment Analysis on PLN Mobile Application Using Word Embedding Bert and GRU Classification Algorithm: a Case Study of Play Store Comments in 2023
+AU  - Selamet
+PY  - 2024
+T2  - 7th International Seminar on Research of Information Technology and Intelligent Systems Advanced Intelligent Systems in Contemporary Society Isriti 2024 Proceedings
+AB  - PT PLN (Persero) is an Indonesian utility provider offering electricity services via the PLN Mobile app, accessible on Android and iOS platforms. The app includes features like bill payments, token purchases, and fault reporting. Despite these services, numerous users express dissatisfaction in their Google Play Store reviews, often citing technical issues and subpar service. This study introduces a sentiment classification system utilizing the Gated Recurrent Unit (GRU) method, paired with Bidirectional Encoder Representations from Transformers (BERT) for word embedding representation. The analysis was conducted with the pre-trained indobert-base-p2 model from IndoNLU, employing a learning rate of 0.0001, 512 GRU units, a dropout rate of 0.5, 15 epochs, a batch size of 16, and the Adam optimizer. Utilizing a dataset of 7,934 reviews, the data was categorized into two sentiments: 4,422 negative and 3,572 positive reviews. The trained model achieved an accuracy of 93.39%, indicating a predominant negative sentiment in the PLN Mobile app reviews. This is because the test data has more negative than positive sentiment reviews. The performance of the sentiment analysis model across different aspects of the PLN Mobile app directly impacts key indicators by providing actionable insights into user feedback.
+DO  - 10.1109/isriti64779.2024.10963459
+DB  - Scopus
+AN  - 2-s2.0-105004412700
+ER  - 
+
+TY  - CONF
+TI  - Investigation of challenges in aspect-based sentiment analysis enhanced using softmax function on twitter during the 2024 Indonesian presidential election
+AU  - Tanoto K.
+PY  - 2024
+T2  - Procedia Computer Science
+AB  - In recent years, social media platforms have emerged as powerful channels for political discourse and public opinion expression. Twitter has become a dynamic space where individuals share views, opinions, and sentiments on various topics, including significant political events such as elections. The 2024 Presidential Election in Indonesia is a good moment to represents public sentiment. The study aims to the explore sentiment expression on social media, considering diverse perspectives, language nuances, and specific cultural contexts within the Indonesian political landscape. To determine sentence sentiment, both standard sentiment analysis and ABSA are considered, with a preference for ABSA due to its ability to identify aspects within a sentence and provide more detailed sentiment analysis. Therefore, this research proposes a solution by applying a BERT-based deep learning model. The model's performance is evaluated using standard metrics, including confusion matrix, precision, recall, F1-score, and accuracy. Comparative assessments are made with machine learning models, such as Random Forest, Naïve Bayes, and Support Vector Machine. The results indicate that, with a 50:50 aspect ratio, BERT, Random Forest, Naïve Bayes, and Support Vector Machine achieve comparable accuracies. However, when the aspect ratio shifts to 60:40, BERT outperforms other models. Notably, in scenarios with a larger amount of training data, Support Vector Machine demonstrates slightly superior performance in predicting sentiment from Twitter data.
+DO  - 10.1016/j.procs.2024.10.327
+SN  - 18770509
+DB  - Scopus
+AN  - 2-s2.0-85213053252
+ER  - 
+
+TY  - CONF
+TI  - Sentiment Analysis of Halodoc Application Reviews Based on Service Quality Aspects Using Bert
+AU  - Harumy H.F.
+PY  - 2024
+T2  - Lecture Notes in Networks and Systems
+DO  - 10.1007/978-3-031-67195-1_30
+SN  - 23673370
+DB  - Scopus
+AN  - 2-s2.0-85206981242
+ER  - 
+
+TY  - CONF
+TI  - Analyzing Influence of Epidemic Policy Adjustment on Public Concerns and Emotional Feedback Using the ABSA Approach
+AU  - Zhang W.
+PY  - 2024
+T2  - Lecture Notes in Business Information Processing
+DO  - 10.1007/978-3-031-60260-3_1
+SN  - 18651348
+DB  - Scopus
+AN  - 2-s2.0-85195367853
+ER  - 
+
+TY  - CONF
+TI  - Understanding Fine-Grained Sentiments of Super-Priority Destination Visitors using Multi-task Learning for Extraction of Aspect Terms and Polarity Classification on Reviews
+AU  - Kusumawardani R.P.
+PY  - 2024
+T2  - Procedia Computer Science
+AB  - One sector that plays an important role in the national economy is the Tourism sector. To maintain economic stability, the Indonesian Government has made various efforts to mitigate the impact of the Covid-19 pandemic on the tourism sector. The National Economic Recovery (PEN) is one of its programs, specifically focused on the recovery of tourism, particularly in the 5 super-priority destinations (Lake Toba, Borobudur, Mandalika, Labuan Bajo, Likupang). To ensure the effective recovery of these 5 super-priority destinations, in addition to information from stakeholders, the government can conduct studies based on the aspirations of the people. One task that can assist the government in summarizing user reviews is sentiment analysis. Previous studies have focused on comments from the local Indonesian population, which have not reached the majority of tourists who comment in English. Therefore, there is a need for Sentiment Analysis (SA) at the aspect level on TripAdvisor reviews of the Super Priority Destinations (SPDs) using the English language. The method used for sentiment analysis of these tourist reviews is the Local Context Focus - Aspect Term Extraction & Aspect Polarization Classification (LCF-ATEPC). This method employs multi-task learning, domain Bidirectional Encoder Representations from Transformers (BERT), and information about the aspect position within a sentence. Based on the research, the LCF-ATEPC model has proven to be capable of performing sentiment analysis of English aspects effectively. The best-performing LCF-ATEPC model was obtained using a dataset without outliers (95%) with APC-ACC, APC-F1, and ATE-F1 accuracies of 83.33%, 69.5%, and 66.83%, respectively.
+DO  - 10.1016/j.procs.2024.03.045
+SN  - 18770509
+DB  - Scopus
+AN  - 2-s2.0-85193200049
+ER  - 
+
+TY  - JOUR
+TI  - A Comparative Study of X Data About the NHS Using Sentiment Analysis
+AU  - Rehman S.U.
+PY  - 2025
+T2  - Big Data and Cognitive Computing
+AB  - This study investigates sentiment analysis of X data about the National Health Service (NHS) during a politically charged period, using lexicon-based, machine learning, and deep learning approaches, as well as topic modelling and aspect-based sentiment analysis (ABSA). This study is distinct in its comparative evaluation of sentiment analysis techniques on NHS-related tweets during a politically sensitive period, offering insights into public opinion shaped by political discourse. A dataset of 35,000 tweets collected and analysed using various techniques, including VADER, TextBlob, Naive Bayes, Support Vector Machines, Logistic Regression, Ensemble Learning, and BERT. Unlike previous studies that focus on structured feedback or general sentiment, this research uniquely explores unstructured public discourse during an election period, capturing real-time political sentiment towards NHS policies. The sentiment distribution from lexicon-based methods depicted that the presence of stop words could affect model performance. While all models achieved high accuracy on the validation dataset, challenges such as class imbalance and limited labelled data impacted performance, with signs of overfitting observed. Topic modelling identified nine topic clusters, with “waiting list,” “service,” and “immigration” carrying negative sentiments. At the same time, words like “thank,” “support,” “care,” and “team” had the most positive sentiments, reflecting public delight in these areas. ABSA identified positive sentiments towards aspects like “useful service”. This study contributes a comparative framework for evaluating sentiment analysis techniques in politically contextualised healthcare discourse, offering insights for policymakers and researchers. The study underscores the importance of data quality in sentiment analysis. Future research should consider incorporating multilingual datasets, extending data collection periods, optimising deep learning models, and employing hybrid approaches to enhance performance.
+DO  - 10.3390/bdcc9100244
+SN  - 25042289
+DB  - Scopus
+AN  - 2-s2.0-105020194302
+ER  - 
+
+TY  - JOUR
+TI  - Enhancing Aspect-Based Sentiment Analysis in Tourism Reviews Through Hybrid Data Augmentation
+AU  - Iswari N.M.S.
+PY  - 2025
+T2  - Journal of Applied Data Sciences
+AB  - The increasing reliance on online reviews in tourism has made User-Generated Content (UGC) an invaluable resource for understanding visitor perceptions. However, extracting meaningful insights from these reviews remains challenging due to their unstructured nature, aspect imbalance, and the prevalence of code-mixing between languages such as Indonesian and English—particularly in multicultural destinations like Bali. Aspect-Based Sentiment Analysis (ABSA) offers a promising solution by associating sentiment polarity with specific aspects of tourist experiences. Yet, its performance is often constrained by limited and imbalanced datasets, especially for underrepresented aspects such as sanitation and amenities. This study proposes a hybrid data augmentation framework that integrates three complementary strategies: generative augmentation using ChatGPT, semantic filtering via Sentence-BERT (SBERT), and domain refinement through Masked Language Modeling (MLM). The framework is designed to improve ABSA performance on multilingual tourism reviews by generating synthetic aspect-relevant data while preserving semantic integrity and contextual nuance. Using 398 reviews of Kuta Beach in Bali, we evaluate the effectiveness of the proposed approach across five tourism aspects: scenery, dusk, surf, amenities, and sanitation. Results show that the hybrid strategy reduces hallucination rates from 12% (using ChatGPT alone) to 3.8%, increases F1-scores for underrepresented aspects by up to 5.1%, and improves cross-lingual alignment (Cohen’s κ = 0.78). These improvements demonstrate the synergy between generative and semantic augmentation in addressing real-world ABSA challenges. The proposed method not only advances the state of multilingual ABSA but also offers practical implications for tourism analytics, allowing destination managers to better understand and respond to aspect-specific visitor feedback. The framework is extensible to other low-resource domains, were linguistic diversity and data scarcity present similar limitations.
+DO  - 10.47738/jads.v6i3.842
+SN  - 27236471
+DB  - Scopus
+AN  - 2-s2.0-105012415052
+ER  - 
+
+TY  - JOUR
+TI  - Domain-Specific Fine-Tuning of IndoBERT for Aspect-Based Sentiment Analysis in Indonesian Travel User-Generated Content
+AU  - Perwira R.I.
+PY  - 2025
+T2  - Journal of Information Systems Engineering and Business Intelligence
+AB  - Background: Aspect-based sentiment analysis (ABSA) is essential in extracting meaningful insights from user-generated content (UGC) in various domains. In tourism, UGC such as Google Reviews offers essential feedback, but the challenges associated with processing in Indonesian language, including the unique linguistic characteristics, pose difficulties for automatic sentiment, and aspect detection. Recent advancements in transformer-based models, such as BERT, have shown great potential in addressing these challenges by providing context-aware embeddings. Objective: This research aimed to fine-tune IndoBERT, a pre-trained Indonesian language model, to perform information extraction and key aspect detection from tourism-related UGC. The objective was to identify critical aspects of tourism reviews and classify their sentiments. Methods: A dataset of 20,000 Google Reviews, focusing on 20 tourism destinations in DI Yogyakarta and Jawa Tengah, was collected and preprocessed. Multiple fine-tuning experiments were conducted, using a layer-freezing method by adjusting only the top layers of IndoBERT, while freezing others to determine the optimal configuration. The model's performance was evaluated based on validation loss, precision, recall, and F1-score in aspect detection and overall sentiment classification accuracy. Results: The best-performing configuration involved freezing the last six layers and fine-tuning the top six layers of IndoBERT, yielding a validation loss of 0.324. The model achieved precision scores between 0.85 and 0.89 in aspect detection and an overall sentiment classification accuracy of 0.84. Error analysis revealed challenges in distinguishing neutral and negative sentiments and in handling reviews with multiple aspects or mixed sentiments. Conclusion: The fine-tuned IndoBERT model effectively extracted key tourism aspects and classified sentiments from Indonesian UGC. While the model performed well in detecting strong sentiments, improvements are needed to handle neutral and mixed sentiments better. Future work will explore sentiment intensity analysis and aspect segmentation methods to enhance the model's performance. Keywords: Aspect-Based Sentiment Analysis, Fine-tuning, IndoBERT, Sentiment Classification, Tourism Reviews, User-Generated Content
+DO  - 10.20473/jisebi.11.1.30-40
+SN  - 25986333
+DB  - Scopus
+AN  - 2-s2.0-105001868603
+ER  - 
+
+TY  - CONF
+TI  - Aspect-Based Sentiment Analysis of blu Application Reviews Using IndoBERT
+AU  - Pardamean R.K.
+PY  - 2025
+T2  - 2025 1st International Conference on Data Science and Geoinformatics Icdsg 2025
+AB  - The growth of digital banking in Indonesia produces extensive user feedback that provides valuable insights for enhancing service quality and improving overall customer experience. However, most sentiment analysis research focuses only on overall polarity, offering limited understanding of user opinions toward specific application features and performance aspects. This study applies Aspect-Based Sentiment Analysis (ABSA) to reviews of blu, a mobile banking application, using IndoBERT, a Bidirectional Encoder Representations from Transformers (BERT) based model pre-trained on large-scale Indonesian corpora. A total of 10,159 user reviews were collected, carefully inspected, and manually labeled for both aspect and sentiment categories, then processed for classification across three major aspects: Feature, App Interface, and User Experience. Two configurations of IndoBERT were evaluated, where in the non–fine-tuned model only the classification head was trained while transformer layers remained frozen, and in the fine-tuned model all parameters were updated during training. Experimental results show that the fine-tuned IndoBERT achieved up to 99% accuracy in aspect classification and F1-scores of 84%, 96%, and 94% for sentiment classification, indicating effective learning and strong generalization capability. These findings confirm the effectiveness, robustness, and adaptability of IndoBERT for ABSA in Indonesian-language mobile banking reviews, demonstrating its potential for deeper interpretation of user perceptions and for supporting data-driven improvements in digital financial applications.
+DO  - 10.1109/icdsg67714.2025.11381388
+DB  - Scopus
+AN  - 2-s2.0-105037995850
+ER  - 
+
+TY  - CONF
+TI  - ASTE-RL: A Reinforcement Learning-Based Aspect Sentiment Triplet Extraction in Bahasa Indonesia
+AU  - Jiwanggi M.A.
+PY  - 2025
+T2  - Proceedings of 2025 IEEE International Conference on Data and Software Engineering Icodse 2025
+AB  - Aspect Sentiment Triplet Extraction (ASTE) extends Aspect-Based Sentiment Analysis (ABSA) by identifying triplets consisting of aspect terms, opinion expressions, and sentiment polarities. The original ASTE-RL study demonstrated that incorporating Reinforcement Learning (RL) into a BERT-based model improved F1 performance by approximately 1 % on English datasets compared to using a BERT-only model. Motivated by this finding, our study investigates whether a similar improvement can be achieved in the context of Bahasa Indonesia. In addition, no prior work has explored RL-based ASTE for Bahasa Indonesia. We adapt the ASTE-RL framework by integrating IndoBERT embeddings within a hierarchical RL model that combines sentence-level sentiment classification with aspect-opinion extraction. Experiments on an Indonesian benchmark dataset show that the proposed model achieves an F1-score of 80.33 % on the development set and 72.63 % on the test set. Although the gap between development and test performance suggests potential overfitting, our findings provide the first empirical evidence of applying RL-based ASTE to Bahasa Indonesia.
+DO  - 10.1109/icodse68111.2025.11351796
+DB  - Scopus
+AN  - 2-s2.0-105033619275
+ER  - 
+
+TY  - JOUR
+TI  - OptiASAR: Optimized Aspect-Based Sentiment Analysis of Reviews With BiLSTM-GRU and NER-BERT in Healthcare Decision-Making
+AU  - Singh D.
+PY  - 2025
+T2  - IEEE Access
+AB  - In the healthcare sector, understanding patient feedback through Aspect-Based Sentiment Analysis (ABSA) is vital, as it provides detailed insights into various elements like doctor-patient interactions, treatment efficacy, and hospital amenities. Traditional sentiment analysis methods may not capture the diverse aspects and often miss these subtleties. This paper proposes an OptiASAR (Optimized Aspect-based Sentiment Analysis of Reviews) model integrating a Bidirectional Long Short-Term Memory-Gated Recurrent Unit (BiLSTM-GRU) for enhanced sequence modeling, improving the capture of long-term dependencies in healthcare reviews. By using the Named Entity Recognition and Bidirectional Encoder Representations from Transformers (NER-BERT) embeddings, the model enhances the representation and contextual comprehension of aspect terms. Furthermore, a multi-headed self-attention mechanism is employed to focus on different parts of the input, thereby capturing complex relationships and dependencies more effectively. The study highlights significant improvements in sentiment analysis performance, particularly within the healthcare domain. The proposed OptiASAR model achieved promising performance in terms of accuracy compared with contemporary models, offering healthcare professionals and stakeholders a robust tool to understand sentiments related to various healthcare service aspects, thus, aiding informed decision-making and quality enhancement initiatives.
+DO  - 10.1109/access.2025.3549303
+SN  - 21693536
+DB  - Scopus
+AN  - 2-s2.0-105001207858
+ER  - 
+
+TY  - JOUR
+TI  - Optimizing Aspect-Based Sentiment Analysis Using BERT for Comprehensive Analysis of Indonesian Student Feedback
+AU  - Jazuli A.
+PY  - 2025
+T2  - Applied Sciences Switzerland
+AB  - Evaluating the learning process requires a platform for students to express feedback and suggestions openly through online reviews. Sentiment analysis is often used to analyze review texts but typically captures only overall sentiment without identifying specific aspects. This study develops an aspect-based sentiment analysis (ABSA) model using IndoBERT, a pre-trained model tailored for the Indonesian language. The research uses 10,000 student reviews from Indonesian universities, processed through data labeling, text preprocessing, and splitting, followed by model training and performance evaluation. The model demonstrated superior performance with an aspect extraction accuracy of 0.973, an F1-score of 0.952, a sentiment classification accuracy of 0.979, and an F1-score of 0.974. Experimental results indicate that the proposed ABSA model surpasses previous state-of-the-art models in analyzing sentiment related to specific aspects of educational evaluation. By leveraging IndoBERT, the model effectively handles linguistic complexities and provides detailed insights into student experiences. These findings highlight the potential of the ABSA model in enhancing learning evaluations by offering precise, aspect-focused feedback, contributing to strategies for improving the quality of higher education.
+DO  - 10.3390/app15010172
+SN  - 20763417
+DB  - Scopus
+AN  - 2-s2.0-85214537906
+ER  - 
+
+TY  - CONF
+TI  - A Hybrid Lexicon-LLM Framework for Aspect- Based Sentiment Analysis in Indonesian Text
+AU  - Yanuarti R.
+PY  - 2025
+T2  - Beyond Technology Summit on Informatics International Conference Bts I2c 2025
+AB  - Aspect-Based Sentiment Analysis has become an essential tool for understanding fine-grained opinions expressed in textual data. While extensive research has been conducted in English and other high-resource languages, Indonesian remains relatively underexplored, especially in domain-specific contexts such as public service evaluation. This study proposes a hybrid framework that combines lexicon-based sentiment scoring with a transformer-based Large Language Model, specifically IndoBERT, in Indonesian text. The dataset consists of questionnaire responses collected from citizens regarding the services of Dinas Perhubungan Jember, Indonesia. Each entry contains an aspect (e.g., pelayanan, waktu, proses, fasilitas) and a sentiment label (negative, neutral, positive). Results show that the proposed hybrid approach consistently outperforms lexicon-only and IndoBERT-only baselines. The Lexicon-based model shows the lowest overall performance, achieving an accuracy of 62%, precision of 60%, recall of 59%, and an F1-score of 58%, while, the IndoBERT-based model achieved better results, with an accuracy of 78%, precision of 77%, recall of 76%, and an F1-score of 76%, and proposed Hybrid Framework outperforms both, achieving an accuracy of 82%, precision of 81%, recall of 80%, and the highest F1-score of 81.1%. These findings highlight the effectiveness of integrating linguistic knowledge with deep learning models for sentiment analysis in low-resource languages.
+DO  - 10.1109/bts-i2c67944.2025.11399479
+DB  - Scopus
+AN  - 2-s2.0-105035990917
+ER  - 
+
+TY  - CONF
+TI  - Aspect-Based Sentiment Analysis of Indonesian YouTube Comments on Electric and Hybrid Vehicles Using IndoBERT and IndoRoBERTa
+AU  - Canavara G.A.
+PY  - 2025
+T2  - 2025 1st International Conference on Data Science and Geoinformatics Icdsg 2025
+AB  - The global shift toward sustainable mobility has increased the adoption of Electric Vehicles (EVs) and Hybrid Vehicles (HVs) as alternatives to conventional fuel-based cars. In Indonesia, the government promotes this transition through tax incentives, purchase subsidies, and the expansion of charging infrastructure. Yet, public adoption remains limited due to concerns about cost, battery durability, and charging accessibility. This study applies Aspect-Based Sentiment Analysis (ABSA) using IndoBERT and IndoRoBERTa to analyze 37,407 Indonesian YouTube comments discussing EVs and HVs. After preprocessing and annotation, comments were categorized into predefined aspects—Performance and Driving, Cost and Economic Value, Features and Design, Battery and Charging System for EVs, and Hybrid System Component for HVs-and assigned a sentiment polarity label. Both models were fine-tuned and assessed using macro-averaged Precision, Recall, and F1-Score. IndoRoBERTa achieved the best performance, obtaining an F1-Score of 0.3319 on the HV dataset, indicating a stronger ability to interpret informal Indonesian expressions. Overall, comments about HVs reflected a higher proportion of positive sentiment (73.28%) than EVs (66.69%). Toyota and Honda were the most frequently mentioned hybrid brands, while Wuling and Hyundai dominated EV discussions. These results suggest that Indonesian users perceive hybrid vehicles as more practical and economically accessible. This study advances Indonesian-language ABSA research and provides insights to support policymakers and the automotive sector in strengthening sustainable mobility strategies.
+DO  - 10.1109/icdsg67714.2025.11381348
+DB  - Scopus
+AN  - 2-s2.0-105038051258
+ER  - 
+
+TY  - CONF
+TI  - A Comparative Study of Transformer-Based Models for Aspect-Based Sentiment Analysis on Indonesian Hotel Reviews
+AU  - Charisma R.A.
+PY  - 2025
+T2  - Proceedings 2025 8th International Seminar on Research of Information Technology and Intelligent Systems Isriti 2025
+AB  - Analyzing unstructured customer feedback, such as Indonesian hotel reviews, presents significant challenges, particularly with class imbalance and the limitations of general sentiment analysis, which often fails to capture opinions on specific service aspects. This study aims to conduct a comparative performance analysis of several Transformer-based models, such as IndoBERTweet, BERT, and DeBERTa, for Aspect-Based Sentiment Analysis (ABSA) on this type of data. In contrast to other studies, this one provides a more accurate evaluation, particularly for minority classes, by methodically testing these models on a homogeneous dataset and including the Synthetic Minority Oversampling Technique (SMOTE) to rectify class imbalance. Micro F1-score, precision, and recall were used to assess the models' performance after they were trained on a pre-processed and balanced dataset of hotel reviews from Indonesia. Due in great part to its pre-training on informal social media language that closely resembles the review content, IndoBERTweet demonstrated outstanding performance with a micro F1-score of 96.36%. In conclusion, IndoBERTweet and the SMOTE balancing approach work well together to provide a reliable and accurate ABSA system for hotel reviews in Indonesia.
+DO  - 10.1109/isriti68345.2025.11393430
+DB  - Scopus
+AN  - 2-s2.0-105035748798
+ER  - 
+
+TY  - CONF
+TI  - Mitigating Technostress in Indonesian Maternity Application: An Evaluation Using the PyABSA Framework for Aspect-Based Sentiment Analysis
+AU  - Radya D.
+PY  - 2025
+T2  - 2025 International Conference on Data Science and Its Applications Icodsa 2025
+AB  - Access to maternal healthcare in Indonesia faces challenges due to the country's vast and varied geography. Telemedicine offers a promising solution, particularly for underserved regions but its implementation is not yet optimized, which may lead to technostress. Technostress, in this context, refers to the strain experienced by users due to inability to adapt to digital healthcare platforms. This is the first PyABSA study on maternity health applications in Indonesia, applying Aspect-Based Sentiment Analysis to analyze over 30,000 user reviews of Indonesian maternity telemedicine apps. The goal is to extract insights from user feedback and identify specific pain points for future development. The research combines preprocessing techniques tailored for the Indonesian language, benchmarks PyABSA models that utilize the FAST_LCF_BERT with DeBERTav3 embeddings, and applies topic modeling to aspects with high share of negative reviews. The proposed model achieved a F1-score of 87.21% for Aspect Term Extraction (ATE), and a test accuracy of 94.29% and an F1-score of 80.39% for Aspect Polarity Classification (APC). The findings reveal a critical need for enhancement in the aspects of "Marketing & Notification," "Performance," and "Engagement.". This study contributes to the growing research on the user-centered evaluation of telehealth services, particularly in local-language and domain-specific contexts, providing data-driven recommendations to improve digital healthcare access and user satisfaction in Indonesia.
+DO  - 10.1109/icodsa67155.2025.11157354
+DB  - Scopus
+AN  - 2-s2.0-105018070028
+ER  - 
+
+TY  - CONF
+TI  - A Systematic Literature Review on the Application of BERT-Based Topic Modeling and Aspect-Based Sentiment Analysis in Tourism Review Texts
+AU  - Olga O.O.
+PY  - 2025
+T2  - 2025 1st International Conference on Data Science and Geoinformatics Icdsg 2025
+AB  - Tourism constitutes a strategic sector with substantial contributions to economic development, cultural sustainability, and the formation of public perception, while the proliferation of digital technologies and the ubiquity of online reviews have transformed the ways in which tourist experiences are expressed and assessed. Online review data increasingly function as critical sources for monitoring tourist satisfaction, identifying emerging issues, and tracing dynamic trends in tourism demand. In response, recent scholarly work has increasingly employed Natural Language Processing (NLP) methodologies, with particular emphasis on BERT-based architectures and BERTopic for topic modeling and aspect-based sentiment analysis (ABSA). A systematic review of seventeen indexed international journal articles published between 2021 and 2025 indicates a pronounced research trend toward the utilization of contextual embeddings and dynamic topic modeling techniques to extract nuanced insights from large-scale review corpora. Despite these methodological advances, however, relatively few studies explicitly interrogate the comparative dimensions of cultural and modern tourism preferences, especially in the Indonesian context, where heritage-based attractions and contemporary tourism offerings intersect as critical elements of the industry. This review underscores the existence of this research gap and advances the proposition that future studies may benefit from integrating IndoBERT and BERTopic to model locally grounded tourist preferences, thereby supporting data-driven strategies for sustainable tourism development.
+DO  - 10.1109/icdsg67714.2025.11381306
+DB  - Scopus
+AN  - 2-s2.0-105037990777
+ER  - 
+
+TY  - CONF
+TI  - Aspect-Based Sentiment Analysis of Beauty Product Reviews in Indonesian
+AU  - Solechah N.
+PY  - 2025
+T2  - 2025 1st International Conference on Emerging Trends in Information Systems and Informatics Icetisi 2025
+AB  - The increasing public interest in personal care and beauty products has led to the growth of users in the beauty industry every year. All skincare products from various brands comply with the quality regulations set by the Indonesian Food and Drug Supervisory Agency, ensuring consumer safety regarding skincare ingredients. Beauty product reviews play a vital role in helping consumers determine the suitability and quality of these products. Platforms such as Female Daily Network provide valuable review information, which is considered important by consumers in choosing beauty products, as not all products meet their needs. To assist in this process, Aspect-Based Sentiment Analysis (ABSA) is one of the approaches in natural language processing that aims to identify specific aspects in a text and determine its sentiment. This study uses a combination of Convolutional Neural Networks (CNN) and Long Short-Term Memory (LSTM) methods, and integrates embedding techniques with IndoBERT. The experimental results show that CNN-LSTM with Global Max Pooling trainable embedding layer produces the best performance, with an average F1-Score of 85.99%. This combination is proven to be effective in capturing spatial features through CNN and understanding temporal relationships between words through LSTM. Meanwhile, the use of IndoBERT as an embedding does not always provide improved performance, because its complexity can add noise to the data representation, especially if not fine-tuned in depth. Furthermore, this study also evaluates the effect of various hyperparameter configurations, which shows that the combination of kernel size 3, filter size 64, LSTM units 100, dropout 0.5, and learning rate 0.001 produces the most optimal performance. Thus, the CNN-LSTM approach trainable embedding layer is the best choice for ABSA in analyzing beauty product reviews in Indonesian.
+DO  - 10.1109/icetisi67983.2025.11405934
+DB  - Scopus
+AN  - 2-s2.0-105036556303
+ER  - 
+
+TY  - CONF
+TI  - Performance Comparison Analysis of Aspect-Based Sentiment Analysis (ABSA) in Deep Learning and Machine Learning on Indonesia's Tourism Destinations on Google Maps
+AU  - Dharmawan A.
+PY  - 2025
+T2  - Proceedings 2025 International Seminar on Application for Technology of Information and Communication Advancing Electrical Engineering and Informatics Through Quantum Computing and Intelligence Technologies Isemantic 2025
+AB  - The fine-grained sentiment classification method known as Aspect-Based Sentiment Analysis (ABSA) determines the sentiment polarity toward particular aspects of a text. However, the interaction between classification models and text feature representation techniques is a major factor in ABSA's efficacy. In this work, four classification models—Support Vector Machine (SVM), Recurrent Neural Network (RNN), Long Short-Term Memory (LSTM), and a fine-tuned BERT model—are combined with three popular text representation techniques: TF-IDF, Word2Vec, and BERT embeddings. We perform a systematic comparison using stratified cross-validation and common evaluation metrics, such as accuracy, precision, recall, and F1-score, using an Indonesian tourism review dataset that has been labeled by aspects (attraction, amenities, and accessibility). According to the experimental results, the combination of BERT embeddings and a refined BERT classifier outperformed conventional methods by achieving the highest accuracy of 98%. On the other hand, traditional approaches that combined traditional models like SVM or RNN with TF-IDF or Word2Vec demonstrated poorer and less reliable results. These results emphasize how crucial contextualized embeddings and model–feature compatibility are to getting the best ABSA results.
+DO  - 10.1109/isemantic67418.2025.11292266
+DB  - Scopus
+AN  - 2-s2.0-105031573825
+ER  - 
+
+TY  - CONF
+TI  - Aspect-Based Sentiment Analysis in Indonesian Hotel Reviews: Machine Learning versus Large Language Models
+AU  - Wuisang M.C.
+PY  - 2025
+T2  - Proceedings 2025 International Seminar on Application for Technology of Information and Communication Advancing Electrical Engineering and Informatics Through Quantum Computing and Intelligence Technologies Isemantic 2025
+AB  - Hotel reviews are a valuable resource for hospitality businesses to understand service quality and customer satisfaction at a more detailed level. In this research, we explored how Aspect-Based Sentiment Analysis (ABSA) can be applied to Indonesian hotel reviews by comparing traditional machine learning methods like SVM and IndoBERT with a more recent approach using GPT-based Large Language Models (LLMs) and prompt engineering. While the traditional approach requires extensive preprocessing and supervised training, the LLM-based method streamlines the workflow by directly analyzing review texts using zero-shot and few-shot learning techniques. The experimental results demonstrate that the GPT-4o with the Few-Shot configuration achieves an accuracy of 96.12%, outperforming both conventional models, yet its performance could be further increased with additional prompt refinement to better address label ambiguity among closely related aspects. These findings highlight the potential of LLMs to improve the speed, scalability, and adaptability of sentiment analysis in complex multilingual contexts, particularly in low-resource environments, while also serving as a practical proof of concept for rapid deployment without extensive training or technical expertise, but this comes with trade-offs in dependency on LLM providers, data privacy, and ongoing cost.
+DO  - 10.1109/isemantic67418.2025.11292470
+DB  - Scopus
+AN  - 2-s2.0-105031580519
+ER  - 
+
+TY  - JOUR
+TI  - A Hybrid RoBERTa—Rule-based Aspect-based Sentiment Analysis Model for Hospital Patient Reviews: Development, Validation and Case Application in India
+AU  - Prabhune A.G.
+PY  - 2025
+T2  - Journal of Health Research
+AB  - Background: Patient Online Reviews (PORs) provide real-time, unsolicited feedback that complements traditional satisfaction surveys. However, existing sentiment analysis tools often handle only monolingual data, broad sentiment categories, or lack review authenticity checks. This study develops a hybrid Aspect-Based Sentiment Analysis (ABSA) model combining RoBERTa with a rule-based aspect detection layer to extract fine-grained sentiment insights from Indian hospital reviews. Methods: We curated and manually annotated 4,862 Google Maps reviews from 25 Indian hospitals across six aspects—Doctor Behavior, Staff Behavior, Cleanliness, Facility Experience, Cost, and Waiting Time. Though the scheme included positive/negative/neutral labels, the final model used binary polarity (positive vs. negative) for reliability given sparse neutral data. The hybrid pipeline integrated RoBERTa fine-tuning with a keyword dictionary to enhance recall on low-frequency or implicit mentions. Review authenticity was verified using Type-Token Ratio, Jaccard similarity, and bigram overlap. External validation used 670 independent reviews. Results: The model achieved an average F1 score of 0.923 and 92.67% accuracy. Sensitivity and specificity averaged 0.905, with PPV 94.27% and NPV 87.82%. Comparative testing showed superior performance over lexicon-based and monolingual transformer models. A case study revealed strong satisfaction with clinical care but concerns over waiting time. Conclusions: The hybrid ABSA framework converts unstructured patient feedback into structured, actionable insights for hospital dashboards, audits, and digital health systems, supporting quality improvement in resource-limited, multilingual settings. Keywords: Sentiment analysis, Healthcare, Patient experience, Hybrid model, India
+DO  - 10.56808/2586-940x.1170
+SN  - 08574421
+DB  - Scopus
+AN  - 2-s2.0-105029448362
+ER  - 
+
+TY  - CONF
+TI  - Instruction-Tuned Large Language Models for Aspect-Based Sentiment Analysis: A Case Study on Turkish Banking Data
+AU  - Uysal D.
+PY  - 2025
+T2  - International Conference on Computer Science and Engineering Ubmk
+AB  - Aspect-Based Sentiment Analysis (ABSA) plays a pivotal role in extracting fine-grained opinions on specific aspects within text, with applications spanning customer feedback, finance, and healthcare. This study focuses on enhancing ABSA for the financial domain in Turkish through the creation of a specialized dataset and the fine-tuning of instruction-driven large language models. We introduce Fin-ABSA, a dataset addressing unique challenges such as incomplete sentences and annotation inconsistencies within the financial sector. Comprehensive refinements and dataset expansion yielded significant performance improvements, with accuracy on Fin-ABSA rising from 27% to 51%. Notably, instruction-tuned models, particularly Sambalingo, demonstrated superior performance, highlighting the importance of high-quality, domain-specific data in achieving robust outcomes.
+DO  - 10.1109/ubmk67458.2025.11207055
+SN  - 25211641
+DB  - Scopus
+AN  - 2-s2.0-105030828990
+ER  - 
+
+TY  - CONF
+TI  - Integration of Knowledge Graph and BERT for Sentiment Analysis of Indonesian Product Reviews
+AU  - Fredyan R.
+PY  - 2025
+T2  - Proceedings of 2025 International Conference on Information Management and Technology Icimtech 2025
+AB  - Recent developments in sentiment analysis underline the necessity for models that mix deep learning with domain-specific expertise, especially for languages with few resources like Indonesian. By suggesting a hybrid architecture combining BERT with structured sentiment knowledge graphs, this work tackles the problem of aspect-based sentiment analysis (ABSA) in e-commerce reviews. The model uniquely addresses two important drawbacks: (1) the difficulty of pure data-driven techniques to use current sentiment lexicons and (2) the semantic distortion brought on by naive knowledge injection strategies. We propose three technical contributions: (1) a dynamic knowledge selection mechanism that retrieves relevant sentiment triples from the structured knowledge graph (SKG); (2) a sentence encoder with soft-position embeddings that retains sentence semantics; and (3) a masked self-attention mechanism to prevent information leakage from irrelevant nodes. With specific increases in recognizing implicit characteristics (+23% F1-score), the suggested design reaches 94.3% accuracy instead of 88.7% for traditional IndoBERT. Unlike conventional approaches, the model preserves interpretability using explicit aspect-sentiment mappings apparent in the attention weights. This work offers a useful model for improving ABSA systems in resource-constrained settings without calling for more labeled data.
+DO  - 10.1109/icimtech67074.2025.11265009
+DB  - Scopus
+AN  - 2-s2.0-105031393522
+ER  - 
+
+TY  - CONF
+TI  - Assessing m-Government Service Quality: A Transformer-Based Sentiment and Topic Modeling Analysis of Indonesia's Police Super App
+AU  - Prasetyo I.D.A.
+PY  - 2025
+T2  - 2025 13th International Conference on Cyber and IT Service Management Citsm 2025
+AB  - The successful implementation of mobile government applications is highly dependent on user satisfaction, making rigorous service quality assessment a critical requirement for public service bodies. This study looks at Indonesia's national police super app, Polri Presisi, by using both aspect-based sentiment analysis (ABSA) and unsupervised topic modeling to look at$\mathbf{1 5, 4 3 6}$user reviews. The four service quality dimensions of interactivity, authenticity, connectivity, and understandability were the basis for the ABSA part. We compared fine-tuned IndoBERT, MBERT, and GPT-2 models for this classification task, with IndoBERT emerging as the top performer with a macro$\mathbf{F 1}$-score of 0.73. The results show that negative sentiment is predominantly concentrated in the Interactivity and Authenticity dimensions. These quantitative findings are explained by specific problems identified through topic modeling, including failures in core application workflows, unresolved payment statuses, and a critical discrepancy between online and offline procedures. This study translates unstructured user feedback into actionable insights, providing the Indonesian National Police with a data-driven roadmap for redesigning high-friction user journeys and rebuilding public trust in their digital services.
+DO  - 10.1109/citsm67730.2025.11291473
+DB  - Scopus
+AN  - 2-s2.0-105031785900
+ER  - 
+
+TY  - CONF
+TI  - Unveiling Sentiment Nuances: Comparative Study on Aspect Based Sentiment Analysis Approaches
+AU  - Goyal N.
+PY  - 2025
+T2  - Proceedings of the 2025 International Conference on Artificial Intelligence and Emerging Technology Global AI Summit 2025
+AB  - Aspect based sentiments analysis address the limitation of coarse grained sentiments analysis by providing opinion for specific aspect of entities. A comprehensive review is presented in this paper to review NLP technique to for text processing, classification model for aspect term identification, sentiment polarity detection, and opinion expression classification. Technological advances in neural network based model, specifically transformer-based model have significantly enhanced contextual understanding in ABSA tasks. The paper also shed the light on challenges such as domain adaptation, multilingual limitations, cultural sentiment variation, data sparsity, and computational in-efficiencies. A comparative analysis of ABSA applications across domains including politics ,tourism, healthcare and education is provided. The study concludes with a future roadmap emphasizing scalable models, cultural adaptability, and explainable AI techniques, offering valuable insights for researchers and practitioners.
+DO  - 10.1109/aisummit66170.2025.11410711
+DB  - Scopus
+AN  - 2-s2.0-105035356769
+ER  - 
+
+TY  - CONF
+TI  - Analysis of Tourist Perceptions of Islamic Religious Tourism in Java Island Based on TOURQUAL Dimensions Using IndoBERT and ABSA Model
+AU  - Nalury B.
+PY  - 2025
+T2  - IEEE International Conference on Communication Networks and Satellite Comnetsat
+AB  - Islamic religious tourism holds significant potential as a driver of national economic growth, particularly on Java Island. However, the evaluation of religious tourism quality based on online reviews is still rarely conducted using a structured analytical approach. Although sentiment analysis has been widely applied in various sectors, the integration of Indonesian language models with the Tourism Quality (TOURQUAL) framework remains underexplored in this context. This study proposes a hybrid analytical model integrating Aspect-Based Sentiment Analysis (ABSA) with IndoBERT and classifying results using the six Tourism Quality (TOURQUAL) dimensions: Accessibility, Environment, Technical Quality, Human Element, Experience, and Safety. The approach is applied to online reviews of five major mosques on Java Island: Istiqlal Mosque, Al-Jabbar Mosque, At-Ta’awun Mosque, Namira Lamongan Mosque, and Surakarta Palace Grand Mosque. The findings reveal several negative evaluations that significantly influence tourist perceptions across multiple service dimensions, providing a structured basis for improving religious tourism service quality and supporting Indonesia’s efforts to achieve SDG 12.
+DO  - 10.1109/comnetsat68601.2025.11324798
+SN  - 26898004
+DB  - Scopus
+AN  - 2-s2.0-105034185078
+ER  - 
+
+TY  - JOUR
+TI  - Revealing Patient Dissatisfaction With Health Care Resource Allocation in Multiple Dimensions Using Large Language Models and the International Classification of Diseases 11th Revision: Aspect-Based Sentiment Analysis
+AU  - Li J.
+PY  - 2025
+T2  - Journal of Medical Internet Research
+AB  - BACKGROUND: Accurately measuring the health care needs of patients with different diseases remains a public health challenge for health care management worldwide. There is a need for new computational methods to be able to assess the health care resources required by patients with different diseases to avoid wasting resources. OBJECTIVE: This study aimed to assessing dissatisfaction with allocation of health care resources from the perspective of patients with different diseases that can help optimize resource allocation and better achieve several of the Sustainable Development Goals (SDGs), such as SDG 3 ("Good Health and Well-being"). Our goal was to show the effectiveness and practicality of large language models (LLMs) in assessing the distribution of health care resources. METHODS: We used aspect-based sentiment analysis (ABSA), which can divide textual data into several aspects for sentiment analysis. In this study, we used Chat Generative Pretrained Transformer (ChatGPT) to perform ABSA of patient reviews based on 3 aspects (patient experience, physician skills and efficiency, and infrastructure and administration)00 in which we embedded chain-of-thought (CoT) prompting and compared the performance of Chinese and English LLMs on a Chinese dataset. Additionally, we used the International Classification of Diseases 11th Revision (ICD-11) application programming interface (API) to classify the sentiment analysis results into different disease categories. RESULTS: We evaluated the performance of the models by comparing predicted sentiments (either positive or negative) with the labels judged by human evaluators in terms of the aforementioned 3 aspects. The results showed that ChatGPT 3.5 is superior in a combination of stability, expense, and runtime considerations compared to ChatGPT-4o and Qwen-7b. The weighted total precision of our method based on the ABSA of patient reviews was 0.907, while the average accuracy of all 3 sampling methods was 0.893. Both values suggested that the model was able to achieve our objective. Using our approach, we identified that dissatisfaction is highest for sex-related diseases and lowest for circulatory diseases and that the need for better infrastructure and administration is much higher for blood-related diseases than for other diseases in China. CONCLUSIONS: The results prove that our method with LLMs can use patient reviews and the ICD-11 classification to assess the health care needs of patients with different diseases, which can assist with resource allocation rationally.
+DO  - 10.2196/66344
+SN  - 14388871
+DB  - Scopus
+AN  - 2-s2.0-105000422476
+ER  - 
+
+TY  - JOUR
+TI  - Enhancing Aspect-Based Sentiment Analysis in Student Reviews Using Bidirectional Autoencoder and Index Generator Algorithm
+AU  - Jazuli A.
+PY  - 2025
+T2  - TEM Journal
+AB  - In the current digital era, student reviews of universities in Indonesia posted on social media often present significant challenges due to their non-standard sentence structures. These informal or fragmented constructions complicate the identification of aspects and sentiment analysis, resulting in reduced accuracy. To address these issues, an enhanced Aspect-Based Sentiment Analysis (ABSA) model that combines a Bi-directional Autoencoder, an index generator algorithm, and Indo-BERT, a language model fine-tuned specifically for Indonesian. The Bi-directional Autoencoder is crucial in improving the model's understanding of complex and non-standard sentence patterns, allowing it to capture the nuanced meanings in student reviews more effectively. The Index generator algorithm enhances the model by efficiently organizing and retrieving relevant data, streamlining the aspect and sentiment extraction process. Indo-BERT further strengthens the model's capability by accurately classifying reviews through better contextual understanding and sentiment polarity detection. The experimental results demonstrate that this hybrid model significantly improves accuracy and processing speed, outperforming traditional approaches. The model is particularly effective in extracting aspects, opinions, and sentiment polarities, providing deeper insights into student perspectives on universities in Indonesia. Despite some limitations, such as sensitivity to ambiguous or brief reviews, this model represents a substantial advancement in sentiment analysis techniques for the educational sector. Its application offers valuable potential for improving educational management and decision-making processes based on student feedback.
+DO  - 10.18421/tem144-48
+SN  - 22178309
+DB  - Scopus
+AN  - 2-s2.0-105041501348
+ER  - 
+
+TY  - CONF
+TI  - Aspect-Based Sentiment Analysis (ABSA): A Review of Techniques and Applications
+AU  - Hussain A.
+PY  - 2025
+T2  - Proceedings of 1st IEEE Uttar Pradesh Section Women in Engineering International Conference on Electrical Electronics and Computer Engineering Upwiecon 2025
+AB  - Aspect-Based Sentiment Analysis (ABSA) is a specialized subfield of sentiment analysis that identifies opinions toward specific aspects or attributes within text. Unlike traditional sentiment analysis, which provides only overall polarity, ABSA offers fine-grained insights by linking sentiments to distinct elements such as “battery life“ or “service quality.“ This review synthesizes advances in ABSA from rule-based and machine learning models to deep learning and transformer-based architectures. Benchmark datasets such as SemEval, Amazon reviews, and Twitter corpora are analyzed alongside applications in e-cornmerce, healthcare, education, and social media monitoring. Results from recent studies highlight the superiority of transformer-based models, which achieve state-of-the-art performance across multiple benchmarks. Key challenges include implicit aspect recognition, sarcasm detection, domain adaptation, and the scarcity of multilingual datasets. The paper concludes with recommendations for future research on explain ability, cross-domain adaptability, and few-shot or zero-shot learning, providing both academics and practitioners with a comprehensive foundation for advancing ABSA.
+DO  - 10.1109/upwiecon67212.2025.11390535
+DB  - Scopus
+AN  - 2-s2.0-105036475255
+ER  - 
+
+TY  - CONF
+TI  - Multi Aspect Sentiment Analysis of User Reviews on the Gojek Application on the Google Play Store using the BERT-BiLSTM Method
+AU  - Mahardian F.N.
+PY  - 2025
+T2  - 2025 International Conference on Computing and Applied Informatics Iccai 2025
+AB  - User review analysis is essential in understanding customer perceptions of the services and features provided on online transportation applications. In this study, aspect-based sentiment analysis is applied to user reviews of the Gojek application on the Google Play Store, using a combined method of Bidirectional Encoder Representations from Transformers (BERT) and Bidirectional Long Short-Term Memory (BiLSTM). These methods were chosen for their ability to deeply understand word context through natural language representations and effectively capture sequence patterns in text data. A multi-aspect approach was used to evaluate three main aspects: app performance (app performance and stability), services (transportation services and others), and pricing (promotions or discounts). The data used in this study consists of reviews written by users in Indonesian on the Google Play Store. This study is expected to produce a model capable of classifying sentiment based on these aspects into Positive, Negative, or Neutral categories with high accuracy. The data used consists of 10,000 reviews and 3 aspects (Performance, Services, and Price). Based on the test results obtained, the BERT-BiLSTM method achieved an accuracy of up to 0.98. The findings indicate that the BERT-BiLSTM outperformed other comparable models.
+DO  - 10.1109/iccai65301.2025.11279581
+DB  - Scopus
+AN  - 2-s2.0-105033564951
+ER  - 
+
+TY  - CONF
+TI  - Understanding Evolving Sentiment Dynamics in Indonesian Disaster-Related Tweets using IndoBERT and Temporal Analysis
+AU  - Marcello N.V.
+PY  - 2025
+T2  - 2025 12th International Conference on Advanced Informatics Concept Theory and Application Icaicta 2025
+AB  - Social media platforms generate massive amounts of unstructured data which provide valuable insights into public sentiments in crisis situations. While previous research has demonstrated its value for either sentiment analysis or topic detection, there are still ways to utilize this data by combining these approaches. This study aims to build upon this by integrating aspect-sentiment analysis to capture more detailed and nuanced views often overlooked in disaster contexts. A dataset of 4,506 tweets collected from July 2023 to March 2025 were analyzed with a fine-tuned indobenchmark/indobert-base-p1 model and was able to categorize tweets into different topics and sentiments, uncovering sentiment patterns such as negative sentiments towards response efforts indicating public dissatisfaction or issues with aid. The aspect classifier achieved a weighted F1-score of 0.73, while the sentiment model reached 0.81 F1-score. This comprehensive approach provides deep insights into the public perception of various topics which can enable authorities to better understand public needs and concerns.
+DO  - 10.1109/icaicta67604.2025.11335108
+DB  - Scopus
+AN  - 2-s2.0-105033058805
+ER  - 
+
+TY  - CONF
+TI  - ESG-IDX: A Framework to Utilize ESG-Related News Sentiment for Indonesia Stock Price Prediction
+AU  - Prathama U.A.
+PY  - 2025
+T2  - 2025 12th International Conference on Advanced Informatics Concept Theory and Application Icaicta 2025
+AB  - Environmental, Social, and Governance (ESG) has become popular for investment analysis. ESG shows companies’ decision-making regarding sustainability matters reflect on the stock performance. However, there is still limited research that integrates ESG-related news for stock price prediction. In this study, we propose a framework of ESG aspect-based sentiment analysis on Indonesian news to predict stock prices. Models based on Bidirectional Encoder Representations from Transformers (BERT) are used to classify ESG aspects from the news. Generative Large Language Models (LLMs) are used to classify sentiment from the news based on each ESG aspect. Bi-LSTM is used to predict stock prices using historical stock price data and ESG-related news sentiment. Our framework achieves better results than time series model without using ESG news sentiment with up to 31.11% decrease on RMSE. Our study shows that integration of ESG-related news can improve the performance of stock price prediction.
+DO  - 10.1109/icaicta67604.2025.11335140
+DB  - Scopus
+AN  - 2-s2.0-105033049338
+ER  - 
+
+TY  - CONF
+TI  - Detecting Ethnic Conflict in Social Media with Transformers and Augmented Data
+AU  - Surkov A.
+PY  - 2025
+T2  - Procedia Computer Science
+AB  - Chest X-ray pathology prediction play a very important role in early disease detection, enabling timely intervention and improving patient outcomes. Detection of ethnic conflict mentioning, discussion, or verbal participation therein in user-generated content is a socially important task, as such content has been proven related to ethnic clashes on the ground. Yet this task has not been studied. One of the reasons is the lack of relevant datasets which calls for the usage of data augmentation techniques, still uncommon for NLP. We propose a solution for Russian language by fine-tuning a pretrained transformer encoder enhanced with several standard and novel data augmentation approaches. The highest quality of F1-macro = 0.8 is obtained with fine-tuned ROBERTA model combined with our novel augmentation technique which generates new training data by randomly swapping ethnonyms. This eliminates classification algorithms’ over-reliance on rare ethnonyms and prevents overfitting. Although the contribution of augmentation is modest, when exposed to a relevant adversarial attack, our model turns out to be the most sustainable with its quality advantage over the baseline reaching 0.05 on the target class. This advantage is achieved by training the model on the texts with randomly replaced ethnonyms which eliminates the model’s over-reliance on ethnonyms occurring exclusively or mostly in a single class in the training set. Thus our approach is expected to be useful for elimination of similar effects in the tasks such as aspect-based sentiment analysis with large numbers of aspects. We also conduct error analysis and conclude which categories of texts usually cause inaccurate prediction
+DO  - 10.1016/j.procs.2025.04.501
+SN  - 18770509
+DB  - Scopus
+AN  - 2-s2.0-105007139519
+ER  - 
+
+TY  - JOUR
+TI  - Analyzing Sleep Behavior Using BERT-BiLSTM and Fine-Tuned GPT-2 Sentiment Classification: Comparison Study
+AU  - Deng Y.
+PY  - 2025
+T2  - Jmir Medical Informatics
+AB  - Background: The diagnosis of sleep disorders presents a challenging landscape, characterized by the complex nature of their assessment and the often divergent views between objective clinical assessment and subjective patient experience. This study explores the interplay between these perspectives, focusing on the variability of individual perceptions of sleep quality and latency. Objective: Our primary goal was to investigate the alignment, or lack thereof, between subjective experiences and objective measures in the assessment of sleep disorders. Methods: To study this, we developed an aspect-based sentiment analysis method for clinical narratives: using large language models (Falcon 40B and Mixtral 8X7B), we are identifying entity groups of 3 aspects related to sleep behavior (day sleepiness, sleep quality, and fatigue). To phrases referring to these aspects, we are assigning sentiment values between 0 and 1 using a BERT-BiLSTM-based approach (accuracy 78%) and a fine-tuned GPT-2 sentiment classifier (accuracy 87%). Results: In a cohort of 100 patients with complete subjective (Karolinska Sleepiness Scale [KSS]) and objective (Multiple Sleep Latency Test [MSLT]) assessments, approximately 15% exhibited notable discrepancies between perceived and measured levels of daytime sleepiness. A paired-sample t test comparing KSS scores to MSLT latencies approached statistical significance (t99=2.456; P=.06), suggesting a potential misalignment between subjective reports and physiological markers. In contrast, the comparison using text-derived sentiment scores revealed a statistically significant divergence (t99=2.324; P=.047), indicating that clinical narratives may more reliably capture discrepancies in sleepiness perception. These results underscore the importance of integrating multiple subjective sources, with an emphasis on narrative free text, in the assessment of domains such as fatigue and daytime sleepiness-where standardized measures may not fully reflect the patient's lived experience. Conclusions: Our method has potential in uncovering critical insights into patient self-perception versus clinical evaluations, which enables clinicians to identify patients requiring objective verification of self-reported symptoms.
+DO  - 10.2196/70753
+SN  - 22919694
+DB  - Scopus
+AN  - 2-s2.0-105028642189
+ER  - 
+
+TY  - CONF
+TI  - Automatic Medicine Suggestion Generation Using Generative Artificial Intelligence Based on Customer Reviews
+AU  - Azhar M.
+PY  - 2025
+T2  - 3rd International Conference on Emerging Research in Computational Science Icercs 2025
+AB  - It proposes an end-to-end model that leverages generative AI to automatically generate prescriptions from customer reviews at scale. The objectives of this research are to fulfill Sustainable Development Goal 3: Good Health and Well-being by ensuring better access to high-quality healthcare and personalized recommendations, achieved through deep consumer review insights. RoBERTa, ALBERT, and other transformer models are used to perform ABSA operations on processed review datasets to identify effective sentiment suggestions. The multihead attention mechanism is optimized by removing redundant attention heads to strike a perfect balance between efficiency and sentiment comprehension. Performance analysis shows that RoBERTa ABSA outperforms ALBERT ABSA, achieving higher accuracies, precision, recall, and F1 scores of 89.49%. The efficiency of transformer models for building personalized healthcare recommendation systems is justified by analyzing model performance to identify subtle sentiment expressions in noisy review datasets. The report, however, not only reports ROUGE scores and BLEU scores but also other relevant performance evaluation parameters to assess model efficiency in generating effective suggestions. The report opens new horizons in healthcare decision-making by leveraging AI models that can integrate diverse consumer reviews to provide effective healthcare recommendations.
+DO  - 10.1109/icercs65898.2025.11580968
+DB  - Scopus
+AN  - 2-s2.0-105044519963
+ER  - 
+
+TY  - JOUR
+TI  - A Sentiment-Aware and Explainable Hybrid Recommender System Based on Ratings and Transformer Embeddings
+AU  - Danish M.
+PY  - 2026
+T2  - International Journal of Computational Intelligence Systems
+AB  - The rapid growth of digital platforms has amplified the demand for intelligent and personalized recommender systems. Traditional collaborative and content-based methods often suffer from cold-start, sparsity, and limited contextual modelling, while transformer-based solutions, though powerful, are computationally demanding. This study proposes a sentiment-enriched hybrid recommender system that integrates Sentence-BERT (SBERT) embeddings, attention-based Aspect-Based Sentiment Analysis (ABSA), and rating-based collaborative filtering methods (SVD, ALS). Two hybridisation strategies were explored: (i) weighted fusion of collaborative and textual signals and (ii) feature concatenation with Gradient Boosting and Shallow Neural Networks. Extensive experiments on IMDb and Amazon datasets show that the hybrid model outperforms both traditional and advanced baselines. The feature-concatenation hybrid achieved the best performance, with an MAE of 0.55, a RMSE of 0.67, and an F1-score of 0.83, representing improvements of up to 25% in MAE and 17% in RMSE over conventional models. Benchmarking against the BERT4Rec transformer baseline confirmed that our approach achieves comparable accuracy with lower computational cost. A controlled user study with 50 participants further validated the system, with the hybrid model receiving the highest satisfaction rating (4.4/5). Additionally, attention visualisation and SHAP analysis enhanced interpretability, making recommendations more transparent. The proposed framework offers a scalable, resource-efficient, and explainable approach to next-generation recommendation, with broad applications in e-commerce, education, and healthcare.
+DO  - 10.1007/s44196-026-01305-z
+SN  - 18756891
+DB  - Scopus
+AN  - 2-s2.0-105038589988
+ER  - 
+
+TY  - JOUR
+TI  - Reframing sentiment analysis in the LLM Era: a comprehensive review of methods, evaluation, and sustainability
+AU  - Kim Y.
+PY  - 2026
+T2  - Artificial Intelligence Review
+AB  - Sentiment analysis has evolved rapidly from lexicon-based pipelines to transformer and large language model centric systems, expanding its role across domains such as finance, healthcare, crisis monitoring, education, and public opinion analysis while exposing persistent challenges in reproducibility, calibration, fairness, operational reliability, and ecological sustainability. This survey provides a structured synthesis of an analytical and contextual reference corpus of 165 studies on sentiment analysis in the transformer and LLM era, selected under strengthened inclusion/exclusion criteria to support task, method, theory, language, domain, and evaluation coverage. This synthesis is complemented by a descriptive mapping of survey-oriented literature and a conservative reporting-prevalence audit of the 89 empirical technical papers. The PRISMA 2020 statement is cited separately as a methodological reporting reference. We make five contributions. First, we organize SA research across document-level polarity, aspect-based sentiment analysis, emotion recognition, stance, sarcasm, and conversational settings, including monomodal, multimodal, and multilingual scenarios. Second, we summarize an evaluation bundle that extends beyond headline accuracy or macro-F1 to include calibration, subgroup-wise fairness, operational metrics, and ecological indicators, while explicitly treating cross-study metric values as non-harmonized reference points rather than pooled estimates. Third, we review reproducibility and drift risks in LLM-based SA and identify reporting items such as model and version identifiers, prompt templates, inference dates, decoding settings, and operational context. Fourth, we discuss sustainability-aware reporting through latency, token cost, hardware/runtime information, energy or carbon estimates, and an illustrative sentiment-per-watt reporting ratio. Finally, we organize observed frontier methods and open challenges into a structured research agenda connecting knowledge-enriched modeling, socio-cultural robustness, continual learning, privacy-preserving training, and documented evaluation practice. Across domains and methodologies, the evidence suggests that future progress in sentiment analysis depends not only on model scale but also on documented integration of knowledge, calibration, fairness, and lifecycle-aware evaluation. The review therefore frames SA as a methodological area in which task performance, reproducibility, accountability, and sustainability need to be evaluated jointly.
+DO  - 10.1007/s10462-026-11684-6
+SN  - 02692821
+DB  - Scopus
+AN  - 2-s2.0-105057832188
+ER  - 
+
+TY  - JOUR
+TI  - ELSA-ABSA: Ensemble LLM Supervision with Adapter-based Fine-tuning for Educational ABSA
+AU  - Tantrisna H.
+PY  - 2026
+T2  - International Journal of Intelligent Engineering and Systems
+AB  - Student feedback on courses is a highly valuable source of information for educational institutions to conduct evaluation and development. We employ an Aspect-Based Sentiment Analysis (ABSA) approach to classify categories and sentiments within the feedback. However, ABSA in Indonesian higher education remains constrained by the scarcity of reliable labeled data. Therefore, this study proposes ELSA-ABSA (Ensemble LLM Supervision with Adapter-Based Fine-Tuning for Educational ABSA). The process began with the cleaning and validation of 615,601 raw feedback entries, resulting in 139,482 unique samples. In the subsequent stage, three open-source LLMs-Gemma2-9B, Qwen2.5-7B, and Yi-1.5-9B-were utilized as independent annotators. From these annotations, a consensus process (requiring a minimum of two models to agree) was implemented to generate the training dataset, Golden Test Set, and Silver Test Set. The training dataset was used to fine-tune Llama 3.1-8B using Low-Rank Adaptation (LoRA). Experiments were conducted using both the full training dataset and a class-balanced subset. The Golden Test Set was derived from full-consensus data (where all three models agree) and subsequently verified by experts, while the Silver Test Set was generated from half-consensus data (two models agree) without expert verification. The final step compares performance of base Llama, LoRA fine-tuned, and encoder-based (IndoBERT and XLM-RoBERTa), on Golden and Silver test set. The LoRA fine-tuned model achieved 94.84% accuracy and 0.9581 Pair Micro F1 on the golden test set. On the other hand, with Llama 3.1-8B baseline model, 60.48% accuracy and 0.7455 Pair Micro F1. The results collectively demonstrate that ensemble LLM-based supervision performs an effective and scalable substitute for manual annotation. Furthermore, LoRA fine-tuning of Llama performs stronger accuracy, particularly when the complete data training is employed.
+DO  - 10.22266/ijies2026.0930.64
+SN  - 2185310X
+DB  - Scopus
+AN  - 2-s2.0-105047695766
+ER  - 
+
+TY  - JOUR
+TI  - Semantic-enhanced aspect-based sentiment analysis (SEM-EABSA) for drug reviews
+AU  - Meena R.
+PY  - 2026
+T2  - Intelligence Based Medicine
+AB  - Online drug review websites provide user-generated information containing valuable knowledge about prescribed drugs with respect to effectiveness, safety, side effects, price, and the overall experience for the user. This research presents an Enhanced Aspect-Based Sentiment Analysis (EABSA) framework for health text analytics based on foundational Fuzzy Logic and Neutrosophic Sets criteria. EABSA resolves challenges, including modest data volume in the medical domain, implicit aspect identification, and complexities in determining sentiment. EABSA utilizes a fuzzy logic/neutrosophic set approach to streamlining aspects of sentiment categorization and employs cutting-edge Natural Language Processing (NLP) techniques, such as BERT, in the aspect identification and classification. This research applies fuzzy logic, Generative-Adversarial Networks (GANs), and NLP features within a coherent framework, to achieve accuracy in sentiment analysis, and decision support. Also, a novel dynamic weight adjustment mechanism refines the accuracy of predictions and sentiment classification based user feedback and observed trends. The implementation of the framework relied on a dataset of 392,510 drug reviews. The proposed framework achieved an accuracy of 93.5 percent with 0.94, 0.93, and 0.93 values for precision, recall, and F1-score, respectively.
+DO  - 10.1016/j.ibmed.2026.100369
+SN  - 26665212
+DB  - Scopus
+AN  - 2-s2.0-105035710694
+ER  - 
+
+TY  - JOUR
+TI  - Trust Isn’t Binary: Analysis of User Sentiment for Assistive Human–Robot Interaction
+AU  - Pandohie R.
+PY  - 2026
+T2  - Machines
+AB  - Understanding how users perceive assistive robotic systems is critical for their successful adoption, particularly in rehabilitation settings where both patients and clinicians influence decision-making. While prior work has focused on technical performance and overall usability, affective responses such as trust, control, and perceived independence are often captured using coarse, single-score measures that overlook important nuances. This study analyzes focus group discussions with individuals with spinal cord injury to examine how users evaluate different aspects of assistive robot design. A hybrid aspect-based sentiment analysis approach is applied, combining lexicon-based and transformer-based methods to capture both interpretable and context-sensitive sentiment. The analysis separates sentiment across key dimensions, including independence, functionality, safety, control, cost, and data sharing. Participants expressed consistently positive views toward independence and functional support, while responses related to safety, control, and data sharing were more conditional. In particular, trust emerged as something that depends on transparency, user control, and the ability to override system behavior, rather than a fixed attitude toward the technology. These findings suggest that successful assistive robotic systems must balance autonomy with user authority and provide clear, adaptable mechanisms for control and data governance.
+DO  - 10.3390/machines14050488
+SN  - 20751702
+DB  - Scopus
+AN  - 2-s2.0-105040168799
+ER  - 
+
+TY  - CONF
+TI  - Fine-Grained Aspect-Based Sentiment Analysis on Indonesian E-Commerce Reviews Using Multi-Task Learning with Pretrained Transformer Models
+AU  - Citra M.B.
+PY  - 2026
+T2  - Siml 2026 International Conference on Smart Computing Internet of Things and Machine Learning
+AB  - This research introduces a fine-grained aspect-based sentiment analysis (ABSA) framework for Indonesian ecommerce reviews employing multi-task learning with pretrained transformers. The framework handles aspect detection and fine-grained sentiment classification across four service dimensions: application, delivery, customer service, and product. We constructed a large-scale dataset of approximately 20,000 Indonesian reviews from Tokopedia’s Google Play Store using automated pseudo-labeling. Experiments compared IndoBERT against Multilingual BERT (mBERT) under identical configurations. IndoBERT consistently outperformed mBERT across most aspects in both tasks, confirming that language-specific pretraining better captures contextual nuances in Indonesian e-commerce discourse. The multi-task approach effectively enables simultaneous learning of aspect and sentiment representations. This work provides empirical validation of Indonesian pretrained models for fine-grained ABSA and offers practical insights for sentiment analysis systems in Indonesian e-commerce platforms.
+DO  - 10.1109/siml69834.2026.11621828
+DB  - Scopus
+AN  - 2-s2.0-105047182028
+ER  - 
+
+TY  - CONF
+TI  - Hybrid IndoBERT-LLaMA for Aspect-based Sentiment Analysis of Indonesian Mobile Banking Reviews
+AU  - Natalia B.
+PY  - 2026
+T2  - Proceedings of 9th International Conference on Computing Methodologies and Communication Iccmc 2026
+AB  - User reviews of mobile banking applications provide valuable insights for service improvement, yet the absence of labeled Indonesian datasets limits effective sentiment analysis. The study applies Aspect-Based Sentiment Analysis (ABSA) using a hybrid of IndoBERT and LLaMA, combining IndoBERT’s contextual sensitivity with LLaMA’s reasoning ability. A dataset of 5,513 reviews (January–June 2025) was fine-tuned and evaluated. The hybrid ensemble achieved 0.950 accuracy and 0.862 F1-Macro, outperforming single models by +0.017 and +0.041 respectively. The gains demonstrate the effectiveness of hybrid deep learning for Indonesian sentiment analysis. Beyond quantitative improvements, the framework also supports adaptive user experience through deep learning and enhances emotional intelligence in human–AI collaboration, enabling more empathetic and user-centric digital financial services.
+DO  - 10.1109/iccmc69250.2026.11624719
+DB  - Scopus
+AN  - 2-s2.0-105047043969
+ER  - 
+
+TY  - CONF
+TI  - Benchmarking Aspect-Based Sentiment Analysis on Indonesian Mobile JKN Reviews using Transformer Models
+AU  - Wirawan N.O.H.
+PY  - 2026
+T2  - 2026 International Electronics Symposium Ies 2026
+AB  - Aspect-Based Sentiment Analysis (ABSA) enables fine-grained understanding of user opinions by identifying specific aspects discussed in text and determining the sentiment associated with each aspect. In the Indonesian health insurance domain, such analysis remains underexplored despite the widespread use of the Mobile JKN application and the large volume of user-generated reviews it produces. This study presents a comprehensive benchmarking of classical, neural, and transformer-based approaches for ABSA on Indonesian Mobile JKN user reviews. We evaluate three representative models: TF-IDF combined with Support Vector Machine, Word2Vec embeddings with a BiLSTM Attention network, and a pretrained transformer-based IndoBERT-base-p1 model. Aspect Extraction is formulated as a multi-label classification task and evaluated using Macro-F1 and Micro-F1 scores, while Aspect Sentiment Classification is assessed using per-aspect Macro-F1 metrics across Service, Application Performance, and Registration and Verification aspects. Experimental results demonstrate that finetuning consistently improves performance across all models. While classical and neural approaches provide competitive baselines, the transformer-based IndoBERT-base-p1 model achieves the most robust and consistent performance for both aspect extraction and sentiment classification. Performance degradation is observed for the Registration and Verification aspect across all models, highlighting challenges related to data sparsity. These findings indicate that pretrained transformer models are well-suited for fine-grained sentiment analysis in low-resource languages and provide a strong foundation for future ABSA applications in the Indonesian public service domain.
+DO  - 10.1109/ies71033.2026.11702744
+DB  - Scopus
+AN  - 2-s2.0-105055142280
+ER  - 
+
+TY  - CONF
+TI  - Aspect-Based Sentiment Analysis of Indonesian Internet Service Provider Reviews Using Fine-Tuned IndoBERT and Clause Segmentation
+AU  - Kusumaningtyas E.M.
+PY  - 2026
+T2  - 2026 International Electronics Symposium Ies 2026
+AB  - The rapid growth of internet usage in Indonesia has elevated the role of Internet Service Providers (ISPs) as a critical component of daily life, yet service quality remains inconsistent across providers, prompting customers to actively express opinions on social media platforms such as Instagram. These comments frequently contain multiple service aspects and mixed sentiments within a single text, making conventional sentiment analysis insufficient for extracting actionable service insights. This study proposes an Aspect-Based Sentiment Analysis (ABSA) system applied to customer opinions on Indonesian ISP services, covering eight service dimensions: network stability, internet speed, pricing, customer service, fault handling, service accessibility, installation, and service security. Customer comments were collected via web scraping from official Instagram accounts of eight major Indonesian ISPs over a one-year period, resulting in 1,165 labeled clauses after filtering and conjunction-based clause segmentation. Two finetuned IndoBERT models were developed - one for multi-label aspect classification and one for sentiment polarity detection - complemented by a clause segmentation mechanism at inference time to handle multi-aspect comments. Among the three evaluated models, IndoBERT consistently outperformed IndoBERTweet and IndoRoBERTa across both tasks. Evaluation through Stratified K-Fold Cross-Validation yielded an accuracy of 71.95% and F1-score of 0.6335 for aspect classification, and an accuracy of $\mathbf{7 5. 9 1 \%}$ and $\mathbf{F 1}$-score of $\mathbf{0. 6 5 5 8}$ for sentiment classification. The resulting system is deployed as a web application that delivers aspect-level sentiment insights to ISP companies directly from customer feedback, providing a scalable, data-driven basis for service quality monitoring and improvement.
+DO  - 10.1109/ies71033.2026.11702659
+DB  - Scopus
+AN  - 2-s2.0-105055163029
+ER  - 
+
+TY  - CONF
+TI  - Aspect-Based Sentiment Analysis of Public Opinion on the Free Nutritious Meal Program on Platform X Using Indobert and Twitter-XLM-ROBERTa
+AU  - Qurohman T.
+PY  - 2026
+T2  - 2026 International Conference on Data Science and Its Applications Icodsa 2026
+AB  - The Free Nutritious Meal (MBG) program has generated extensive public discourse on Platform X, where a single tweet may simultaneously express positive sentiment toward food quality and negative sentiment toward distribution. Standard sentence-level sentiment analysis cannot capture this multidimensional nature, motivating the use of Aspect-Based Sentiment Analysis (ABSA). This study classifies public sentiment on two predefined aspects, food quality and distribution, using 1,500 Indonesian-language tweets collected from Platform X during 2025. Two Transformer-based models, IndoBERT and Twitter-XLM-RoBERTa, are compared under an ablation study with three preprocessing scenarios (basic cleaning, S1; slang normalization, S2; language translation, S3), each evaluated over three random seeds. Weighted cross-entropy loss with label smoothing is employed during fine-tuning to address class imbalance. IndoBERT with slang normalization (S2) achieves the best overall mean Macro F1-Score of 0.7695 (±0.0029), outperforming Twitter-XLM-RoBERTa on both aspects; under repeated-seed evaluation, Twitter-XLM-RoBERTa shows no reliable benefit from slang normalization or translation, with its best result under basic cleaning (S1, 0.7407). Both models perform worse on the distribution aspect, where the neutral class is the main difficulty; inter-annotator agreement on a 322-tweet subsample was moderate for food quality$(\kappa=0.566)$and fair for distribution$(\kappa=0.256)$, indicating that this difficulty partly stems from ambiguity in the neutral-class definition, which conflates sentiment-neutral tweets with tweets where the aspect is not discussed. These results show that a monolingual Indonesian model can outperform a multilingual social-media model, and underscore the importance of multi-seed evaluation and annotation reliability reporting for small-test-set ABSA studies.
+DO  - 10.1109/icodsa71861.2026.11754828
+DB  - Scopus
+AN  - 2-s2.0-105058211372
+ER  - 
+
+TY  - CONF
+TI  - EHSAN: Leveraging ChatGPT in a Hybrid Framework for Arabic Aspect-Based Sentiment Analysis in Healthcare
+AU  - Alamoudi E.
+PY  - 2026
+T2  - Lecture Notes in Computer Science
+DO  - 10.1007/978-3-032-06744-9_2
+SN  - 03029743
+DB  - Scopus
+AN  - 2-s2.0-105021815825
+ER  - 
+
+TY  - CONF
+TI  - ABSA-MiniIndoBERT: Distilled Version of IndoBERT-lite using MiniALBERT Knowledge Distillation for Efficient Indonesian ABSA
+AU  - Ayesh M.K.M.
+PY  - 2026
+T2  - 2026 13th International Conference on ICT for Smart Society Iciss 2026
+AB  - Aspect-Based Sentiment Analysis (ABSA) is a technique to find the opinions of user reviews on specific aspects for detailed sentiment analysis. IndoBERT-based models function well for Indonesian ABSA, but their computational requirements make them inappropriate for resource-constrained contexts. IndoBERT-lite provides a more efficient recursive architecture, but its decreased parameter capacity often affects performance and generates an architectural mismatch when distilled from fully-parameterized instructor models. This study introduces ABSA-MiniIndoBERT, an efficient Indonesian ABSA model that distils task-specific semantic knowledge from a fine-tuned IndoBERT-base teacher to an IndoBERT-lite student using MiniALBERT distillation method. It uses layer-to-layer distillation and Bottleneck Adapters to augment the representational capacity of the recursive student in a parameter-efficient manner. An Indonesian hotel review benchmark dataset is used for single-sentence, NLI-M, and NLI-B classification studies. In all configurations, ABSA-MiniIndoBERT improves the non-distilled IndoBERT-lite baseline. Top model ABSA-MiniIndoBERT-NLI-B has an F1-score of 97.57%, just ahead of IndoBERT teacher with 97.53%. Furthermore, the adapter-only version reduces trainable parameters by 98.5% while maintaining competitive performance. Task-specific distillation connects big Indonesian pre-trained language models with compact recursive architectures, making ABSA-MiniIndoBERT a practical and efficient method for real-world Indonesian ABSA use.
+DO  - 10.1109/iciss71466.2026.11715363
+DB  - Scopus
+AN  - 2-s2.0-105054294306
+ER  - 
+
+TY  - CONF
+TI  - Aspect-Based Sentiment Analysis of Hospitality App Reviews Using LDA Alpha-Eta Tuning and IndoBERT
+AU  - Putri R.A.
+PY  - 2026
+T2  - Proceedings of 2026 International Conference on Information Management and Technology Icimtech 2026
+AB  - The growth of hospitality applications in Indonesia is really fast. This has created an amount of user reviews. People have not really looked at these reviews in a systematic way using computers. Smart hospitality applications, in Indonesia have a lot of user-generated reviews that are not being fully studied. This study aims to perform aspect-based sentiment analysis (ABSA) on Bobobox application reviews from Google Play Store to identify dominant service aspects and their associated sentiment polarities. A two-stage pipeline was proposed combining LDA Multicore with asymmetric alpha and automatic eta tuning for unsupervised aspect extraction, and IndoBERT fine-tuning for sentiment classification. A total of 1,220 reviews were collected, preprocessed using PySastrawi, and reduced to a final corpus of 862 documents. Coherence score analysis across$\mathrm{k}=3$to$\mathrm{k}=10$identified five dominant aspects at$\mathrm{k}=5$(score=0.3692, perplexity=-5.5174). The finetuned IndoBERT model achieved an overall accuracy of 82.08% and weighted F1-score of 0.81. Application & Booking Issues was identified as the sole aspect with majority negative sentiment (63.2%), highlighting the mobile booking experience as the primary area requiring improvement. The findings confirm that the proposed LDA-IndoBERT pipeline is effective for opinion mining on informal Indonesian short-text reviews and offers a replicable methodology for smart hospitality research. Future work should expand data sources to include social media platforms for broader user opinion coverage.
+DO  - 10.1109/icimtech202671078.2026.11699044
+DB  - Scopus
+AN  - 2-s2.0-105054847019
+ER  - 
+
+TY  - CONF
+TI  - Multi-Task Transformer-Based Aspect Sentiment Analysis for Indonesian Energy and Mining Discourse
+AU  - Nugraha S.A.
+PY  - 2026
+T2  - Proceedings 2026 International Conference on Current Research in Artificial Intelligence and Data Science Iccraids 2026
+AB  - Public discussions on Indonesia's energy and mining sectors increasingly reflect concerns over sustainability, governance, and industrial transition, with social media serving as a key platform for public expression. However, informal language and mixed sentiment in social media text pose challenges for fine-grained sentiment analysis. This study proposes a Transformer-based multi-task learning framework for Aspect-Based Sentiment Analysis of Indonesian energy and mining discourse on social media. The framework jointly models aspect classification and sentiment polarity prediction within a unified architecture, enabling shared contextual representations and reducing error propagation. Four pretrained Transformer backbones, IndoBERT, mBERT, DistilBERT, and XLMRoBERTa, are evaluated under the same multi-task setting. Experimental results show that the proposed approach achieves stable optimization and strong generalization, with IndoBERT consistently outperforming multilingual and lightweight models. Aspect-level evaluation indicates robust performance for economic, technological, and industrial aspects, while environmental sustainability remains more challenging due to implicit and subjective sentiment expressions. These findings demonstrate the effectiveness of multi-task learning and language-specific pretraining for aspect-level sentiment analysis in low-resource, domain-specific social media environments.
+DO  - 10.1109/iccraids67816.2026.11519740
+DB  - Scopus
+AN  - 2-s2.0-105041676294
+ER  - 
+
+TY  - CONF
+TI  - Integrating IndoBERT and CNN-LSTM with DeepSHAP for Explainable ESG Aspect-Based Sentiment Analysis in the Hotel Industry
+AU  - Vilson
+PY  - 2026
+T2  - 2026 13th International Conference on ICT for Smart Society Iciss 2026
+AB  - The rapid growth of the hospitality industry has increased the demand to assess sustainability practices through the Environmental, Social, and Governance (ESG) framework, while transparent and standardized ESG data remain limited. Unlike previous studies that primarily focus on predictive performance in general hotel service aspects, this study proposes a novel ESG-oriented Aspect-Based Sentiment Analysis (ABSA) approach for the Indonesian hospitality industry. The framework integrates domain adapted Indonesian Bidirectional Encoder Representations from Transformers (IndoBERT) contextual embeddings with a hybrid Convolutional Neural Network (CNN) - Long Short Term Memory (LSTM) architecture and Deep SHapley Additive exPlanations (DeepSHAP) post-hoc analysis to provide both accurate ESG aspect sentiment classification and interpretable business insights. The model achieves a micro F1-score of 92.11% for Aspect Category Detection (ACD) (80:10:10 split) and an accuracy of 87.11% for Aspect Sentiment Classification (ASC) (60:20:20 split). The fine-tuned variant consistently outperforms pretrained and non-contextual baselines across all split scenarios, demonstrating that domain adaptation substantially enhances classification performance. The results show that Social dominates positive sentiment, while Governance contributes the highest proportion of negative sentiment. DeepSHAP analysis reveals that digital access reliability, risk management for facility damage, and pricing transparency are the primary drivers of negative Governance sentiment, providing actionable ESG insights beyond conventional black-box prediction.
+DO  - 10.1109/iciss71466.2026.11715085
+DB  - Scopus
+AN  - 2-s2.0-105054212501
+ER  - 
+
+TY  - CONF
+TI  - Deep Learning Approaches for Aspect-Based Sentiment Analysis on Indonesian E-Commerce Product Reviews
+AU  - Wijaya S.N.
+PY  - 2026
+T2  - Proceedings of 2026 International Conference on Information Management and Technology Icimtech 2026
+AB  - Aspect-Based Sentiment Analysis (ABSA) is essential to understand customer product reviews especially in ecommerce. Because traditional sentiment analysis focuses solely on identifying sentence polarity, it often ignores the specific aspects reviewed by the customers such as product quality or the ecommerce's service. This research creates a benchmark for three deep learning models, which are IndoBERT, Long Short-Term Memory (LSTM), and Convolutional Neural Network (CNN) in ABSA in Indonesian e-commerce reviews through comparative analysis. These models were trained and evaluated on a manually annotated report from one of the largest e-commerce companies in Indonesia, which is the Tokopedia product review dataset. The dataset focuses on three aspects (product quality, service, and shipment). The results showed that IndoBERT was the best in this case, with an accuracy of 0.9479, significantly outperforming LSTM (0.8326) and CNN (0.8237). Although IndoBERT has given the highest accuracy, the study revealed that LSTM and CNN models were significantly more computationally efficient. Hence, these findings create an important benchmark and provide practical guidance for businesses or companies to select the most effective model based on prediction accuracy and available computational resources for Indonesian text analysis.
+DO  - 10.1109/icimtech202671078.2026.11699003
+DB  - Scopus
+AN  - 2-s2.0-105054831519
+ER  - 
+
+TY  - CONF
+TI  - Aspect-Based Sentiment Analysis of Global, National, and Local Coffee Consumer Perceptions on Google Reviews Using a Python Model
+AU  - Michaela A.J.
+PY  - 2026
+T2  - Siml 2026 International Conference on Smart Computing Internet of Things and Machine Learning
+AB  - This study investigates consumer sentiments toward three tiers of coffee brands: global, national and local, using an aspect-based sentiment analysis (ABSA) of Google Maps Reviews. Data collection and analysis were conducted on a dataset of 3,034 reviews in Bahasa Indonesia from one brand for each tier. The research employed a nine-stage Python pipeline, starting from text preprocessing and followed by a rule-based approach for aspect extraction, followed by lexicon-based sentiment analysis, feature creation, model building and training with 5-fold stratified cross-validation. Five aspects were analyzed, as perceived by consumers: ambiance, packaging, price, service and taste. The research examined and compared seven supervised machine learning classifiers, including IndoBERT, SVM, Random Forest, Naive Bayes, Logistic Regression, Gradient Boosting and Decision Tree, under identical conditions, evaluating each about its accuracy along with weighted and macro-averaged precision, recall and F1-score. IndoBERT achieved the highest outcome with 0.9275 accuracy and 0.9275 weighted F1 and 0.8449 macro F1 metrics, closely trailed by SVM with 0.9242 accuracy and 0.9229 weighted F1. Cross-tier analysis revealed generally positive sentiments toward all three categories of coffee brands. Global brands were favored for their ambiance and taste but criticized for price and inconsistent service. National brands also had positive sentiments for ambiance and taste, yet there were observations of inconsistencies among outlets and long wait times for customers. Local brands were positively associated with their ambiance and taste but had some drawbacks, such as limited seating due to operational constraints. These findings may contribute to the development of more effective e-business strategies, improved customer relationship management and the designing of digital customer experiences within the Indonesian coffee retail landscape.
+DO  - 10.1109/siml69834.2026.11621279
+DB  - Scopus
+AN  - 2-s2.0-105047178204
+ER  - 
+
+TY  - CONF
+TI  - From Pain to Praise: Aspect-Based Sentiment Analysis for Norwegian Patient Feedback
+AU  - Storset L.C.
+PY  - 2026
+T2  - Healing 2026 1st Workshop on Linguistic Analysis for Health Proceedings of the Workshop
+AB  - This paper describes a new dataset for aspect-based sentiment analysis (ABSA) for analyzing patient feedback about healthcare services. In an interdisciplinary collaboration spanning the fields of natural language processing and healthcare research, we manually annotate a dataset of 2382 free-text comments collected from national patient experience surveys in Norway, covering two sub-fields of services – special mental healthcare and general practitioners. Annotations are provided on both the sentence- and comment-level, covering a fine-grained set of 25 unique healthcare-related aspects and their polarities. We also report results for fine-tuning both encoder- and decoder models on the resulting dataset, comparing different modeling strategies, like joint and sequential prediction of aspects and polarity. The resources developed in this work can assist healthcare researchers in the analysis of patient feedback, bringing a much more efficient approach compared to today’s manual analysis, potentially leading to improved patient satisfaction and clinical outcomes.
+DO  - 10.18653/v1/2026.healing-1.16
+DB  - Scopus
+AN  - 2-s2.0-105040728643
+ER  - 
+
+TY  - JOUR
+TI  - An Explainable Hybrid CRF–Weighted-Average Ensemble–LIME Framework for Aspect-Based Sentiment Analysis of Multilingual Hospital Reviews
+AU  - Abate D.
+PY  - 2026
+T2  - International Journal of Intelligent Systems
+AB  - Aspect‐Based Sentiment Analysis (ABSA) has emerged as an important research area for extracting fine‐grained insights from user‐generated healthcare reviews. The existing methods, however, tend to have limited interpretability, poor aspect extraction performance and be ill‐suited to multilingual healthcare data. This study proposes a framework for Explainable Aspect‐Based Sentiment Analysis (EABSEA) to analyse the sentiment of hospital reviews using conditional random fields, Weighted Average Ensemble learning, and Local Interpretable Model‐Agnostic Explanations (LIME). To test the framework, a large dataset of 105,637 Google reviews from 160 hospitals in India was used. The pipeline used for preprocessing included multilingual text normalisation, tokenisation, part‐of‐speech tagging, language detection and lemmatisation. The average F1‐score of the best hyperparameter tuning using conditional random fields for aspect term extraction was 0.9583. Aspects were extracted and used to build aspect‐aware feature representations for Naïve Bayes, K‐Nearest Neighbours and Support Vector Machine classifiers. A weighted‐average ensemble strategy has been used to fuse all the predictions. The experimental results show that the proposed WAE framework achieved an average F1‐score of 0.9173 and an accuracy of 96.87% for aspect classification, which are better than the single machine learning and deep learning baselines, such as Logistic Regression, Random Forest, XGBoost, BERT‐Tiny and LSTM. The proposed ensemble has an average F1‐score of 0.8653 and 95.67% accuracy on sentiment classification. Additionally, LIME explanations helped improve model transparency by pinpointing the terms that influence the sentiment prediction across different aspects. The results demonstrate that the combination of conditional random fields aspect extraction, ensemble learning and XAI can be an effective and explainable approach for healthcare review analysis and service quality evaluation.
+DO  - 10.1155/int/4928353
+SN  - 08848173
+DB  - Scopus
+AN  - 2-s2.0-105047929977
+ER  - 
+
+TY  - CONF
+TI  - A Comparison of Potentials and Limitations of Transformer Models for Aspect-Based Medical Sentiment Analysis
+AU  - Deng Y.
+PY  - 2026
+T2  - Lecture Notes in Computer Science
+DO  - 10.1007/978-3-032-00652-3_25
+SN  - 03029743
+DB  - Scopus
+AN  - 2-s2.0-105017229238
+ER  - 
+
+TY  - CONF
+TI  - Transformer-Based ABSA for Sentiment Prediction on Indonesia's Economic Policy Discourse Using Youtube Data
+AU  - Bere R.W.M.
+PY  - 2026
+T2  - Proceeding Isiber 2026 International Seminar on Intelligent Business and Edge Computing Research
+AB  - Digital platforms increasingly shape how citizens express and negotiate public opinion about economic policy. In Indonesia, YouTube has emerged as a major arena where the public reacts to policy narratives related to taxation, subsidies, fuel prices, inflation, public debt, and government performance. While these comments provide valuable signals of public perception, they are unstructured, noisy, and difficult to analyze at scale using manual approaches. This paper presents a large-scale empirical study of Indonesian YouTube economic-policy discourse using a Transformer-based Aspect-Based Sentiment Analysis (ABSA) pipeline. We collected 68,642 Indonesian-language comments from 42 YouTube videos, and 68,307 comments remained after preprocessing. Each comment is assigned one dominant policy aspect via zero-shot Natural Language Inference with XLM-RoBERTa over seven predefined aspects. Sentiment polarity is predicted with IndoBERT, fine-tuned with class-weighted loss on a validated silver-labeled dataset of$\mathbf{5, 0 0 0}$comments. Silver labels were produced through AI-assisted labeling with confidence filtering and targeted manual review. Results show predominantly negative sentiment (62.10%), followed by positive (21.67%) and neutral$(16.23 \%)$. The most discussed aspects are Subsidies and Social Assistance (39.54%) and Government Policies$\boldsymbol{(} \mathbf{2 8. 3 1 \%) }$. Aspect-level analysis indicates strong negativity toward Public Debt and the State Budget (APBN), Fuel and Energy, and Taxation (PPN, Indonesia's value-added tax), while Macroeconomic Conditions and Subsidies are more balanced. Overall, the study provides a practical benchmark-style workflow for producing interpretable, aspect-level insights to support policy communication and public opinion monitoring.
+DO  - 10.1109/isiber68248.2026.11470009
+DB  - Scopus
+AN  - 2-s2.0-105037621993
+ER  - 
+
+TY  - CONF
+TI  - Comparative Study of LLMs and BERT for Informal Indonesian TikTok Sentiment Analysis
+AU  - Fadila C.
+PY  - 2026
+T2  - 2026 Asu International Conference in Emerging Technologies for Sustainability and Intelligent Systems Icetsis 2026
+AB  - TikTok Live Streaming has become an important live streaming platform for real-time audience interaction, generating massive volumes of comments and emoticons that carry nuanced sentiments across multiple aspects. Conventional sentiment analysis approaches are inadequate for analyzing detailed opinions in informal texts that are rich in emoticons. This article proposes a hybrid framework in Aspect-Based Sentiment Analysis (ABSA) on TikTok Live Streaming comment data, integrating BERT refinement using LoRA (Low-Rank Adaptation) and Large Language Model using LoRA. This system targets four aspect categories, namely Host, Content, Interaction, and Topic, which will classify sentiment into eight emotion classes with three levels of polarity. The results of this study show that BERT+LoRA achieves a higher F1 score in the domain, while the LLM-based approach offers greater flexibility without the need for retraining.
+DO  - 10.1109/icetsis68266.2026.11549346
+DB  - Scopus
+AN  - 2-s2.0-105042889252
+ER  - 
+
+TY  - CONF
+TI  - Transformer-Based Aspect Sentiment Analysis for Drug Review Mining: A Comparative Evaluation
+AU  - Akter J.
+PY  - 2026
+T2  - Lecture Notes in Networks and Systems
+DO  - 10.1007/978-3-032-15346-3_18
+SN  - 23673370
+DB  - Scopus
+AN  - 2-s2.0-105031637393
+ER  - 
+
+TY  - CONF
+TI  - Aspect and Effect Polarity Classification in German Clinical Text with a Two-Stage Transformer Pipeline
+AU  - Moser D.
+PY  - 2026
+T2  - Proceedings IEEE Symposium on Computer Based Medical Systems
+AB  - Clinical narratives contain valuable information for monitoring longitudinal trends and analysing treatment outcomes. Aspect-based sentiment analysis can help by estimating the polarity of an expressed effect for a specific clinical aspect. We test whether a German domain-specific BERT model can be fine-tuned for a two-stage aspect-based effect polarity pipeline in a controlled synthetic setting. We fine-tuned two sentence-level classifiers applied sequentially: (i) aspect identification (eight classes) and (ii) polarity classification (three classes). The pipeline was evaluated on Dutch nurse letters with sentence-level topic annotations, automatically translated into German, using GerMedBERT as the backbone. End-to-end, it achieved 83.7% accuracy, 76.9% Macro-F1, and 83.5% Weighted-F1; the aspect classifier reached 92.5% accuracy and the polarity classifier 89.9%. These results indicate that German clinical BERT models can support extraction of aspect-based effect polarity for clinical analytics.
+DO  - 10.1109/cbms69103.2026.00044
+SN  - 10637125
+DB  - Scopus
+AN  - 2-s2.0-105054977618
+ER  - 
+
+TY  - CONF
+TI  - AR Aspects-Based User Sentiment Analysis on Google Translate
+AU  - Ciecilia
+PY  - 2026
+T2  - 2026 5th Mec International Conference on Advanced Data Analytics and Artificial Intelligence for Sustainable Smart Cities Icadaai 2026
+AB  - Continuous developments in digital technology have had a significant impact, such as Google Translate, which provides various features such as Google Lens and translations in the form of text, images, and sound. This research was conducted using Aspect Based Sentiment Analysis (ABSA) with a hybrid approach that combines rule-based tagging and the IndoBERT model to analyze sentiment on aspects of performance, features, interface, and user experience. A total of 130,000 Indonesian-language reviews were collected from the Google Play Store using Google Play Scraper, after which preprocessing was carried out, such as data cleaning, text normalization, stemming, and semi-automatic labeling based on user rating scores. IndoBERT was also used to handle informal language variations, so that text representation was more contextual. The analysis results were then visualized through review trends based on time, sentiment distribution per aspect, and the most frequently appearing keywords. All of these factors provide insights for improving translation quality, user experience, and application feature development.
+DO  - 10.1109/icadaai64945.2026.11679181
+DB  - Scopus
+AN  - 2-s2.0-105052643839
+ER  - 
+
+TY  - JOUR
+TI  - What Single-Topic Summaries Miss in Hospital Reviews—Aspect-Level Evaluative Structure Using Generative Pretrained Transformer–Based Sentiment Analysis: Content Analysis
+AU  - Hsueh J.T.
+PY  - 2026
+T2  - Journal of Medical Internet Research
+AB  - BACKGROUND: Health care service quality is inherently multidimensional; yet, the dominant practice in applied text analysis assigns each patient review to a single topic via Latent Dirichlet Allocation (LDA). This simplification may systematically compress evaluative information when patients discuss multiple service dimensions with varying sentiments within the same review. OBJECTIVE: This study compared the dominant-topic operationalization commonly used in applied LDA research with Generative Pretrained Transformer (GPT)-based aspect-based sentiment analysis (ABSA) to examine (1) the extent to which patient reviews contain multiple service-quality aspects and how single-topic summaries represent or obscure this structure, (2) the prevalence and patterning of mixed-sentiment reviews, and (3) whether positive and negative reviews differ in aspect comention profiles, before and after adjusting for marginal aspect prevalence. METHODS: We analyzed 5467 Google Reviews posted in 2024 from all 24 medical centers in Taiwan. LDA (K=7 topics) and GPT-based ABSA with structured prompts were applied to the same corpus, with the 7 ABSA categories aligned to the LDA topic labels for a controlled but information-asymmetric comparison. Two independent annotators achieved interrater reliability of Cohen κ=0.82; against the consensus gold standard, GPT-4o achieved an accuracy of 0.89, a weighted F1 of 0.89, and a Cohen κ of 0.78. Mixed-sentiment reviews were identified as those containing both positive and negative aspect evaluations. Rating-stratified network analysis compared aspect comention patterns between positive and negative reviews using Jaccard similarity, with pointwise mutual information as a prevalence-adjusted sensitivity analysis. RESULTS: Aspect-bearing reviews discussed an average of 2.05 distinct aspects (95% bootstrap CI 2.02-2.08), yielding an illustrative 51.2% representational compression estimate under dominant-topic assignment (95% bootstrap CI 50.6%-51.9%). A soft-assignment LDA baseline reduced count-level compression to 1.7%, but semantic alignment with ABSA aspects remained limited (mean set Jaccard=0.33), and topic assignments carry no aspect-level sentiment polarity. Among multiaspect reviews, 11.0% exhibited cross-aspect mixed sentiment, with Technical-Functional Divergence-praising technical quality while criticizing functional quality-appearing in 61.6% of these cases. Clinical dimensions were more frequently comentioned in positive reviews and operational dimensions in negative reviews; however, pointwise mutual information analysis indicated that these differences were substantially confounded with marginal aspect prevalence rather than reflecting differential co-occurrence tendencies. CONCLUSIONS: In this corpus, dominant-topic assignment compressed multiaspect patient feedback; soft-assignment LDA recovered topic counts but did not restore semantic alignment or aspect-level sentiment polarity. A nontrivial subset of reviews exhibited cross-aspect mixed sentiment, most commonly praising clinical competence while criticizing functional service dimensions, and positive and negative reviews discussed different constellations of quality dimensions-differences that primarily reflect which aspects patients discuss rather than prevalence-independent associations. Aspect-level analysis that preserves both multidimensional structure and sentiment polarity may help organize patient feedback at a more diagnostically specific level than single-topic summaries.
+DO  - 10.2196/92325
+SN  - 14394456
+DB  - Scopus
+AN  - 2-s2.0-105050382860
+ER  - 
+
+TY  - CONF
+TI  - SEAGULL: Sentiment-Enhanced Adaptive Graph Understanding with Lexicon-Linked Learning for Multiple Scenarios
+AU  - Shabhana K.
+PY  - 2026
+T2  - Proceedings of the 4th International Conference on Intelligent Data Communication Technologies and Internet of Things Idciot 2026
+AB  - The domain of sentiment analysis has drifted towards the usage of hybrid neural architectures where existing techniques still relay on convolutional and sequential models that work on relational structure of entities, discourse, and words. So, in this paper, “SEAGULL” - a graph-based neuro-symbolic architecture with meta-learning abilities, graph neural network (GNN), and domain-specific lexicons is proposed. In the methodology, the text is first tokenized and mapped into a heterogeneous sentiment graph where edges encode syntactic dependencies & discourse relations while nodes denote sentiment cues, entities, and tokens. The semantic data across the graph is propagated by the Graph Transformer Network (GTN) whereas lexicon-linked embeddings are used for enriching the representation using intensity scores and explicit polarity. To improve robustness, meta-learning adaptation module is used. Experiments were conducted on the SemEval Task 4 dataset where SEAGULL model outperformed the state-of-the-art approaches in all metrics (F1-score$-91.9 {\%}$, precision$-92.4 {\%}$, recall$-91.5 {\%}$, specificity$-94.2 {\%}$, and accuracy$-93.7 {\%}$) especially interms of domainspecific and aspect-based sentiment tasks. Furthermore, the use of visualization sentiment graphs and reasoning path with human linguistic intuition, the developed graph-based explainable sentiment analysis marks the best option for healthcare, advertisement, customer analysis, and business.
+DO  - 10.1109/idciot67589.2026.11455840
+DB  - Scopus
+AN  - 2-s2.0-105036976253
+ER  - 
+
+TY  - CONF
+TI  - Sentiment analysis model development with knowledge enrichment based on dictionary using Dictabsa method and KBBI on Indonesian texts
+AU  - Kusumawardani R.P.
+PY  - 2026
+T2  - Procedia Computer Science
+AB  - The tourism sector holds an important role in the Indonesian economy. However, the post-COVID-19 pandemic has led to a behavioral trend where tourists have become more skeptical in choosing their tourism destinations. Sentiment analysis is conducted to understand tourists’ opinions and to maintain their trust. This research aims to build a DictABSA model, a sentiment polarity classification model injected with augmented knowledge from dictionaries, using Indonesian datasets. The model was trained with Indonesian tourism review dataset along with added knowledge from KBBI. Based on our findings, it is concluded that the injection of knowledge can improve the performance of a model in performing sentiment classification. The training experiments produced a DictABSA model with an f1-score of 79.7%, which is 1.53% higher than the models’ performance before knowledge enrichment.
+DO  - 10.1016/j.procs.2026.07.144
+SN  - 18770509
+DB  - Scopus
+AN  - 2-s2.0-105045830878
+ER  - 
+
+TY  - CONF
+TI  - Sentiment Analysis on Tourism Villages with Sustainable Tourism Concept Based on Reviews on Google Maps using EMC-GCN and CNN-LSTM
+AU  - Kusumawardani R.P.
+PY  - 2026
+T2  - Icosdia 2026 Proceeding International Conference on Smart Data Intelligence and Analytics
+AB  - A tourism village is an area that offers unique rural experiences through natural beauty, local culture, and distinctive features that attract visitors. To support the development of tourism villages, sentiment analysis can be used to understand tourists’ perceptions based on online reviews. This study analyses Indonesian-language reviews of six tourism villages that have been recognised by the Indonesian Ministry of Tourism and Creative Economy (Kemenparekraf) for implementing sustainable tourism practices. These villages are Pujon Kidul, Pentingsari, Kete Kesu, Kampung Blekok, Umbul Ponggok, and Penglipuran. The reviews were collected from Google Maps and analysed at document and aspect levels. At the document level, the CNN-LSTM model with IndoBERT embeddings and balanced data achieved the best performance with an F1-score of 92.88%, outperforming other configurations, including various model combinations, imbalanced data, and self-trained embeddings. This work also introduces a modified “find_triplet” function, achieving an F1-score of 67.61% at the aspect level and demonstrating consistent performance on explicit reviews and categories with sufficient data. Positive sentiment frequently mentioned aspects such as location (tempat), scenery (pemandangan), atmosphere (suasana), ticket prices (harga tiket masuk), and local residents (warga sekitar), as well as the unique characteristics of each tourism village. In contrast, negative sentiment focused on toilets, access (akses), and parking (tempat parkir). Neutral sentiment tended to relate to facilities (fasilitas), services (layanan), or general information about the tourist villages.
+DO  - 10.1109/icosdia70683.2026.11689901
+DB  - Scopus
+AN  - 2-s2.0-105052634002
+ER  - 

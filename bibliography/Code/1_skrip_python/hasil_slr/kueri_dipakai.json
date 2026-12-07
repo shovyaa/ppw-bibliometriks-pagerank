@@ -1,0 +1,16 @@
+{
+  "tahun_mulai": 2021,
+  "tahun_akhir": 2026,
+  "scopus": "TITLE-ABS-KEY((\"aspect-based sentiment\" OR \"aspect based sentiment\" OR \"aspect-level sentiment\" OR \"aspect category sentiment\" OR \"multi-label sentiment\" OR \"multilabel sentiment\" OR \"label powerset\") AND (IndoBERT OR BERT OR \"pre-trained language model\" OR \"pretrained language model\" OR transformer OR \"fine-tuning\") AND (hospital OR healthcare OR \"health care\" OR patient OR medical OR Indonesian OR \"Bahasa Indonesia\")) AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)",
+  "wos": "TS=(\"aspect-based sentiment\" OR \"aspect based sentiment\" OR \"aspect-level sentiment\" OR \"aspect category sentiment\" OR \"multi-label sentiment\" OR \"multilabel sentiment\" OR \"label powerset\") AND TS=(IndoBERT OR BERT OR \"pre-trained language model\" OR \"pretrained language model\" OR transformer OR \"fine-tuning\") AND TS=(hospital OR healthcare OR \"health care\" OR patient OR medical OR Indonesian OR \"Bahasa Indonesia\")",
+  "sciencedirect": [
+    {
+      "title": "\"aspect-based sentiment\" OR \"aspect based sentiment\" OR \"aspect-level sentiment\" OR \"aspect category sentiment\" OR \"label powerset\"",
+      "qs": "(IndoBERT OR BERT OR transformer) AND (hospital OR healthcare OR patient OR Indonesian)"
+    },
+    {
+      "title": "IndoBERT OR \"Indonesian BERT\"",
+      "qs": "\"aspect-based sentiment\" OR \"multi-label\" OR \"label powerset\""
+    }
+  ]
+}

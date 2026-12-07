@@ -1,0 +1,32 @@
+﻿services:
+
+  pagerank:
+    build:
+      context: ./pagerank-crawler
+      dockerfile: Dockerfile
+    container_name: pagerank-crawler
+    restart: unless-stopped
+
+  bibliography:
+    build:
+      context: ./bibliography/Code/1_skrip_python
+      dockerfile: Dockerfile
+    container_name: bibliography-tools
+    env_file:
+      - .env
+    volumes:
+      - ./bibliography/Code/1_skrip_python/hasil_slr:/app/hasil_slr
+    profiles:
+      - tools
+
+  nginx:
+    image: nginx:alpine
+    container_name: web-proxy
+    restart: unless-stopped
+    ports:
+      - "9010:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./bibliography/Code/1_skrip_python/hasil_slr/kositasi/tampilan_kositasi.html:/usr/share/nginx/html/bibliography/index.html:ro
+    depends_on:
+      - pagerank
