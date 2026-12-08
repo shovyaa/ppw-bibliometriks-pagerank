@@ -4,24 +4,27 @@ services:
     build:
       context: ./pagerank-crawler
       dockerfile: Dockerfile
-    container_name: pagerank-crawler
     restart: unless-stopped
 
   bibliography:
     build:
       context: ./bibliography/Code/1_skrip_python
       dockerfile: Dockerfile
-    container_name: bibliography-app
     restart: unless-stopped
-    env_file:
-      - path: .env
-        required: false
+    # Nilai diambil dari file .env (jika ada). Tanpa .env aplikasi tetap jalan,
+    # hanya fitur pencarian baru yang tidak bisa dipakai.
+    environment:
+      SCOPUS_API_KEY: ${SCOPUS_API_KEY:-}
+      SCOPUS_INSTTOKEN: ${SCOPUS_INSTTOKEN:-}
+      WOS_API_KEY: ${WOS_API_KEY:-}
+      S2_API_KEY: ${S2_API_KEY:-}
+      OPENALEX_API_KEY: ${OPENALEX_API_KEY:-}
+      OPENALEX_EMAIL: ${OPENALEX_EMAIL:-}
     volumes:
       - ./bibliography/Code/1_skrip_python/hasil_slr:/app/hasil_slr
 
   nginx:
     image: nginx:alpine
-    container_name: web-proxy
     restart: unless-stopped
     ports:
       - "9010:80"
