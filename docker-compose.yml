@@ -27,6 +27,7 @@ services:
       - "9010:80"
     volumes:
       - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./bibliography/Code/1_skrip_python/hasil_slr/kositasi:/usr/share/nginx/html/kositasi:ro
     depends_on:
       - pagerank
       - bibliography
