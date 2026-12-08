@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
-  <meta lastmodifieddate="2026-12-03">
+  <meta lastmodifieddate="2026-12-08">
     <creator>NetworkX 3.7</creator>
   </meta>
   <graph defaultedgetype="directed" mode="static" name="">
@@ -510,6 +510,13 @@
           <attvalue for="0" value="referensi" />
         </attvalues>
       </node>
+      <node id="W2962808042" label="Xue (2018)">
+        <attvalues>
+          <attvalue for="1" value="Aspect Based Sentiment Analysis with Gated Convolutional Networks" />
+          <attvalue for="2" value="2" />
+          <attvalue for="0" value="referensi" />
+        </attvalues>
+      </node>
       <node id="W2963341956" label="Devlin (2019)">
         <attvalues>
           <attvalue for="1" value="BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding" />
@@ -629,13 +636,6 @@
           <attvalue for="0" value="referensi" />
         </attvalues>
       </node>
-      <node id="W4232475737" label="Acock (1979)">
-        <attvalues>
-          <attvalue for="1" value="A Measure of Association for Nonparametric Statistics" />
-          <attvalue for="2" value="2" />
-          <attvalue for="0" value="referensi" />
-        </attvalues>
-      </node>
       <node id="W2164777277" label="Landis (1977)">
         <attvalues>
           <attvalue for="1" value="The Measurement of Observer Agreement for Categorical Data" />
@@ -681,7 +681,7 @@
       <node id="W2983040767" label="Conneau (2020)">
         <attvalues>
           <attvalue for="1" value="Unsupervised Cross-lingual Representation Learning at Scale" />
-          <attvalue for="2" value="8" />
+          <attvalue for="2" value="9" />
           <attvalue for="0" value="referensi" />
         </attvalues>
       </node>
@@ -898,7 +898,7 @@
       <node id="W3116407756" label="Wilie (2020)">
         <attvalues>
           <attvalue for="1" value="IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding" />
-          <attvalue for="2" value="18" />
+          <attvalue for="2" value="19" />
           <attvalue for="0" value="referensi" />
         </attvalues>
       </node>
@@ -1236,26 +1236,26 @@
       <edge source="P001" target="W2900401454" id="7" weight="1" />
       <edge source="P001" target="W2952357537" id="8" weight="1" />
       <edge source="P001" target="W2954278700" id="9" weight="1" />
-      <edge source="P001" target="W2963341956" id="10" weight="1" />
-      <edge source="P001" target="W2971296908" id="11" weight="1" />
-      <edge source="P002" target="W3003963580" id="12" weight="1" />
-      <edge source="P002" target="W2985056549" id="13" weight="1" />
-      <edge source="P002" target="W2947851192" id="14" weight="1" />
-      <edge source="P002" target="W2895547478" id="15" weight="1" />
-      <edge source="P002" target="W2964236337" id="16" weight="1" />
-      <edge source="P002" target="W2757057870" id="17" weight="1" />
-      <edge source="P002" target="W2626778328" id="18" weight="1" />
-      <edge source="P002" target="W2493916176" id="19" weight="1" />
-      <edge source="P002" target="W2465978385" id="20" weight="1" />
-      <edge source="P002" target="W2251792193" id="21" weight="1" />
-      <edge source="P002" target="W2251294039" id="22" weight="1" />
-      <edge source="P002" target="W2039518965" id="23" weight="1" />
-      <edge source="P002" target="W2251648804" id="24" weight="1" />
-      <edge source="P002" target="W3122952517" id="25" weight="1" />
-      <edge source="P002" target="W2068833688" id="26" weight="1" />
-      <edge source="P002" target="W2131774270" id="27" weight="1" />
-      <edge source="P002" target="W2113952909" id="28" weight="1" />
-      <edge source="P002" target="W4232475737" id="29" weight="1" />
+      <edge source="P001" target="W2962808042" id="10" weight="1" />
+      <edge source="P001" target="W2963341956" id="11" weight="1" />
+      <edge source="P001" target="W2971296908" id="12" weight="1" />
+      <edge source="P002" target="W3003963580" id="13" weight="1" />
+      <edge source="P002" target="W2985056549" id="14" weight="1" />
+      <edge source="P002" target="W2947851192" id="15" weight="1" />
+      <edge source="P002" target="W2895547478" id="16" weight="1" />
+      <edge source="P002" target="W2964236337" id="17" weight="1" />
+      <edge source="P002" target="W2757057870" id="18" weight="1" />
+      <edge source="P002" target="W2626778328" id="19" weight="1" />
+      <edge source="P002" target="W2493916176" id="20" weight="1" />
+      <edge source="P002" target="W2465978385" id="21" weight="1" />
+      <edge source="P002" target="W2251792193" id="22" weight="1" />
+      <edge source="P002" target="W2251294039" id="23" weight="1" />
+      <edge source="P002" target="W2039518965" id="24" weight="1" />
+      <edge source="P002" target="W2251648804" id="25" weight="1" />
+      <edge source="P002" target="W3122952517" id="26" weight="1" />
+      <edge source="P002" target="W2068833688" id="27" weight="1" />
+      <edge source="P002" target="W2131774270" id="28" weight="1" />
+      <edge source="P002" target="W2113952909" id="29" weight="1" />
       <edge source="P002" target="W2164777277" id="30" weight="1" />
       <edge source="P002" target="W2053154970" id="31" weight="1" />
       <edge source="P002" target="W3048936263" id="32" weight="1" />
@@ -1364,46 +1364,46 @@
       <edge source="P014" target="W3122952517" id="135" weight="1" />
       <edge source="P014" target="P003" id="136" weight="1" />
       <edge source="P014" target="P002" id="137" weight="1" />
-      <edge source="P014" target="W4232475737" id="138" weight="1" />
-      <edge source="P014" target="W6925167662" id="139" weight="1" />
-      <edge source="P015" target="W2251648804" id="140" weight="1" />
-      <edge source="P015" target="W2782303220" id="141" weight="1" />
-      <edge source="P015" target="W2895547478" id="142" weight="1" />
-      <edge source="P015" target="W3160178538" id="143" weight="1" />
-      <edge source="P015" target="W3215875089" id="144" weight="1" />
-      <edge source="P015" target="W4387404459" id="145" weight="1" />
-      <edge source="P015" target="W4402601975" id="146" weight="1" />
-      <edge source="P016" target="W1522301498" id="147" weight="1" />
-      <edge source="P016" target="W2064675550" id="148" weight="1" />
-      <edge source="P016" target="W2147880316" id="149" weight="1" />
-      <edge source="P016" target="W2251648804" id="150" weight="1" />
-      <edge source="P016" target="W2493916176" id="151" weight="1" />
-      <edge source="P016" target="W2794259165" id="152" weight="1" />
-      <edge source="P016" target="W2896457183" id="153" weight="1" />
-      <edge source="P016" target="W2954278700" id="154" weight="1" />
-      <edge source="P016" target="W2981852735" id="155" weight="1" />
-      <edge source="P016" target="W2985056549" id="156" weight="1" />
-      <edge source="P016" target="W3005328069" id="157" weight="1" />
-      <edge source="P016" target="W3009874600" id="158" weight="1" />
-      <edge source="P016" target="W3176169354" id="159" weight="1" />
-      <edge source="P016" target="P001" id="160" weight="1" />
-      <edge source="P016" target="P018" id="161" weight="1" />
-      <edge source="P017" target="W2251648804" id="162" weight="1" />
-      <edge source="P017" target="W2954278700" id="163" weight="1" />
-      <edge source="P017" target="W2963341956" id="164" weight="1" />
-      <edge source="P017" target="W3005967578" id="165" weight="1" />
-      <edge source="P017" target="W3009874600" id="166" weight="1" />
-      <edge source="P017" target="W3116295307" id="167" weight="1" />
-      <edge source="P017" target="W3116407756" id="168" weight="1" />
-      <edge source="P017" target="W3135415245" id="169" weight="1" />
-      <edge source="P017" target="W3191135439" id="170" weight="1" />
-      <edge source="P017" target="W4306852626" id="171" weight="1" />
-      <edge source="P017" target="W4362544644" id="172" weight="1" />
-      <edge source="P017" target="W4381737009" id="173" weight="1" />
-      <edge source="P018" target="W2562607067" id="174" weight="1" />
-      <edge source="P018" target="W2798859316" id="175" weight="1" />
-      <edge source="P018" target="W2952357537" id="176" weight="1" />
-      <edge source="P018" target="W2954278700" id="177" weight="1" />
+      <edge source="P014" target="W6925167662" id="138" weight="1" />
+      <edge source="P015" target="W2251648804" id="139" weight="1" />
+      <edge source="P015" target="W2782303220" id="140" weight="1" />
+      <edge source="P015" target="W2895547478" id="141" weight="1" />
+      <edge source="P015" target="W3160178538" id="142" weight="1" />
+      <edge source="P015" target="W3215875089" id="143" weight="1" />
+      <edge source="P015" target="W4387404459" id="144" weight="1" />
+      <edge source="P015" target="W4402601975" id="145" weight="1" />
+      <edge source="P016" target="W1522301498" id="146" weight="1" />
+      <edge source="P016" target="W2064675550" id="147" weight="1" />
+      <edge source="P016" target="W2147880316" id="148" weight="1" />
+      <edge source="P016" target="W2251648804" id="149" weight="1" />
+      <edge source="P016" target="W2493916176" id="150" weight="1" />
+      <edge source="P016" target="W2794259165" id="151" weight="1" />
+      <edge source="P016" target="W2896457183" id="152" weight="1" />
+      <edge source="P016" target="W2954278700" id="153" weight="1" />
+      <edge source="P016" target="W2981852735" id="154" weight="1" />
+      <edge source="P016" target="W2985056549" id="155" weight="1" />
+      <edge source="P016" target="W3005328069" id="156" weight="1" />
+      <edge source="P016" target="W3009874600" id="157" weight="1" />
+      <edge source="P016" target="W3176169354" id="158" weight="1" />
+      <edge source="P016" target="P001" id="159" weight="1" />
+      <edge source="P016" target="P018" id="160" weight="1" />
+      <edge source="P017" target="W2251648804" id="161" weight="1" />
+      <edge source="P017" target="W2954278700" id="162" weight="1" />
+      <edge source="P017" target="W2963341956" id="163" weight="1" />
+      <edge source="P017" target="W3005967578" id="164" weight="1" />
+      <edge source="P017" target="W3009874600" id="165" weight="1" />
+      <edge source="P017" target="W3116295307" id="166" weight="1" />
+      <edge source="P017" target="W3116407756" id="167" weight="1" />
+      <edge source="P017" target="W3135415245" id="168" weight="1" />
+      <edge source="P017" target="W3191135439" id="169" weight="1" />
+      <edge source="P017" target="W4306852626" id="170" weight="1" />
+      <edge source="P017" target="W4362544644" id="171" weight="1" />
+      <edge source="P017" target="W4381737009" id="172" weight="1" />
+      <edge source="P018" target="W2562607067" id="173" weight="1" />
+      <edge source="P018" target="W2798859316" id="174" weight="1" />
+      <edge source="P018" target="W2952357537" id="175" weight="1" />
+      <edge source="P018" target="W2954278700" id="176" weight="1" />
+      <edge source="P018" target="W2962808042" id="177" weight="1" />
       <edge source="P018" target="W2985056549" id="178" weight="1" />
       <edge source="P018" target="W3005328069" id="179" weight="1" />
       <edge source="P018" target="W3080910531" id="180" weight="1" />
@@ -1589,150 +1589,152 @@
       <edge source="P059" target="W4353094144" id="360" weight="1" />
       <edge source="P059" target="W4403734512" id="361" weight="1" />
       <edge source="P060" target="W2160660844" id="362" weight="1" />
-      <edge source="P060" target="W3080910531" id="363" weight="1" />
-      <edge source="P060" target="W3168867926" id="364" weight="1" />
-      <edge source="P060" target="W4200182268" id="365" weight="1" />
-      <edge source="P060" target="W4312908198" id="366" weight="1" />
-      <edge source="P060" target="W4379260878" id="367" weight="1" />
-      <edge source="P060" target="W4387065779" id="368" weight="1" />
-      <edge source="P060" target="P034" id="369" weight="1" />
-      <edge source="P060" target="W4408941361" id="370" weight="1" />
-      <edge source="P061" target="W3160178538" id="371" weight="1" />
-      <edge source="P062" target="W2253519362" id="372" weight="1" />
-      <edge source="P062" target="W2465978385" id="373" weight="1" />
-      <edge source="P062" target="W4402601975" id="374" weight="1" />
-      <edge source="P063" target="W2983040767" id="375" weight="1" />
-      <edge source="P063" target="W3116407756" id="376" weight="1" />
-      <edge source="P063" target="W3135415245" id="377" weight="1" />
-      <edge source="P063" target="P011" id="378" weight="1" />
-      <edge source="P063" target="P017" id="379" weight="1" />
-      <edge source="P064" target="W4408941361" id="380" weight="1" />
-      <edge source="P064" target="P031" id="381" weight="1" />
-      <edge source="P065" target="W1614298861" id="382" weight="1" />
-      <edge source="P065" target="W2963341956" id="383" weight="1" />
-      <edge source="P065" target="W3116407756" id="384" weight="1" />
-      <edge source="P065" target="W4403734512" id="385" weight="1" />
-      <edge source="P066" target="W3116295307" id="386" weight="1" />
-      <edge source="P066" target="W4312908198" id="387" weight="1" />
-      <edge source="P066" target="W4400002812" id="388" weight="1" />
-      <edge source="P066" target="W4401416267" id="389" weight="1" />
-      <edge source="P066" target="W4402601975" id="390" weight="1" />
-      <edge source="P067" target="W2053154970" id="391" weight="1" />
-      <edge source="P067" target="W2164777277" id="392" weight="1" />
-      <edge source="P067" target="W2251648804" id="393" weight="1" />
-      <edge source="P067" target="W2626778328" id="394" weight="1" />
-      <edge source="P067" target="W2963341956" id="395" weight="1" />
-      <edge source="P067" target="W3116407756" id="396" weight="1" />
-      <edge source="P067" target="P011" id="397" weight="1" />
-      <edge source="P068" target="W2053154970" id="398" weight="1" />
-      <edge source="P068" target="W2054290230" id="399" weight="1" />
-      <edge source="P068" target="W2978017171" id="400" weight="1" />
-      <edge source="P068" target="W3216751171" id="401" weight="1" />
-      <edge source="P068" target="P016" id="402" weight="1" />
-      <edge source="P068" target="W4408568363" id="403" weight="1" />
-      <edge source="P069" target="W1614298861" id="404" weight="1" />
-      <edge source="P069" target="W2064675550" id="405" weight="1" />
-      <edge source="P069" target="W2250539671" id="406" weight="1" />
-      <edge source="P069" target="W2766846959" id="407" weight="1" />
-      <edge source="P069" target="W2963341956" id="408" weight="1" />
-      <edge source="P069" target="W2970971581" id="409" weight="1" />
-      <edge source="P069" target="W2975059944" id="410" weight="1" />
-      <edge source="P069" target="W2978017171" id="411" weight="1" />
-      <edge source="P069" target="W3005967578" id="412" weight="1" />
-      <edge source="P069" target="W3116295307" id="413" weight="1" />
-      <edge source="P069" target="W3116407756" id="414" weight="1" />
-      <edge source="P069" target="W3191135439" id="415" weight="1" />
-      <edge source="P069" target="P017" id="416" weight="1" />
-      <edge source="P069" target="P034" id="417" weight="1" />
-      <edge source="P070" target="W2151373442" id="418" weight="1" />
-      <edge source="P070" target="W3003963580" id="419" weight="1" />
-      <edge source="P070" target="W3132746979" id="420" weight="1" />
-      <edge source="P070" target="P030" id="421" weight="1" />
-      <edge source="P071" target="W2792017515" id="422" weight="1" />
-      <edge source="P071" target="W3116295307" id="423" weight="1" />
-      <edge source="P071" target="W3176038554" id="424" weight="1" />
-      <edge source="P071" target="W4312908198" id="425" weight="1" />
-      <edge source="P071" target="W4402601975" id="426" weight="1" />
-      <edge source="P071" target="P030" id="427" weight="1" />
-      <edge source="P072" target="W2053154970" id="428" weight="1" />
-      <edge source="P072" target="W2164777277" id="429" weight="1" />
-      <edge source="P072" target="W4320031130" id="430" weight="1" />
-      <edge source="P072" target="P010" id="431" weight="1" />
-      <edge source="P072" target="W4403734512" id="432" weight="1" />
-      <edge source="P072" target="W4406335875" id="433" weight="1" />
-      <edge source="P073" target="W3094833908" id="434" weight="1" />
-      <edge source="P073" target="W3135415245" id="435" weight="1" />
-      <edge source="P073" target="W3191135439" id="436" weight="1" />
-      <edge source="P073" target="W4379260878" id="437" weight="1" />
-      <edge source="P073" target="W4387065779" id="438" weight="1" />
-      <edge source="P073" target="P020" id="439" weight="1" />
-      <edge source="P073" target="P030" id="440" weight="1" />
-      <edge source="P074" target="W2253519362" id="441" weight="1" />
-      <edge source="P074" target="W4233906183" id="442" weight="1" />
-      <edge source="P074" target="W4306852626" id="443" weight="1" />
-      <edge source="P075" target="W2053154970" id="444" weight="1" />
-      <edge source="P075" target="W2251294039" id="445" weight="1" />
-      <edge source="P075" target="W2251648804" id="446" weight="1" />
-      <edge source="P075" target="W2465978385" id="447" weight="1" />
-      <edge source="P075" target="W3003963580" id="448" weight="1" />
-      <edge source="P075" target="W3030163527" id="449" weight="1" />
-      <edge source="P075" target="W3176169354" id="450" weight="1" />
-      <edge source="P075" target="W4233906183" id="451" weight="1" />
-      <edge source="P075" target="W4312908198" id="452" weight="1" />
-      <edge source="P075" target="P016" id="453" weight="1" />
-      <edge source="P076" target="W2794259165" id="454" weight="1" />
-      <edge source="P076" target="W2895547478" id="455" weight="1" />
-      <edge source="P076" target="W3121883613" id="456" weight="1" />
-      <edge source="P076" target="W3216751171" id="457" weight="1" />
-      <edge source="P076" target="P016" id="458" weight="1" />
-      <edge source="P076" target="W4406335875" id="459" weight="1" />
-      <edge source="P076" target="P033" id="460" weight="1" />
-      <edge source="P076" target="P068" id="461" weight="1" />
-      <edge source="P077" target="W1832693441" id="462" weight="1" />
-      <edge source="P077" target="W2102117374" id="463" weight="1" />
-      <edge source="P077" target="W2896457183" id="464" weight="1" />
-      <edge source="P077" target="W2911489562" id="465" weight="1" />
-      <edge source="P077" target="W2963716420" id="466" weight="1" />
-      <edge source="P077" target="W2965373594" id="467" weight="1" />
-      <edge source="P077" target="W2971292190" id="468" weight="1" />
-      <edge source="P077" target="W2983040767" id="469" weight="1" />
-      <edge source="P077" target="W3157745594" id="470" weight="1" />
-      <edge source="P077" target="W4353094144" id="471" weight="1" />
-      <edge source="P078" target="W2251648804" id="472" weight="1" />
-      <edge source="P078" target="W2612769033" id="473" weight="1" />
-      <edge source="P078" target="W2965373594" id="474" weight="1" />
-      <edge source="P078" target="W2983040767" id="475" weight="1" />
-      <edge source="P078" target="W3116407756" id="476" weight="1" />
-      <edge source="P078" target="W4205184193" id="477" weight="1" />
-      <edge source="P079" target="W2251648804" id="478" weight="1" />
-      <edge source="P079" target="W3003963580" id="479" weight="1" />
-      <edge source="P079" target="W3030163527" id="480" weight="1" />
-      <edge source="P079" target="W3116407756" id="481" weight="1" />
-      <edge source="P079" target="W3168867926" id="482" weight="1" />
-      <edge source="P080" target="W4362544644" id="483" weight="1" />
-      <edge source="P080" target="W4391070402" id="484" weight="1" />
-      <edge source="P081" target="W1832693441" id="485" weight="1" />
-      <edge source="P081" target="W2911489562" id="486" weight="1" />
-      <edge source="P081" target="W2963716420" id="487" weight="1" />
-      <edge source="P081" target="W2965373594" id="488" weight="1" />
-      <edge source="P081" target="W2983040767" id="489" weight="1" />
-      <edge source="P081" target="W3157745594" id="490" weight="1" />
-      <edge source="P081" target="W4353094144" id="491" weight="1" />
-      <edge source="P081" target="P077" id="492" weight="1" />
-      <edge source="P081" target="P043" id="493" weight="1" />
-      <edge source="P082" target="P017" id="494" weight="1" />
-      <edge source="P083" target="W1689771227" id="495" weight="1" />
-      <edge source="P083" target="W2068833688" id="496" weight="1" />
-      <edge source="P083" target="W2151373442" id="497" weight="1" />
-      <edge source="P083" target="W4200182268" id="498" weight="1" />
-      <edge source="P083" target="W4408568363" id="499" weight="1" />
-      <edge source="P085" target="W2963341956" id="500" weight="1" />
-      <edge source="P085" target="W3094833908" id="501" weight="1" />
-      <edge source="P085" target="W3116295307" id="502" weight="1" />
-      <edge source="P085" target="W3116407756" id="503" weight="1" />
-      <edge source="P085" target="P010" id="504" weight="1" />
-      <edge source="P086" target="W1572786359" id="505" weight="1" />
-      <edge source="P086" target="W3116407756" id="506" weight="1" />
+      <edge source="P060" target="W2983040767" id="363" weight="1" />
+      <edge source="P060" target="W3080910531" id="364" weight="1" />
+      <edge source="P060" target="W3116407756" id="365" weight="1" />
+      <edge source="P060" target="W3168867926" id="366" weight="1" />
+      <edge source="P060" target="W4200182268" id="367" weight="1" />
+      <edge source="P060" target="W4312908198" id="368" weight="1" />
+      <edge source="P060" target="W4379260878" id="369" weight="1" />
+      <edge source="P060" target="W4387065779" id="370" weight="1" />
+      <edge source="P060" target="P034" id="371" weight="1" />
+      <edge source="P060" target="W4408941361" id="372" weight="1" />
+      <edge source="P061" target="W3160178538" id="373" weight="1" />
+      <edge source="P062" target="W2253519362" id="374" weight="1" />
+      <edge source="P062" target="W2465978385" id="375" weight="1" />
+      <edge source="P062" target="W4402601975" id="376" weight="1" />
+      <edge source="P063" target="W2983040767" id="377" weight="1" />
+      <edge source="P063" target="W3116407756" id="378" weight="1" />
+      <edge source="P063" target="W3135415245" id="379" weight="1" />
+      <edge source="P063" target="P011" id="380" weight="1" />
+      <edge source="P063" target="P017" id="381" weight="1" />
+      <edge source="P064" target="W4408941361" id="382" weight="1" />
+      <edge source="P064" target="P031" id="383" weight="1" />
+      <edge source="P065" target="W1614298861" id="384" weight="1" />
+      <edge source="P065" target="W2963341956" id="385" weight="1" />
+      <edge source="P065" target="W3116407756" id="386" weight="1" />
+      <edge source="P065" target="W4403734512" id="387" weight="1" />
+      <edge source="P066" target="W3116295307" id="388" weight="1" />
+      <edge source="P066" target="W4312908198" id="389" weight="1" />
+      <edge source="P066" target="W4400002812" id="390" weight="1" />
+      <edge source="P066" target="W4401416267" id="391" weight="1" />
+      <edge source="P066" target="W4402601975" id="392" weight="1" />
+      <edge source="P067" target="W2053154970" id="393" weight="1" />
+      <edge source="P067" target="W2164777277" id="394" weight="1" />
+      <edge source="P067" target="W2251648804" id="395" weight="1" />
+      <edge source="P067" target="W2626778328" id="396" weight="1" />
+      <edge source="P067" target="W2963341956" id="397" weight="1" />
+      <edge source="P067" target="W3116407756" id="398" weight="1" />
+      <edge source="P067" target="P011" id="399" weight="1" />
+      <edge source="P068" target="W2053154970" id="400" weight="1" />
+      <edge source="P068" target="W2054290230" id="401" weight="1" />
+      <edge source="P068" target="W2978017171" id="402" weight="1" />
+      <edge source="P068" target="W3216751171" id="403" weight="1" />
+      <edge source="P068" target="P016" id="404" weight="1" />
+      <edge source="P068" target="W4408568363" id="405" weight="1" />
+      <edge source="P069" target="W1614298861" id="406" weight="1" />
+      <edge source="P069" target="W2064675550" id="407" weight="1" />
+      <edge source="P069" target="W2250539671" id="408" weight="1" />
+      <edge source="P069" target="W2766846959" id="409" weight="1" />
+      <edge source="P069" target="W2963341956" id="410" weight="1" />
+      <edge source="P069" target="W2970971581" id="411" weight="1" />
+      <edge source="P069" target="W2975059944" id="412" weight="1" />
+      <edge source="P069" target="W2978017171" id="413" weight="1" />
+      <edge source="P069" target="W3005967578" id="414" weight="1" />
+      <edge source="P069" target="W3116295307" id="415" weight="1" />
+      <edge source="P069" target="W3116407756" id="416" weight="1" />
+      <edge source="P069" target="W3191135439" id="417" weight="1" />
+      <edge source="P069" target="P017" id="418" weight="1" />
+      <edge source="P069" target="P034" id="419" weight="1" />
+      <edge source="P070" target="W2151373442" id="420" weight="1" />
+      <edge source="P070" target="W3003963580" id="421" weight="1" />
+      <edge source="P070" target="W3132746979" id="422" weight="1" />
+      <edge source="P070" target="P030" id="423" weight="1" />
+      <edge source="P071" target="W2792017515" id="424" weight="1" />
+      <edge source="P071" target="W3116295307" id="425" weight="1" />
+      <edge source="P071" target="W3176038554" id="426" weight="1" />
+      <edge source="P071" target="W4312908198" id="427" weight="1" />
+      <edge source="P071" target="W4402601975" id="428" weight="1" />
+      <edge source="P071" target="P030" id="429" weight="1" />
+      <edge source="P072" target="W2053154970" id="430" weight="1" />
+      <edge source="P072" target="W2164777277" id="431" weight="1" />
+      <edge source="P072" target="W4320031130" id="432" weight="1" />
+      <edge source="P072" target="P010" id="433" weight="1" />
+      <edge source="P072" target="W4403734512" id="434" weight="1" />
+      <edge source="P072" target="W4406335875" id="435" weight="1" />
+      <edge source="P073" target="W3094833908" id="436" weight="1" />
+      <edge source="P073" target="W3135415245" id="437" weight="1" />
+      <edge source="P073" target="W3191135439" id="438" weight="1" />
+      <edge source="P073" target="W4379260878" id="439" weight="1" />
+      <edge source="P073" target="W4387065779" id="440" weight="1" />
+      <edge source="P073" target="P020" id="441" weight="1" />
+      <edge source="P073" target="P030" id="442" weight="1" />
+      <edge source="P074" target="W2253519362" id="443" weight="1" />
+      <edge source="P074" target="W4233906183" id="444" weight="1" />
+      <edge source="P074" target="W4306852626" id="445" weight="1" />
+      <edge source="P075" target="W2053154970" id="446" weight="1" />
+      <edge source="P075" target="W2251294039" id="447" weight="1" />
+      <edge source="P075" target="W2251648804" id="448" weight="1" />
+      <edge source="P075" target="W2465978385" id="449" weight="1" />
+      <edge source="P075" target="W3003963580" id="450" weight="1" />
+      <edge source="P075" target="W3030163527" id="451" weight="1" />
+      <edge source="P075" target="W3176169354" id="452" weight="1" />
+      <edge source="P075" target="W4233906183" id="453" weight="1" />
+      <edge source="P075" target="W4312908198" id="454" weight="1" />
+      <edge source="P075" target="P016" id="455" weight="1" />
+      <edge source="P076" target="W2794259165" id="456" weight="1" />
+      <edge source="P076" target="W2895547478" id="457" weight="1" />
+      <edge source="P076" target="W3121883613" id="458" weight="1" />
+      <edge source="P076" target="W3216751171" id="459" weight="1" />
+      <edge source="P076" target="P016" id="460" weight="1" />
+      <edge source="P076" target="W4406335875" id="461" weight="1" />
+      <edge source="P076" target="P033" id="462" weight="1" />
+      <edge source="P076" target="P068" id="463" weight="1" />
+      <edge source="P077" target="W1832693441" id="464" weight="1" />
+      <edge source="P077" target="W2102117374" id="465" weight="1" />
+      <edge source="P077" target="W2896457183" id="466" weight="1" />
+      <edge source="P077" target="W2911489562" id="467" weight="1" />
+      <edge source="P077" target="W2963716420" id="468" weight="1" />
+      <edge source="P077" target="W2965373594" id="469" weight="1" />
+      <edge source="P077" target="W2971292190" id="470" weight="1" />
+      <edge source="P077" target="W2983040767" id="471" weight="1" />
+      <edge source="P077" target="W3157745594" id="472" weight="1" />
+      <edge source="P077" target="W4353094144" id="473" weight="1" />
+      <edge source="P078" target="W2251648804" id="474" weight="1" />
+      <edge source="P078" target="W2612769033" id="475" weight="1" />
+      <edge source="P078" target="W2965373594" id="476" weight="1" />
+      <edge source="P078" target="W2983040767" id="477" weight="1" />
+      <edge source="P078" target="W3116407756" id="478" weight="1" />
+      <edge source="P078" target="W4205184193" id="479" weight="1" />
+      <edge source="P079" target="W2251648804" id="480" weight="1" />
+      <edge source="P079" target="W3003963580" id="481" weight="1" />
+      <edge source="P079" target="W3030163527" id="482" weight="1" />
+      <edge source="P079" target="W3116407756" id="483" weight="1" />
+      <edge source="P079" target="W3168867926" id="484" weight="1" />
+      <edge source="P080" target="W4362544644" id="485" weight="1" />
+      <edge source="P080" target="W4391070402" id="486" weight="1" />
+      <edge source="P081" target="W1832693441" id="487" weight="1" />
+      <edge source="P081" target="W2911489562" id="488" weight="1" />
+      <edge source="P081" target="W2963716420" id="489" weight="1" />
+      <edge source="P081" target="W2965373594" id="490" weight="1" />
+      <edge source="P081" target="W2983040767" id="491" weight="1" />
+      <edge source="P081" target="W3157745594" id="492" weight="1" />
+      <edge source="P081" target="W4353094144" id="493" weight="1" />
+      <edge source="P081" target="P077" id="494" weight="1" />
+      <edge source="P081" target="P043" id="495" weight="1" />
+      <edge source="P082" target="P017" id="496" weight="1" />
+      <edge source="P083" target="W1689771227" id="497" weight="1" />
+      <edge source="P083" target="W2068833688" id="498" weight="1" />
+      <edge source="P083" target="W2151373442" id="499" weight="1" />
+      <edge source="P083" target="W4200182268" id="500" weight="1" />
+      <edge source="P083" target="W4408568363" id="501" weight="1" />
+      <edge source="P085" target="W2963341956" id="502" weight="1" />
+      <edge source="P085" target="W3094833908" id="503" weight="1" />
+      <edge source="P085" target="W3116295307" id="504" weight="1" />
+      <edge source="P085" target="W3116407756" id="505" weight="1" />
+      <edge source="P085" target="P010" id="506" weight="1" />
+      <edge source="P086" target="W1572786359" id="507" weight="1" />
+      <edge source="P086" target="W3116407756" id="508" weight="1" />
     </edges>
   </graph>
 </gexf>

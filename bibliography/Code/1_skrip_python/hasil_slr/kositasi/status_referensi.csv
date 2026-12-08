@@ -28,7 +28,7 @@ P026,Analyzing Influence of Epidemic Policy Adjustment on Public Concerns and Em
 P027,Understanding Fine-Grained Sentiments of Super-Priority Destination Visitors using Multi-task Learning for Extraction of Aspect Terms and Polarity Classification on Reviews,2024,10.1016/j.procs.2024.03.045,W4396220550,OpenAlex,19
 P028,A Comparative Study of X Data About the NHS Using Sentiment Analysis,2025,10.3390/bdcc9100244,W4414452320,OpenAlex,19
 P029,Enhancing Aspect-Based Sentiment Analysis in Tourism Reviews Through Hybrid Data Augmentation,2025,10.47738/jads.v6i3.842,W7128253097,OpenAlex,21
-P030,Domain-Specific Fine-Tuning of IndoBERT for Aspect-Based Sentiment Analysis in Indonesian Travel User-Generated Content,2025,10.20473/jisebi.11.1.30-40,W4409258338,OpenAlex,29
+P030,Domain-Specific Fine-Tuning of IndoBERT for Aspect-Based Sentiment Analysis in Indonesian Travel User-Generated Content,2025,10.20473/jisebi.11.1.30-40,W4409258338,OpenAlex,28
 P031,Aspect-Based Sentiment Analysis of blu Application Reviews Using IndoBERT,2025,10.1109/icdsg67714.2025.11381388,W7154229921,OpenAlex,25
 P032,ASTE-RL: A Reinforcement Learning-Based Aspect Sentiment Triplet Extraction in Bahasa Indonesia,2025,10.1109/icodse68111.2025.11351796,W7125955136,OpenAlex,8
 P033,OptiASAR: Optimized Aspect-Based Sentiment Analysis of Reviews With BiLSTM-GRU and NER-BERT in Healthcare Decision-Making,2025,10.1109/access.2025.3549303,W4408181547,OpenAlex,31
@@ -58,7 +58,7 @@ P056,Analyzing Sleep Behavior Using BERT-BiLSTM and Fine-Tuned GPT-2 Sentiment C
 P057,Automatic Medicine Suggestion Generation Using Generative Artificial Intelligence Based on Customer Reviews,2025,10.1109/icercs65898.2025.11580968,W7166893072,OpenAlex,25
 P058,A Sentiment-Aware and Explainable Hybrid Recommender System Based on Ratings and Transformer Embeddings,2026,10.1007/s44196-026-01305-z,W7155717040,OpenAlex,35
 P059,"Reframing sentiment analysis in the LLM Era: a comprehensive review of methods, evaluation, and sustainability",2026,10.1007/s10462-026-11684-6,W7204487133,OpenAlex,156
-P060,ELSA-ABSA: Ensemble LLM Supervision with Adapter-based Fine-tuning for Educational ABSA,2026,10.22266/ijies2026.0930.64,W7204633989,OpenAlex,29
+P060,ELSA-ABSA: Ensemble LLM Supervision with Adapter-based Fine-tuning for Educational ABSA,2026,10.22266/ijies2026.0930.64,W7204633989,OpenAlex,36
 P061,Semantic-enhanced aspect-based sentiment analysis (SEM-EABSA) for drug reviews,2026,10.1016/j.ibmed.2026.100369,W7151932240,OpenAlex,13
 P062,Trust Isn’t Binary: Analysis of User Sentiment for Assistive Human–Robot Interaction,2026,10.3390/machines14050488,W7160091306,OpenAlex,36
 P063,Fine-Grained Aspect-Based Sentiment Analysis on Indonesian E-Commerce Reviews Using Multi-Task Learning with Pretrained Transformer Models,2026,10.1109/siml69834.2026.11621828,W7171943176,OpenAlex,19
