@@ -1,4 +1,4 @@
-﻿services:
+services:
 
   pagerank:
     build:
@@ -11,13 +11,13 @@
     build:
       context: ./bibliography/Code/1_skrip_python
       dockerfile: Dockerfile
-    container_name: bibliography-tools
+    container_name: bibliography-app
+    restart: unless-stopped
     env_file:
-      - .env
+      - path: .env
+        required: false
     volumes:
       - ./bibliography/Code/1_skrip_python/hasil_slr:/app/hasil_slr
-    profiles:
-      - tools
 
   nginx:
     image: nginx:alpine
@@ -27,6 +27,6 @@
       - "9010:80"
     volumes:
       - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
-      - ./bibliography/Code/1_skrip_python/hasil_slr/kositasi/tampilan_kositasi.html:/usr/share/nginx/html/bibliography/index.html:ro
     depends_on:
       - pagerank
+      - bibliography
